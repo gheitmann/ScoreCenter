@@ -4,7 +4,7 @@
   "version": [
     0,
     1,
-    0,
+    1,
     0
   ],
   "author": "gheitmann",
@@ -21,7 +21,7 @@
       "local": "Skins/Generic/ScoreCenter.xml",
       "dest": "%Skin%\\[DEFAULT]\\ScoreCenter.xml",
       "type": "GenericSkinFile",
-      "param": "",
+      "param": "PureVisionHD 1080,PureVisionHD 1080 XMAS 2025,LCARS",
       "update": "NeverOverwrite"
     }
   ]

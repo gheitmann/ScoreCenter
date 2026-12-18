@@ -13,7 +13,8 @@ OpenLigaDB API (`https://api.openligadb.de`, JSON, no API key, no scraping).
   (`getmatchdata`). For the DFB-Pokal the current cup round is shown.
 - Favorite club: stored in the settings, markable from the table with `OK`;
   table and match rows carry an `IsFavorite` property.
-- Generic skin: one XML file installed as fallback into every skin; all rows
+- Generic skin: one XML file installed as fallback into every skin except
+  `PureVisionHD 1080`, `PureVisionHD 1080 XMAS 2025` and `LCARS`; all rows
   and columns are skin properties, see `SKINNING.md`.
 
 ## Install
@@ -66,8 +67,8 @@ Without PowerShell (for example in an automated session):
 
 ```
 csc.exe "@C:/.../build-local.rsp"
-python tools/build_mpe1.py --config packaging/mpe1.json --output dist/ScoreCenter-0.1.0.mpe1
-python tools/verify_mpe1.py dist/ScoreCenter-0.1.0.mpe1
+python tools/build_mpe1.py --config packaging/mpe1.json --output dist/ScoreCenter-0.1.1.mpe1
+python tools/verify_mpe1.py dist/ScoreCenter-0.1.1.mpe1
 ```
 
 ## Tests

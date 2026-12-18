@@ -18,8 +18,9 @@ through skin properties, so a skin decides the layout.
 
 All other content is placed with plain labels (id `0`) bound to properties.
 The generic file `Skins\Generic\ScoreCenter.xml` is installed into every
-installed skin as fallback (`NeverOverwrite`), so skin-specific files always
-win.
+installed skin as fallback (`NeverOverwrite`) except `PureVisionHD 1080`,
+`PureVisionHD 1080 XMAS 2025` and `LCARS`, so skin-specific files always
+win and those skins keep their own files untouched.
 
 ## Global properties
 
