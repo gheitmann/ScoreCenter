@@ -1,0 +1,15 @@
+/nologo
+/target:exe
+/platform:anycpu
+/warn:0
+/out:"C:\OpenCode\ScoreCenter\Tests\TestScoreCenter.exe"
+/reference:"C:\Program Files\Team MediaPortal\MediaPortal\Newtonsoft.Json.dll"
+/reference:"C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll"
+/reference:"C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll"
+/reference:System.dll
+/reference:System.Core.dll
+/reference:System.Xml.dll
+"C:\OpenCode\ScoreCenter\Source\LeagueData.cs"
+"C:\OpenCode\ScoreCenter\Source\OpenLigaDbClient.cs"
+"C:\OpenCode\ScoreCenter\Source\ScoreCenterSettings.cs"
+"C:\OpenCode\ScoreCenter\Tests\TestScoreCenter.cs"

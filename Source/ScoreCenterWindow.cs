@@ -1,0 +1,658 @@
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.Threading;
+using MediaPortal.Configuration;
+using MediaPortal.GUI.Library;
+using MediaPortal.Profile;
+
+namespace ScoreCenter
+{
+    [PluginIcons("ScoreCenter.PluginIcon.png", "ScoreCenter.PluginIconDisabled.png")]
+    public class ScoreCenterWindow : GUIWindow, ISetupForm
+    {
+        private const int WindowId = 7979;
+        private const int MaxTableRows = 20;
+        private const int MaxMatchRows = 32;
+
+        [SkinControl(4)] protected GUILabelControl headerLabel = null;
+        [SkinControl(5)] protected GUILabelControl footerLabel = null;
+        [SkinControl(6)] protected GUILabelControl statusLabel = null;
+
+        private sealed class LoadResult
+        {
+            public List<LeagueEntry> Leagues;
+            public bool LeaguesRefreshed;
+            public List<TeamRow> Table = new List<TeamRow>();
+            public List<MatchRow> Matches = new List<MatchRow>();
+            public string MatchDay = string.Empty;
+            public string LeagueName = string.Empty;
+            public string Season = string.Empty;
+            public bool HasTable;
+        }
+
+        private ScoreCenterSettings settings;
+        private bool german;
+        private string view = "table";
+        private int selectedRow;
+        private List<TeamRow> table = new List<TeamRow>();
+        private List<MatchRow> matches = new List<MatchRow>();
+        private string matchDay = string.Empty;
+        private string leagueName = string.Empty;
+        private string season = string.Empty;
+        private bool hasTable;
+        private string statusText = string.Empty;
+        private string lastUpdate = string.Empty;
+
+        private System.Windows.Forms.Timer timer;
+        private int generation;
+        private bool loading;
+        private readonly object sync = new object();
+        private LoadResult pending;
+        private string pendingError = string.Empty;
+        private bool dataReady;
+        private bool errorReady;
+
+        public ScoreCenterWindow()
+        {
+            GetID = WindowId;
+        }
+
+        public override int GetID
+        {
+            get { return WindowId; }
+            set { }
+        }
+
+        public override bool Init()
+        {
+            return Load(GUIGraphicsContext.Skin + @"\ScoreCenter.xml");
+        }
+
+        protected override void OnPageLoad()
+        {
+            base.OnPageLoad();
+            settings = ScoreCenterSettings.Load();
+            view = settings.View;
+            german = DetectGerman();
+            selectedRow = 0;
+            timer = new System.Windows.Forms.Timer();
+            timer.Interval = 500;
+            timer.Tick += OnTimerTick;
+            timer.Start();
+            StartLoad();
+            PushProperties();
+        }
+
+        protected override void OnPageDestroy(int newWindowId)
+        {
+            if (timer != null)
+            {
+                timer.Stop();
+                timer.Dispose();
+                timer = null;
+            }
+            lock (sync)
+            {
+                generation++;
+            }
+            base.OnPageDestroy(newWindowId);
+        }
+
+        private static bool DetectGerman()
+        {
+            try
+            {
+                using (Settings reader = new MPSettings())
+                {
+                    string language = reader.GetValueAsString("gui", "language", string.Empty);
+                    if (!string.IsNullOrEmpty(language))
+                    {
+                        return language.StartsWith("German", StringComparison.OrdinalIgnoreCase) ||
+                               language.StartsWith("Deutsch", StringComparison.OrdinalIgnoreCase);
+                    }
+                }
+            }
+            catch
+            {
+            }
+            return CultureInfo.CurrentUICulture.TwoLetterISOLanguageName.Equals("de", StringComparison.OrdinalIgnoreCase);
+        }
+
+        private string T(string key)
+        {
+            switch (key)
+            {
+                case "Table": return german ? "Tabelle" : "Table";
+                case "Matches": return german ? "Spieltag" : "Matchday";
+                case "Played": return german ? "Sp." : "P";
+                case "Won": return german ? "S" : "W";
+                case "Draw": return german ? "U" : "D";
+                case "Lost": return german ? "N" : "L";
+                case "Goals": return german ? "Tore" : "Goals";
+                case "Diff": return german ? "Diff." : "Diff";
+                case "Points": return german ? "Pkt." : "Pts";
+                case "Loading": return german ? "Lade Daten ..." : "Loading data ...";
+                case "NoData": return german ? "Keine Daten" : "No data";
+                case "Error": return german ? "Fehler" : "Error";
+                case "NoTable": return german ? "Keine Tabelle f\u00fcr diesen Wettbewerb" : "No table for this competition";
+                case "Favorite": return german ? "Favorit" : "Favorite";
+                case "NoFavorite": return german ? "-" : "-";
+                case "Footer":
+                    return german
+                        ? "OK: Favorit   MENU: Liga   INFO: Einstellungen   \u2190/\u2192: Ansicht   BACK: zur\u00fcck"
+                        : "OK: favorite   MENU: league   INFO: settings   \u2190/\u2192: view   BACK: back";
+            }
+            return key;
+        }
+
+        private string LeagueTitle(string shortcut)
+        {
+            switch (shortcut)
+            {
+                case "bl1": return german ? "Bundesliga" : "Bundesliga";
+                case "bl2": return german ? "2. Bundesliga" : "2. Bundesliga";
+                case "bl3": return german ? "3. Liga" : "3. Liga";
+                case "dfb": return "DFB-Pokal";
+            }
+            return shortcut;
+        }
+
+        private void StartLoad()
+        {
+            // A new request supersedes a worker that is still running: the older
+            // result is dropped by the generation check in LoadWorker.
+            loading = true;
+            statusText = T("Loading");
+            PushHeaderProperties();
+
+            int currentGeneration = ++generation;
+            string shortcut = settings.LeagueShortcut;
+            string wantedSeason = settings.Season;
+            string cachedLeagues = settings.CachedLeagues;
+            DateTime leaguesUtc = settings.LeaguesUpdatedTimeUtc();
+            Thread worker = new Thread(delegate()
+            {
+                LoadWorker(currentGeneration, shortcut, wantedSeason, cachedLeagues, leaguesUtc);
+            });
+            worker.IsBackground = true;
+            worker.Start();
+        }
+
+        private void LoadWorker(int workerGeneration, string shortcut, string wantedSeason,
+            string cachedLeagues, DateTime leaguesUtc)
+        {
+            try
+            {
+                List<LeagueEntry> leagues = ScoreCenterSettings.ParseCachedLeagues(cachedLeagues);
+                bool refreshLeagues = leagues.Count == 0 || (DateTime.UtcNow - leaguesUtc).TotalHours > 12.0;
+                if (refreshLeagues)
+                {
+                    string leaguesJson = OpenLigaDbClient.Get("getavailableleagues");
+                    leagues = ScoreCenterData.ParseLeagues(leaguesJson);
+                }
+
+                string seasonValue = wantedSeason;
+                if (string.IsNullOrEmpty(seasonValue))
+                {
+                    seasonValue = ScoreCenterData.LatestSeason(leagues, shortcut);
+                }
+                if (string.IsNullOrEmpty(seasonValue))
+                {
+                    throw new InvalidOperationException("No season available for " + shortcut);
+                }
+
+                string matchesJson = OpenLigaDbClient.Get("getmatchdata/" + shortcut + "/" + seasonValue);
+                List<MatchRow> allMatches = ScoreCenterData.ParseMatches(matchesJson);
+                string group = ScoreCenterData.CurrentGroup(allMatches);
+
+                LoadResult result = new LoadResult();
+                result.Leagues = leagues;
+                result.LeaguesRefreshed = refreshLeagues;
+                result.Season = seasonValue;
+                result.MatchDay = group;
+                result.Matches = ScoreCenterData.GroupMatches(allMatches, group);
+                result.LeagueName = ScoreCenterData.LeagueNameFor(leagues, shortcut, seasonValue);
+                if (ScoreCenterData.HasTable(shortcut))
+                {
+                    string tableJson = OpenLigaDbClient.Get("getbltable/" + shortcut + "/" + seasonValue);
+                    result.Table = ScoreCenterData.ParseTable(tableJson);
+                    result.HasTable = result.Table.Count > 0;
+                }
+
+                lock (sync)
+                {
+                    if (workerGeneration == generation)
+                    {
+                        pending = result;
+                        dataReady = true;
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Log.Error("ScoreCenter: loading failed: " + ex.Message);
+                lock (sync)
+                {
+                    if (workerGeneration == generation)
+                    {
+                        pendingError = ex.Message;
+                        errorReady = true;
+                    }
+                }
+            }
+        }
+
+        private void OnTimerTick(object sender, EventArgs e)
+        {
+            LoadResult result = null;
+            string error = null;
+            bool haveResult = false;
+            bool haveError = false;
+            lock (sync)
+            {
+                if (dataReady)
+                {
+                    result = pending;
+                    pending = null;
+                    dataReady = false;
+                    haveResult = true;
+                    loading = false;
+                }
+                if (errorReady)
+                {
+                    error = pendingError;
+                    pendingError = string.Empty;
+                    errorReady = false;
+                    haveError = true;
+                    loading = false;
+                }
+            }
+
+            if (haveError)
+            {
+                statusText = T("Error") + ": " + error;
+                PushHeaderProperties();
+            }
+            if (haveResult)
+            {
+                ApplyResult(result);
+            }
+        }
+
+        private void ApplyResult(LoadResult result)
+        {
+            if (result.LeaguesRefreshed && result.Leagues != null)
+            {
+                settings.SetCachedLeagues(result.Leagues);
+                settings.Save();
+            }
+            table = result.Table ?? new List<TeamRow>();
+            matches = result.Matches ?? new List<MatchRow>();
+            matchDay = result.MatchDay ?? string.Empty;
+            leagueName = result.LeagueName ?? string.Empty;
+            season = result.Season ?? string.Empty;
+            hasTable = result.HasTable;
+            lastUpdate = DateTime.Now.ToString("dd.MM.yyyy HH:mm", CultureInfo.CurrentCulture);
+            statusText = string.Empty;
+            if (selectedRow >= table.Count)
+            {
+                selectedRow = Math.Max(0, table.Count - 1);
+            }
+            RefreshView();
+        }
+
+        private void RefreshView()
+        {
+            string favorite = settings.FavoriteTeam;
+            for (int index = 0; index < table.Count; index++)
+            {
+                TeamRow row = table[index];
+                row.IsFavorite = ScoreCenterData.MatchesFavorite(row.TeamName, favorite);
+                row.IsSelected = index == selectedRow;
+            }
+            foreach (MatchRow match in matches)
+            {
+                match.IsFavorite = ScoreCenterData.MatchesFavorite(match.Home, favorite) ||
+                                   ScoreCenterData.MatchesFavorite(match.Away, favorite);
+            }
+            PushProperties();
+        }
+
+        private void PushHeaderProperties()
+        {
+            SetProperty("#ScoreCenter.League", LeagueTitle(settings != null ? settings.LeagueShortcut : "bl1"));
+            SetProperty("#ScoreCenter.LeagueName", leagueName);
+            SetProperty("#ScoreCenter.Season", ScoreCenterData.SeasonLabel(season));
+            SetProperty("#ScoreCenter.View", view);
+            SetProperty("#ScoreCenter.ViewName", view == "matches" ? T("Matches") : T("Table"));
+            SetProperty("#ScoreCenter.Status", statusText);
+            SetProperty("#ScoreCenter.LastUpdate", lastUpdate);
+        }
+
+        private void PushProperties()
+        {
+            PushHeaderProperties();
+            SetProperty("#ScoreCenter.MatchDay", matchDay);
+            SetProperty("#ScoreCenter.FavoriteTeam", settings.FavoriteTeam);
+            SetProperty("#ScoreCenter.FavoriteSet", string.IsNullOrEmpty(settings.FavoriteTeam) ? "false" : "true");
+            SetProperty("#ScoreCenter.Table.Available", hasTable ? "true" : "false");
+            SetProperty("#ScoreCenter.Table.Rows", table.Count.ToString(CultureInfo.InvariantCulture));
+            SetProperty("#ScoreCenter.Match.Rows", matches.Count.ToString(CultureInfo.InvariantCulture));
+
+            SetProperty("#ScoreCenter.Translation.Table", T("Table"));
+            SetProperty("#ScoreCenter.Translation.Matches", T("Matches"));
+            SetProperty("#ScoreCenter.Translation.Played", T("Played"));
+            SetProperty("#ScoreCenter.Translation.Won", T("Won"));
+            SetProperty("#ScoreCenter.Translation.Draw", T("Draw"));
+            SetProperty("#ScoreCenter.Translation.Lost", T("Lost"));
+            SetProperty("#ScoreCenter.Translation.Goals", T("Goals"));
+            SetProperty("#ScoreCenter.Translation.Diff", T("Diff"));
+            SetProperty("#ScoreCenter.Translation.Points", T("Points"));
+            SetProperty("#ScoreCenter.Translation.Loading", T("Loading"));
+            SetProperty("#ScoreCenter.Translation.NoData", T("NoData"));
+            SetProperty("#ScoreCenter.Translation.Error", T("Error"));
+            SetProperty("#ScoreCenter.Translation.NoTable", T("NoTable"));
+            SetProperty("#ScoreCenter.Translation.Favorite", T("Favorite"));
+            SetProperty("#ScoreCenter.Translation.Footer", T("Footer"));
+
+            PushTableRows();
+            PushMatchRows();
+        }
+
+        private void PushTableRows()
+        {
+            for (int index = 0; index < MaxTableRows; index++)
+            {
+                string prefix = "#ScoreCenter.Table.Row" + (index + 1).ToString(CultureInfo.InvariantCulture);
+                if (index < table.Count)
+                {
+                    TeamRow row = table[index];
+                    SetProperty(prefix + ".Enabled", "true");
+                    SetProperty(prefix + ".Rank", row.Rank.ToString(CultureInfo.InvariantCulture));
+                    SetProperty(prefix + ".Team", row.TeamName);
+                    SetProperty(prefix + ".ShortName", row.ShortName);
+                    SetProperty(prefix + ".Played", row.Played.ToString(CultureInfo.InvariantCulture));
+                    SetProperty(prefix + ".Won", row.Won.ToString(CultureInfo.InvariantCulture));
+                    SetProperty(prefix + ".Draw", row.Draw.ToString(CultureInfo.InvariantCulture));
+                    SetProperty(prefix + ".Lost", row.Lost.ToString(CultureInfo.InvariantCulture));
+                    SetProperty(prefix + ".Goals", row.GoalsText());
+                    SetProperty(prefix + ".GoalDiff", row.GoalDiffText());
+                    SetProperty(prefix + ".Points", row.Points.ToString(CultureInfo.InvariantCulture));
+                    SetProperty(prefix + ".IsFavorite", row.IsFavorite ? "true" : string.Empty);
+                    SetProperty(prefix + ".IsSelected", row.IsSelected ? "true" : string.Empty);
+                }
+                else
+                {
+                    SetProperty(prefix + ".Enabled", "false");
+                    SetProperty(prefix + ".Rank", string.Empty);
+                    SetProperty(prefix + ".Team", string.Empty);
+                    SetProperty(prefix + ".ShortName", string.Empty);
+                    SetProperty(prefix + ".Played", string.Empty);
+                    SetProperty(prefix + ".Won", string.Empty);
+                    SetProperty(prefix + ".Draw", string.Empty);
+                    SetProperty(prefix + ".Lost", string.Empty);
+                    SetProperty(prefix + ".Goals", string.Empty);
+                    SetProperty(prefix + ".GoalDiff", string.Empty);
+                    SetProperty(prefix + ".Points", string.Empty);
+                    SetProperty(prefix + ".IsFavorite", string.Empty);
+                    SetProperty(prefix + ".IsSelected", string.Empty);
+                }
+            }
+        }
+
+        private void PushMatchRows()
+        {
+            CultureInfo culture = CultureInfo.CurrentCulture;
+            for (int index = 0; index < MaxMatchRows; index++)
+            {
+                string prefix = "#ScoreCenter.Match.Row" + (index + 1).ToString(CultureInfo.InvariantCulture);
+                if (index < matches.Count)
+                {
+                    MatchRow match = matches[index];
+                    SetProperty(prefix + ".Enabled", "true");
+                    SetProperty(prefix + ".Home", match.Home);
+                    SetProperty(prefix + ".Away", match.Away);
+                    SetProperty(prefix + ".Score", match.ScoreText());
+                    SetProperty(prefix + ".Kickoff", match.Kickoff == DateTime.MinValue
+                        ? string.Empty
+                        : match.Kickoff.ToString("dd.MM. HH:mm", culture));
+                    SetProperty(prefix + ".KickoffTime", match.Kickoff == DateTime.MinValue
+                        ? string.Empty
+                        : match.Kickoff.ToString("HH:mm", culture));
+                    SetProperty(prefix + ".KickoffDate", match.Kickoff == DateTime.MinValue
+                        ? string.Empty
+                        : match.Kickoff.ToString("dd.MM.yyyy", culture));
+                    SetProperty(prefix + ".KickoffDay", match.Kickoff == DateTime.MinValue
+                        ? string.Empty
+                        : match.Kickoff.ToString("ddd", culture));
+                    SetProperty(prefix + ".IsFinished", match.Finished ? "true" : string.Empty);
+                    SetProperty(prefix + ".IsFavorite", match.IsFavorite ? "true" : string.Empty);
+                    SetProperty(prefix + ".Group", match.Group);
+                }
+                else
+                {
+                    SetProperty(prefix + ".Enabled", "false");
+                    SetProperty(prefix + ".Home", string.Empty);
+                    SetProperty(prefix + ".Away", string.Empty);
+                    SetProperty(prefix + ".Score", string.Empty);
+                    SetProperty(prefix + ".Kickoff", string.Empty);
+                    SetProperty(prefix + ".KickoffTime", string.Empty);
+                    SetProperty(prefix + ".KickoffDate", string.Empty);
+                    SetProperty(prefix + ".KickoffDay", string.Empty);
+                    SetProperty(prefix + ".IsFinished", string.Empty);
+                    SetProperty(prefix + ".IsFavorite", string.Empty);
+                    SetProperty(prefix + ".Group", string.Empty);
+                }
+            }
+        }
+
+        private void MoveSelection(int delta)
+        {
+            if (!string.Equals(view, "table", StringComparison.Ordinal) || table.Count == 0)
+            {
+                return;
+            }
+            int next = selectedRow + delta;
+            if (next < 0)
+            {
+                next = 0;
+            }
+            if (next > table.Count - 1)
+            {
+                next = table.Count - 1;
+            }
+            if (next != selectedRow)
+            {
+                selectedRow = next;
+                RefreshView();
+            }
+        }
+
+        private void ToggleView()
+        {
+            view = string.Equals(view, "table", StringComparison.Ordinal) ? "matches" : "table";
+            settings.View = view;
+            settings.Save();
+            PushProperties();
+        }
+
+        private void ToggleFavoriteForSelection()
+        {
+            if (!string.Equals(view, "table", StringComparison.Ordinal) || table.Count == 0 ||
+                selectedRow < 0 || selectedRow >= table.Count)
+            {
+                return;
+            }
+            string team = table[selectedRow].TeamName;
+            if (ScoreCenterData.MatchesFavorite(team, settings.FavoriteTeam))
+            {
+                settings.FavoriteTeam = string.Empty;
+            }
+            else
+            {
+                settings.FavoriteTeam = team;
+            }
+            settings.Save();
+            RefreshView();
+        }
+
+        private void CycleLeague()
+        {
+            string[] shortcuts = ScoreCenterData.SupportedShortcuts;
+            int current = 0;
+            for (int index = 0; index < shortcuts.Length; index++)
+            {
+                if (string.Equals(shortcuts[index], settings.LeagueShortcut, StringComparison.OrdinalIgnoreCase))
+                {
+                    current = index;
+                    break;
+                }
+            }
+            settings.LeagueShortcut = shortcuts[(current + 1) % shortcuts.Length];
+            settings.Season = string.Empty;
+            settings.Save();
+            selectedRow = 0;
+            table = new List<TeamRow>();
+            matches = new List<MatchRow>();
+            matchDay = string.Empty;
+            leagueName = string.Empty;
+            season = string.Empty;
+            hasTable = false;
+            lastUpdate = string.Empty;
+            PushProperties();
+            StartLoad();
+        }
+
+        private void OpenSettings()
+        {
+            using (ScoreCenterSetupForm form = new ScoreCenterSetupForm(settings))
+            {
+                if (form.ShowDialog() == System.Windows.Forms.DialogResult.OK)
+                {
+                    settings = ScoreCenterSettings.Load();
+                    view = settings.View;
+                    german = DetectGerman();
+                    selectedRow = 0;
+                    StartLoad();
+                    PushProperties();
+                }
+            }
+        }
+
+        private void SetProperty(string name, string value)
+        {
+            GUIPropertyManager.SetProperty(name, value ?? string.Empty);
+        }
+
+        public override void OnAction(MediaPortal.GUI.Library.Action action)
+        {
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_PREVIOUS_MENU)
+            {
+                GUIWindowManager.ShowPreviousWindow();
+                return;
+            }
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_MOVE_UP)
+            {
+                MoveSelection(-1);
+                return;
+            }
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_MOVE_DOWN)
+            {
+                MoveSelection(1);
+                return;
+            }
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_PAGE_UP)
+            {
+                MoveSelection(-5);
+                return;
+            }
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_PAGE_DOWN)
+            {
+                MoveSelection(5);
+                return;
+            }
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_MOVE_LEFT ||
+                action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_MOVE_RIGHT)
+            {
+                ToggleView();
+                return;
+            }
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_SELECT_ITEM)
+            {
+                ToggleFavoriteForSelection();
+                return;
+            }
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_CONTEXT_MENU ||
+                action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_SHOW_ACTIONMENU)
+            {
+                CycleLeague();
+                return;
+            }
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_SHOW_INFO)
+            {
+                OpenSettings();
+                return;
+            }
+            base.OnAction(action);
+        }
+
+        #region ISetupForm
+
+        public string PluginName()
+        {
+            return "ScoreCenter";
+        }
+
+        public string Description()
+        {
+            return "Football tables and matchdays from OpenLigaDB: Bundesliga 1-3 and DFB-Pokal.";
+        }
+
+        public string Author()
+        {
+            return "gheitmann";
+        }
+
+        public void ShowPlugin()
+        {
+            ScoreCenterSettings current = ScoreCenterSettings.Load();
+            using (ScoreCenterSetupForm form = new ScoreCenterSetupForm(current))
+            {
+                form.ShowDialog();
+            }
+        }
+
+        public bool CanEnable()
+        {
+            return true;
+        }
+
+        public int GetWindowId()
+        {
+            return WindowId;
+        }
+
+        public bool DefaultEnabled()
+        {
+            return true;
+        }
+
+        public bool HasSetup()
+        {
+            return true;
+        }
+
+        public bool GetHome(out string strButtonText, out string strButtonImage,
+            out string strButtonImageFocus, out string strPictureImage)
+        {
+            strButtonText = PluginName();
+            strButtonImage = string.Empty;
+            strButtonImageFocus = string.Empty;
+            strPictureImage = string.Empty;
+            return true;
+        }
+
+        #endregion
+    }
+}

@@ -1,0 +1,8 @@
+/nologo
+/target:exe
+/platform:anycpu
+/warn:0
+/out:"C:\OpenCode\ScoreCenter\tools\MakeIcons.exe"
+/reference:System.dll
+/reference:System.Drawing.dll
+"C:\OpenCode\ScoreCenter\tools\MakeIcons.cs"

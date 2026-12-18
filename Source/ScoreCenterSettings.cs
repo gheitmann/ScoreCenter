@@ -1,0 +1,159 @@
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.Text;
+using MediaPortal.Profile;
+
+namespace ScoreCenter
+{
+    public sealed class ScoreCenterSettings
+    {
+        public const string Section = "ScoreCenter";
+
+        public string LeagueShortcut = ScoreCenterData.ShortcutBundesliga;
+        public string Season = string.Empty;
+        public string FavoriteTeam = string.Empty;
+        public string View = "table";
+        public string CachedLeagues = string.Empty;
+        public string LeaguesUpdatedUtc = string.Empty;
+
+        public static ScoreCenterSettings Load()
+        {
+            ScoreCenterSettings settings = new ScoreCenterSettings();
+            try
+            {
+                using (Settings reader = new MPSettings())
+                {
+                    settings.LeagueShortcut = reader.GetValueAsString(Section, "league", ScoreCenterData.ShortcutBundesliga);
+                    settings.Season = reader.GetValueAsString(Section, "season", string.Empty);
+                    settings.FavoriteTeam = reader.GetValueAsString(Section, "favoriteTeam", string.Empty);
+                    settings.View = reader.GetValueAsString(Section, "view", "table");
+                    settings.CachedLeagues = reader.GetValueAsString(Section, "leagues", string.Empty);
+                    settings.LeaguesUpdatedUtc = reader.GetValueAsString(Section, "leaguesUpdatedUtc", string.Empty);
+                }
+            }
+            catch
+            {
+            }
+            settings.Normalize();
+            return settings;
+        }
+
+        public void Save()
+        {
+            Normalize();
+            try
+            {
+                using (Settings writer = new MPSettings())
+                {
+                    writer.SetValue(Section, "league", LeagueShortcut);
+                    writer.SetValue(Section, "season", Season);
+                    writer.SetValue(Section, "favoriteTeam", FavoriteTeam);
+                    writer.SetValue(Section, "view", View);
+                    writer.SetValue(Section, "leagues", CachedLeagues);
+                    writer.SetValue(Section, "leaguesUpdatedUtc", LeaguesUpdatedUtc);
+                }
+            }
+            catch
+            {
+            }
+        }
+
+        public void Normalize()
+        {
+            if (!ScoreCenterData.IsSupported(LeagueShortcut))
+            {
+                LeagueShortcut = ScoreCenterData.ShortcutBundesliga;
+            }
+            LeagueShortcut = LeagueShortcut.ToLowerInvariant();
+            if (!string.Equals(View, "matches", StringComparison.OrdinalIgnoreCase))
+            {
+                View = "table";
+            }
+            else
+            {
+                View = "matches";
+            }
+            if (Season == null)
+            {
+                Season = string.Empty;
+            }
+            Season = Season.Trim();
+            foreach (char c in Season)
+            {
+                if (!char.IsDigit(c))
+                {
+                    Season = string.Empty;
+                    break;
+                }
+            }
+            FavoriteTeam = (FavoriteTeam ?? string.Empty).Trim();
+            CachedLeagues = CachedLeagues ?? string.Empty;
+            LeaguesUpdatedUtc = LeaguesUpdatedUtc ?? string.Empty;
+        }
+
+        public DateTime LeaguesUpdatedTimeUtc()
+        {
+            DateTime parsed;
+            if (!string.IsNullOrEmpty(LeaguesUpdatedUtc) &&
+                DateTime.TryParse(LeaguesUpdatedUtc, CultureInfo.InvariantCulture,
+                    DateTimeStyles.AdjustToUniversal | DateTimeStyles.AssumeUniversal, out parsed))
+            {
+                return parsed;
+            }
+            return DateTime.MinValue;
+        }
+
+        /// <summary>League list is stored as newline separated "shortcut|season|name|leagueId" lines.</summary>
+        public List<LeagueEntry> GetCachedLeagues()
+        {
+            return ParseCachedLeagues(CachedLeagues);
+        }
+
+        public static List<LeagueEntry> ParseCachedLeagues(string cached)
+        {
+            List<LeagueEntry> entries = new List<LeagueEntry>();
+            if (string.IsNullOrEmpty(cached))
+            {
+                return entries;
+            }
+            foreach (string line in cached.Split(new[] { '\n' }, StringSplitOptions.RemoveEmptyEntries))
+            {
+                string[] parts = line.Trim().Split(new[] { '|' }, 4);
+                if (parts.Length < 3 || !ScoreCenterData.IsSupported(parts[0]))
+                {
+                    continue;
+                }
+                LeagueEntry entry = new LeagueEntry();
+                entry.Shortcut = parts[0];
+                entry.Season = parts[1];
+                entry.Name = parts[2];
+                int id;
+                if (parts.Length >= 4 && int.TryParse(parts[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out id))
+                {
+                    entry.LeagueId = id;
+                }
+                entries.Add(entry);
+            }
+            return entries;
+        }
+
+        public void SetCachedLeagues(List<LeagueEntry> leagues)
+        {
+            if (leagues == null)
+            {
+                return;
+            }
+            StringBuilder builder = new StringBuilder();
+            foreach (LeagueEntry entry in leagues)
+            {
+                builder.Append(entry.Shortcut).Append('|')
+                       .Append(entry.Season).Append('|')
+                       .Append((entry.Name ?? string.Empty).Replace("|", "/").Replace("\r", " ").Replace("\n", " ")).Append('|')
+                       .Append(entry.LeagueId.ToString(CultureInfo.InvariantCulture)).Append('\n');
+            }
+            CachedLeagues = builder.ToString();
+            LeaguesUpdatedUtc = DateTime.UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ", CultureInfo.InvariantCulture);
+        }
+    }
+}

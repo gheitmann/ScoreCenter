@@ -1,0 +1,7 @@
+dist/
+*.user
+*.suo
+build-local.rsp
+Tests/*.exe
+Tests/bin/
+tools/*.exe
