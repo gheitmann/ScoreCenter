@@ -117,6 +117,34 @@ namespace ScoreCenter
             return false;
         }
 
+        /// <summary>Country or region of the OpenLigaDB competition (English name, localised in the window).</summary>
+        public static string CountryFor(string shortcut)
+        {
+            switch (string.IsNullOrEmpty(shortcut) ? string.Empty : shortcut.ToLowerInvariant())
+            {
+                case ShortcutBundesliga:
+                case ShortcutBundesliga2:
+                case ShortcutLiga3:
+                case ShortcutDfbPokal:
+                case ShortcutFrauenBundesliga:
+                case ShortcutDfbPokalFrauen:
+                case ShortcutDel:
+                case ShortcutDel2:
+                    return "Germany";
+                case ShortcutChampionsLeague:
+                case ShortcutEuropaLeague:
+                case ShortcutConferenceLeague:
+                case ShortcutWomenChampionsLeague:
+                case ShortcutChampionsHockeyLeague:
+                    return "Europe";
+                case ShortcutEredivisie:
+                    return "Netherlands";
+                case ShortcutPremierLeague:
+                    return "England";
+            }
+            return string.Empty;
+        }
+
         public static bool IsCup(string shortcut)
         {
             if (string.IsNullOrEmpty(shortcut))

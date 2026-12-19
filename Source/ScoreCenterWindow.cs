@@ -163,6 +163,13 @@ namespace ScoreCenter
 
         private string LeagueTitle(string shortcut)
         {
+            string title = LeagueNameOf(shortcut);
+            string country = CountryName(shortcut);
+            return string.IsNullOrEmpty(country) ? title : title + " (" + country + ")";
+        }
+
+        private string LeagueNameOf(string shortcut)
+        {
             switch (shortcut)
             {
                 case "bl1": return german ? "Bundesliga" : "Bundesliga";
@@ -186,6 +193,33 @@ namespace ScoreCenter
                 return EspnData.TitleFor(shortcut);
             }
             return shortcut;
+        }
+
+        /// <summary>Country or region of the competition, following the MediaPortal GUI language.</summary>
+        private string CountryName(string shortcut)
+        {
+            string name = EspnData.IsEspn(shortcut) ? EspnData.CountryFor(shortcut) : ScoreCenterData.CountryFor(shortcut);
+            switch (name)
+            {
+                case "Germany": return german ? "Deutschland" : "Germany";
+                case "Europe": return german ? "Europa" : "Europe";
+                case "Netherlands": return german ? "Niederlande" : "Netherlands";
+                case "England": return german ? "England" : "England";
+                case "Spain": return german ? "Spanien" : "Spain";
+                case "Italy": return german ? "Italien" : "Italy";
+                case "France": return german ? "Frankreich" : "France";
+                case "Portugal": return german ? "Portugal" : "Portugal";
+                case "Turkey": return german ? "T\u00fcrkei" : "Turkey";
+                case "Belgium": return german ? "Belgien" : "Belgium";
+                case "Scotland": return german ? "Schottland" : "Scotland";
+                case "Greece": return german ? "Griechenland" : "Greece";
+                case "Denmark": return german ? "D\u00e4nemark" : "Denmark";
+                case "Norway": return german ? "Norwegen" : "Norway";
+                case "Sweden": return german ? "Schweden" : "Sweden";
+                case "Russia": return german ? "Russland" : "Russia";
+                case "Austria": return german ? "\u00d6sterreich" : "Austria";
+            }
+            return name;
         }
 
         private void StartLoad()
@@ -537,7 +571,9 @@ namespace ScoreCenter
 
         private void PushHeaderProperties()
         {
-            SetProperty("#ScoreCenter.League", LeagueTitle(settings != null ? settings.LeagueShortcut : "bl1"));
+            string currentShortcut = settings != null ? settings.LeagueShortcut : "bl1";
+            SetProperty("#ScoreCenter.League", LeagueTitle(currentShortcut));
+            SetProperty("#ScoreCenter.Country", CountryName(currentShortcut));
             SetProperty("#ScoreCenter.LeagueName", leagueName);
             SetProperty("#ScoreCenter.Season", ScoreCenterData.SeasonLabel(season));
             SetProperty("#ScoreCenter.View", view);

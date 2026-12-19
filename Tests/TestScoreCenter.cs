@@ -219,6 +219,28 @@ namespace ScoreCenterTests
                 "ESPN slugs are recognised, OpenLigaDB shortcuts are not");
             Check(EspnData.SupportedShortcuts().Length == 21, "21 ESPN leagues (" + EspnData.SupportedShortcuts().Length + ")");
             Check(EspnData.TitleFor("esp.1") == "LaLiga" && EspnData.TitleFor("ita.1") == "Serie A", "ESPN league titles");
+
+            // Country of each competition (shown behind the league name)
+            Check(ScoreCenterData.CountryFor("bl1") == "Germany" && ScoreCenterData.CountryFor("del2") == "Germany",
+                "OpenLigaDB German competitions carry Germany");
+            Check(ScoreCenterData.CountryFor("ucl") == "Europe" && ScoreCenterData.CountryFor("chl") == "Europe",
+                "UEFA and hockey CHL competitions carry Europe");
+            Check(ScoreCenterData.CountryFor("ere") == "Netherlands" && ScoreCenterData.CountryFor("pl") == "England",
+                "eredivisie and premier league countries");
+            Check(EspnData.CountryFor("esp.1") == "Spain" && EspnData.CountryFor("ita.2") == "Italy" &&
+                  EspnData.CountryFor("aut.1") == "Austria" && EspnData.CountryFor("eng.w.1") == "England",
+                "ESPN league countries");
+            Check(EspnData.CountryFor("bl1") == "" && ScoreCenterData.CountryFor("esp.1") == "",
+                "providers do not claim foreign shortcuts");
+            int withCountry = 0;
+            foreach (string shortcut in ScoreCenterSettings.AllShortcuts())
+            {
+                if (ScoreCenterData.CountryFor(shortcut).Length > 0 || EspnData.CountryFor(shortcut).Length > 0)
+                {
+                    withCountry++;
+                }
+            }
+            Check(withCountry == 36, "every competition has a country (" + withCountry + ")");
             Check(EspnData.WeekStart(new DateTime(2026, 12, 19)) == new DateTime(2026, 12, 15), "week starts on Tuesday (got " + EspnData.WeekStart(new DateTime(2026, 12, 19)).ToString("yyyy-MM-dd") + ")");
             Check(EspnData.WeekLabel(new DateTime(2026, 12, 15)) == "15.12. - 21.12.", "week label");
             Check(EspnData.WeekStarts(2026).Count == EspnData.WeekLabels(2026).Count && EspnData.WeekStarts(2026).Count >= 52, "season has 52+ week windows (" + EspnData.WeekStarts(2026).Count + ")");

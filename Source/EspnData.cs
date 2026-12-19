@@ -9,11 +9,13 @@ namespace ScoreCenter
     {
         public readonly string Slug;
         public readonly string Name;
+        public readonly string Country;
 
-        public EspnLeague(string slug, string name)
+        public EspnLeague(string slug, string name, string country)
         {
             Slug = slug;
             Name = name;
+            Country = country;
         }
     }
 
@@ -26,28 +28,44 @@ namespace ScoreCenter
         /// <summary>Leagues OpenLigaDB no longer carries (current season). The shortcut is the ESPN slug.</summary>
         public static readonly EspnLeague[] Leagues =
         {
-            new EspnLeague("esp.1", "LaLiga"),
-            new EspnLeague("ita.1", "Serie A"),
-            new EspnLeague("fra.1", "Ligue 1"),
-            new EspnLeague("por.1", "Primeira Liga"),
-            new EspnLeague("tur.1", "S\u00fcper Lig"),
-            new EspnLeague("bel.1", "Pro League"),
-            new EspnLeague("sco.1", "Scottish Premiership"),
-            new EspnLeague("gre.1", "Super League"),
-            new EspnLeague("den.1", "Superliga"),
-            new EspnLeague("nor.1", "Eliteserien"),
-            new EspnLeague("swe.1", "Allsvenskan"),
-            new EspnLeague("rus.1", "Premier Liga"),
-            new EspnLeague("aut.1", "Bundesliga \u00d6sterreich"),
-            new EspnLeague("eng.2", "Championship"),
-            new EspnLeague("esp.2", "LaLiga 2"),
-            new EspnLeague("ita.2", "Serie B"),
-            new EspnLeague("fra.2", "Ligue 2"),
-            new EspnLeague("ned.2", "Eerste Divisie"),
-            new EspnLeague("eng.w.1", "Women's Super League"),
-            new EspnLeague("esp.w.1", "Liga F"),
-            new EspnLeague("fra.w.1", "Premi\u00e8re Ligue")
+            new EspnLeague("esp.1", "LaLiga", "Spain"),
+            new EspnLeague("ita.1", "Serie A", "Italy"),
+            new EspnLeague("fra.1", "Ligue 1", "France"),
+            new EspnLeague("por.1", "Primeira Liga", "Portugal"),
+            new EspnLeague("tur.1", "S\u00fcper Lig", "Turkey"),
+            new EspnLeague("bel.1", "Pro League", "Belgium"),
+            new EspnLeague("sco.1", "Scottish Premiership", "Scotland"),
+            new EspnLeague("gre.1", "Super League", "Greece"),
+            new EspnLeague("den.1", "Superliga", "Denmark"),
+            new EspnLeague("nor.1", "Eliteserien", "Norway"),
+            new EspnLeague("swe.1", "Allsvenskan", "Sweden"),
+            new EspnLeague("rus.1", "Premier Liga", "Russia"),
+            new EspnLeague("aut.1", "Bundesliga \u00d6sterreich", "Austria"),
+            new EspnLeague("eng.2", "Championship", "England"),
+            new EspnLeague("esp.2", "LaLiga 2", "Spain"),
+            new EspnLeague("ita.2", "Serie B", "Italy"),
+            new EspnLeague("fra.2", "Ligue 2", "France"),
+            new EspnLeague("ned.2", "Eerste Divisie", "Netherlands"),
+            new EspnLeague("eng.w.1", "Women's Super League", "England"),
+            new EspnLeague("esp.w.1", "Liga F", "Spain"),
+            new EspnLeague("fra.w.1", "Premi\u00e8re Ligue", "France")
         };
+
+        /// <summary>Country of the league (English name, localised in the window), empty when unknown.</summary>
+        public static string CountryFor(string shortcut)
+        {
+            if (!string.IsNullOrEmpty(shortcut))
+            {
+                foreach (EspnLeague league in Leagues)
+                {
+                    if (string.Equals(league.Slug, shortcut, StringComparison.OrdinalIgnoreCase))
+                    {
+                        return league.Country;
+                    }
+                }
+            }
+            return string.Empty;
+        }
 
         public static string[] SupportedShortcuts()
         {

@@ -25,9 +25,9 @@ win and those skins keep their own files untouched.
 ## Global properties
 
 ```
-#ScoreCenter.League            Bundesliga | 2. Bundesliga | 3. Liga | DFB-Pokal | Champions League | Europa League |
-                               Conference League | Eredivisie | Premier League | Frauen-Bundesliga | DFB-Pokal Frauen |
-                               Champions League Frauen | DEL | DEL2 | Champions Hockey League
+#ScoreCenter.League            league title with country: Bundesliga (Deutschland) | Champions League (Europa) |
+                               LaLiga (Spanien) | ... (country name follows the MediaPortal GUI language)
+#ScoreCenter.Country           country or region of the current competition: Deutschland | Europa | Spanien | ...
 #ScoreCenter.LeagueName        league name as delivered by the API (ESPN leagues: the static title, e.g. LaLiga)
 #ScoreCenter.Season            2026/2027
 #ScoreCenter.View              table | matches

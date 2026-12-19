@@ -29,6 +29,11 @@ OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
   Without a tick every competition is offered; the running competition is
   always part of the list. The selection replaces the former one-by-one
   switch.
+- Country behind the league name: `#ScoreCenter.League` reads
+  `Bundesliga (Deutschland)`, `Champions League (Europa)`, `LaLiga (Spanien)`
+  (English names with an English GUI); `#ScoreCenter.Country` carries the
+  country alone. The competition list in the selection dialog uses the same
+  titles.
 - Season selection; default is the current season of the selected competition
   (ESPN: the four most recent season years).
 - League table: rank, club, played, won, drawn, lost, goals, goal difference,
