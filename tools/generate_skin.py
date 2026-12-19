@@ -8,7 +8,7 @@ without touching the plugin.
 
 import pathlib
 
-MAX_TABLE_ROWS = 20
+MAX_TABLE_ROWS = 36
 MAX_MATCH_ROWS = 32
 
 TABLE_COLUMNS = [
@@ -31,8 +31,8 @@ MATCH_COLUMNS = [
     ("Away", 1636, 210, "left"),
 ]
 
-TABLE_TOP = 190
-TABLE_ROW_HEIGHT = 36
+TABLE_TOP = 178
+TABLE_ROW_HEIGHT = 24
 
 MATCH_TOP = 222
 MATCH_ROW_HEIGHT = 24
@@ -135,14 +135,14 @@ def build():
         y = TABLE_TOP + (index - 1) * TABLE_ROW_HEIGHT
         enabled = "string.equals(%s.Enabled,true)" % prefix
         controls.append(label("table row %d selected marker" % index, 80, y, 24,
-                              TABLE_ROW_HEIGHT, "font12", "ffd24a", "left", "&#187;",
+                              TABLE_ROW_HEIGHT, "font10", "ffd24a", "left", "&#187;",
                               visible="string.equals(%s.IsSelected,true)" % prefix))
         for key, x, width, align in TABLE_COLUMNS:
             controls.append(label("table row %d %s" % (index, key), x, y, width,
-                                  TABLE_ROW_HEIGHT, "font12", "ffffffff", align,
+                                  TABLE_ROW_HEIGHT, "font10", "ffffffff", align,
                                   "%s.%s" % (prefix, key), visible=enabled))
         controls.append(label("table row %d favorite marker" % index, 584, y, 32,
-                              TABLE_ROW_HEIGHT, "font12", "ffd24a", "center", "&#9733;",
+                              TABLE_ROW_HEIGHT, "font10", "ffd24a", "center", "&#9733;",
                               visible="string.equals(%s.IsFavorite,true)" % prefix))
 
     controls.append(label("no table note", 154, TABLE_TOP, 900, 36, "font12", "80ffffff",
@@ -161,7 +161,7 @@ def build():
                                   MATCH_ROW_HEIGHT, "font10", "ffffffff", align,
                                   "%s.%s" % (prefix, key), visible=enabled))
 
-    controls.append(label("footer", 80, 1034, 1760, 32, "font10", "80ffffff", "left",
+    controls.append(label("footer", 80, 1044, 1760, 32, "font10", "80ffffff", "left",
                           "#ScoreCenter.Translation.Footer", control_id=5))
 
     window = "\n".join([

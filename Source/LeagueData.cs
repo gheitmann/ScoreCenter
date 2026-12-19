@@ -81,8 +81,25 @@ namespace ScoreCenter
         public const string ShortcutDfbPokal = "dfb";
         public const string ShortcutChampionsLeague = "ucl";
         public const string ShortcutEuropaLeague = "uel2026";
+        public const string ShortcutConferenceLeague = "uecl2026";
+        public const string ShortcutEredivisie = "ere";
+        public const string ShortcutPremierLeague = "pl";
+        public const string ShortcutFrauenBundesliga = "ffb1";
+        public const string ShortcutDfbPokalFrauen = "dfbf";
+        public const string ShortcutWomenChampionsLeague = "wcl";
+        public const string ShortcutDel = "del";
+        public const string ShortcutDel2 = "del2";
+        public const string ShortcutChampionsHockeyLeague = "chl";
 
-        public static readonly string[] SupportedShortcuts = { "bl1", "bl2", "bl3", "dfb", "ucl", "uel2026" };
+        public static readonly string[] SupportedShortcuts =
+        {
+            "bl1", "bl2", "bl3", "dfb", "ucl", "uel2026", "uecl2026",
+            "ere", "pl", "ffb1", "dfbf", "wcl",
+            "del", "del2", "chl"
+        };
+
+        /// <summary>Cup competitions: the API returns a table, but it is not a league table.</summary>
+        public static readonly string[] CupShortcuts = { "dfb", "dfbf" };
 
         public static bool IsSupported(string shortcut)
         {
@@ -100,9 +117,25 @@ namespace ScoreCenter
             return false;
         }
 
+        public static bool IsCup(string shortcut)
+        {
+            if (string.IsNullOrEmpty(shortcut))
+            {
+                return false;
+            }
+            foreach (string item in CupShortcuts)
+            {
+                if (string.Equals(item, shortcut, StringComparison.OrdinalIgnoreCase))
+                {
+                    return true;
+                }
+            }
+            return false;
+        }
+
         public static bool HasTable(string shortcut)
         {
-            return !string.Equals(shortcut, ShortcutDfbPokal, StringComparison.OrdinalIgnoreCase);
+            return !IsCup(shortcut);
         }
 
         /// <summary>

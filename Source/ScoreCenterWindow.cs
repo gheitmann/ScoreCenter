@@ -12,7 +12,7 @@ namespace ScoreCenter
     public class ScoreCenterWindow : GUIWindow, ISetupForm
     {
         private const int WindowId = 7979;
-        private const int MaxTableRows = 20;
+        private const int MaxTableRows = 36;
         private const int MaxMatchRows = 32;
 
         [SkinControl(4)] protected GUILabelControl headerLabel = null;
@@ -167,6 +167,15 @@ namespace ScoreCenter
                 case "dfb": return "DFB-Pokal";
                 case "ucl": return "Champions League";
                 case "uel2026": return "Europa League";
+                case "uecl2026": return "Conference League";
+                case "ere": return "Eredivisie";
+                case "pl": return "Premier League";
+                case "ffb1": return german ? "Frauen-Bundesliga" : "Women's Bundesliga";
+                case "dfbf": return "DFB-Pokal Frauen";
+                case "wcl": return german ? "Champions League Frauen" : "Women's Champions League";
+                case "del": return "DEL";
+                case "del2": return "DEL2";
+                case "chl": return "Champions Hockey League";
             }
             return shortcut;
         }

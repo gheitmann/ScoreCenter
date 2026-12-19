@@ -213,10 +213,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -227,10 +227,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row1.Rank</label>
@@ -241,10 +241,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row1.Team</label>
@@ -255,10 +255,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row1.Played</label>
@@ -269,10 +269,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row1.Won</label>
@@ -283,10 +283,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row1.Draw</label>
@@ -297,10 +297,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row1.Lost</label>
@@ -311,10 +311,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row1.Goals</label>
@@ -325,10 +325,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row1.GoalDiff</label>
@@ -339,10 +339,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row1.Points</label>
@@ -353,10 +353,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -367,10 +367,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -381,10 +381,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row2.Rank</label>
@@ -395,10 +395,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row2.Team</label>
@@ -409,10 +409,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row2.Played</label>
@@ -423,10 +423,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row2.Won</label>
@@ -437,10 +437,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row2.Draw</label>
@@ -451,10 +451,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row2.Lost</label>
@@ -465,10 +465,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row2.Goals</label>
@@ -479,10 +479,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row2.GoalDiff</label>
@@ -493,10 +493,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row2.Points</label>
@@ -507,10 +507,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>226</posY>
+      <posY>202</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -521,10 +521,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -535,10 +535,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row3.Rank</label>
@@ -549,10 +549,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row3.Team</label>
@@ -563,10 +563,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row3.Played</label>
@@ -577,10 +577,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row3.Won</label>
@@ -591,10 +591,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row3.Draw</label>
@@ -605,10 +605,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row3.Lost</label>
@@ -619,10 +619,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row3.Goals</label>
@@ -633,10 +633,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row3.GoalDiff</label>
@@ -647,10 +647,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row3.Points</label>
@@ -661,10 +661,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>262</posY>
+      <posY>226</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -675,10 +675,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -689,10 +689,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row4.Rank</label>
@@ -703,10 +703,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row4.Team</label>
@@ -717,10 +717,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row4.Played</label>
@@ -731,10 +731,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row4.Won</label>
@@ -745,10 +745,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row4.Draw</label>
@@ -759,10 +759,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row4.Lost</label>
@@ -773,10 +773,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row4.Goals</label>
@@ -787,10 +787,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row4.GoalDiff</label>
@@ -801,10 +801,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row4.Points</label>
@@ -815,10 +815,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>298</posY>
+      <posY>250</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -829,10 +829,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -843,10 +843,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row5.Rank</label>
@@ -857,10 +857,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row5.Team</label>
@@ -871,10 +871,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row5.Played</label>
@@ -885,10 +885,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row5.Won</label>
@@ -899,10 +899,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row5.Draw</label>
@@ -913,10 +913,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row5.Lost</label>
@@ -927,10 +927,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row5.Goals</label>
@@ -941,10 +941,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row5.GoalDiff</label>
@@ -955,10 +955,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row5.Points</label>
@@ -969,10 +969,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>334</posY>
+      <posY>274</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -983,10 +983,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -997,10 +997,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row6.Rank</label>
@@ -1011,10 +1011,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row6.Team</label>
@@ -1025,10 +1025,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row6.Played</label>
@@ -1039,10 +1039,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row6.Won</label>
@@ -1053,10 +1053,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row6.Draw</label>
@@ -1067,10 +1067,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row6.Lost</label>
@@ -1081,10 +1081,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row6.Goals</label>
@@ -1095,10 +1095,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row6.GoalDiff</label>
@@ -1109,10 +1109,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row6.Points</label>
@@ -1123,10 +1123,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>370</posY>
+      <posY>298</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -1137,10 +1137,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -1151,10 +1151,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row7.Rank</label>
@@ -1165,10 +1165,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row7.Team</label>
@@ -1179,10 +1179,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row7.Played</label>
@@ -1193,10 +1193,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row7.Won</label>
@@ -1207,10 +1207,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row7.Draw</label>
@@ -1221,10 +1221,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row7.Lost</label>
@@ -1235,10 +1235,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row7.Goals</label>
@@ -1249,10 +1249,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row7.GoalDiff</label>
@@ -1263,10 +1263,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row7.Points</label>
@@ -1277,10 +1277,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>406</posY>
+      <posY>322</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -1291,10 +1291,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -1305,10 +1305,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row8.Rank</label>
@@ -1319,10 +1319,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row8.Team</label>
@@ -1333,10 +1333,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row8.Played</label>
@@ -1347,10 +1347,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row8.Won</label>
@@ -1361,10 +1361,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row8.Draw</label>
@@ -1375,10 +1375,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row8.Lost</label>
@@ -1389,10 +1389,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row8.Goals</label>
@@ -1403,10 +1403,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row8.GoalDiff</label>
@@ -1417,10 +1417,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row8.Points</label>
@@ -1431,10 +1431,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>442</posY>
+      <posY>346</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -1445,10 +1445,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -1459,10 +1459,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row9.Rank</label>
@@ -1473,10 +1473,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row9.Team</label>
@@ -1487,10 +1487,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row9.Played</label>
@@ -1501,10 +1501,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row9.Won</label>
@@ -1515,10 +1515,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row9.Draw</label>
@@ -1529,10 +1529,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row9.Lost</label>
@@ -1543,10 +1543,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row9.Goals</label>
@@ -1557,10 +1557,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row9.GoalDiff</label>
@@ -1571,10 +1571,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row9.Points</label>
@@ -1585,10 +1585,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>478</posY>
+      <posY>370</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -1599,10 +1599,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -1613,10 +1613,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row10.Rank</label>
@@ -1627,10 +1627,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row10.Team</label>
@@ -1641,10 +1641,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row10.Played</label>
@@ -1655,10 +1655,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row10.Won</label>
@@ -1669,10 +1669,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row10.Draw</label>
@@ -1683,10 +1683,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row10.Lost</label>
@@ -1697,10 +1697,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row10.Goals</label>
@@ -1711,10 +1711,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row10.GoalDiff</label>
@@ -1725,10 +1725,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row10.Points</label>
@@ -1739,10 +1739,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>514</posY>
+      <posY>394</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -1753,10 +1753,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -1767,10 +1767,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row11.Rank</label>
@@ -1781,10 +1781,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row11.Team</label>
@@ -1795,10 +1795,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row11.Played</label>
@@ -1809,10 +1809,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row11.Won</label>
@@ -1823,10 +1823,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row11.Draw</label>
@@ -1837,10 +1837,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row11.Lost</label>
@@ -1851,10 +1851,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row11.Goals</label>
@@ -1865,10 +1865,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row11.GoalDiff</label>
@@ -1879,10 +1879,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row11.Points</label>
@@ -1893,10 +1893,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>550</posY>
+      <posY>418</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -1907,10 +1907,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -1921,10 +1921,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row12.Rank</label>
@@ -1935,10 +1935,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row12.Team</label>
@@ -1949,10 +1949,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row12.Played</label>
@@ -1963,10 +1963,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row12.Won</label>
@@ -1977,10 +1977,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row12.Draw</label>
@@ -1991,10 +1991,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row12.Lost</label>
@@ -2005,10 +2005,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row12.Goals</label>
@@ -2019,10 +2019,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row12.GoalDiff</label>
@@ -2033,10 +2033,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row12.Points</label>
@@ -2047,10 +2047,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>586</posY>
+      <posY>442</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -2061,10 +2061,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -2075,10 +2075,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row13.Rank</label>
@@ -2089,10 +2089,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row13.Team</label>
@@ -2103,10 +2103,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row13.Played</label>
@@ -2117,10 +2117,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row13.Won</label>
@@ -2131,10 +2131,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row13.Draw</label>
@@ -2145,10 +2145,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row13.Lost</label>
@@ -2159,10 +2159,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row13.Goals</label>
@@ -2173,10 +2173,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row13.GoalDiff</label>
@@ -2187,10 +2187,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row13.Points</label>
@@ -2201,10 +2201,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>622</posY>
+      <posY>466</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -2215,10 +2215,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -2229,10 +2229,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row14.Rank</label>
@@ -2243,10 +2243,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row14.Team</label>
@@ -2257,10 +2257,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row14.Played</label>
@@ -2271,10 +2271,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row14.Won</label>
@@ -2285,10 +2285,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row14.Draw</label>
@@ -2299,10 +2299,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row14.Lost</label>
@@ -2313,10 +2313,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row14.Goals</label>
@@ -2327,10 +2327,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row14.GoalDiff</label>
@@ -2341,10 +2341,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row14.Points</label>
@@ -2355,10 +2355,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>658</posY>
+      <posY>490</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -2369,10 +2369,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -2383,10 +2383,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row15.Rank</label>
@@ -2397,10 +2397,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row15.Team</label>
@@ -2411,10 +2411,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row15.Played</label>
@@ -2425,10 +2425,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row15.Won</label>
@@ -2439,10 +2439,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row15.Draw</label>
@@ -2453,10 +2453,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row15.Lost</label>
@@ -2467,10 +2467,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row15.Goals</label>
@@ -2481,10 +2481,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row15.GoalDiff</label>
@@ -2495,10 +2495,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row15.Points</label>
@@ -2509,10 +2509,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>694</posY>
+      <posY>514</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -2523,10 +2523,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -2537,10 +2537,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row16.Rank</label>
@@ -2551,10 +2551,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row16.Team</label>
@@ -2565,10 +2565,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row16.Played</label>
@@ -2579,10 +2579,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row16.Won</label>
@@ -2593,10 +2593,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row16.Draw</label>
@@ -2607,10 +2607,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row16.Lost</label>
@@ -2621,10 +2621,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row16.Goals</label>
@@ -2635,10 +2635,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row16.GoalDiff</label>
@@ -2649,10 +2649,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row16.Points</label>
@@ -2663,10 +2663,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>730</posY>
+      <posY>538</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -2677,10 +2677,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -2691,10 +2691,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row17.Rank</label>
@@ -2705,10 +2705,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row17.Team</label>
@@ -2719,10 +2719,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row17.Played</label>
@@ -2733,10 +2733,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row17.Won</label>
@@ -2747,10 +2747,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row17.Draw</label>
@@ -2761,10 +2761,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row17.Lost</label>
@@ -2775,10 +2775,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row17.Goals</label>
@@ -2789,10 +2789,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row17.GoalDiff</label>
@@ -2803,10 +2803,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row17.Points</label>
@@ -2817,10 +2817,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>766</posY>
+      <posY>562</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -2831,10 +2831,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -2845,10 +2845,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row18.Rank</label>
@@ -2859,10 +2859,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row18.Team</label>
@@ -2873,10 +2873,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row18.Played</label>
@@ -2887,10 +2887,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row18.Won</label>
@@ -2901,10 +2901,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row18.Draw</label>
@@ -2915,10 +2915,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row18.Lost</label>
@@ -2929,10 +2929,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row18.Goals</label>
@@ -2943,10 +2943,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row18.GoalDiff</label>
@@ -2957,10 +2957,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row18.Points</label>
@@ -2971,10 +2971,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>802</posY>
+      <posY>586</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -2985,10 +2985,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -2999,10 +2999,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row19.Rank</label>
@@ -3013,10 +3013,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row19.Team</label>
@@ -3027,10 +3027,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row19.Played</label>
@@ -3041,10 +3041,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row19.Won</label>
@@ -3055,10 +3055,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row19.Draw</label>
@@ -3069,10 +3069,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row19.Lost</label>
@@ -3083,10 +3083,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row19.Goals</label>
@@ -3097,10 +3097,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row19.GoalDiff</label>
@@ -3111,10 +3111,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row19.Points</label>
@@ -3125,10 +3125,10 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>838</posY>
+      <posY>610</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
@@ -3139,10 +3139,10 @@
       <type>label</type>
       <id>0</id>
       <posX>80</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>24</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
@@ -3153,10 +3153,10 @@
       <type>label</type>
       <id>0</id>
       <posX>106</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>44</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
       <label>#ScoreCenter.Table.Row20.Rank</label>
@@ -3167,10 +3167,10 @@
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>430</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#ScoreCenter.Table.Row20.Team</label>
@@ -3181,10 +3181,10 @@
       <type>label</type>
       <id>0</id>
       <posX>626</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>56</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row20.Played</label>
@@ -3195,10 +3195,10 @@
       <type>label</type>
       <id>0</id>
       <posX>684</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row20.Won</label>
@@ -3209,10 +3209,10 @@
       <type>label</type>
       <id>0</id>
       <posX>734</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row20.Draw</label>
@@ -3223,10 +3223,10 @@
       <type>label</type>
       <id>0</id>
       <posX>784</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>50</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row20.Lost</label>
@@ -3237,10 +3237,10 @@
       <type>label</type>
       <id>0</id>
       <posX>836</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>96</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row20.Goals</label>
@@ -3251,10 +3251,10 @@
       <type>label</type>
       <id>0</id>
       <posX>934</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>66</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row20.GoalDiff</label>
@@ -3265,10 +3265,10 @@
       <type>label</type>
       <id>0</id>
       <posX>1002</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>64</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#ScoreCenter.Table.Row20.Points</label>
@@ -3279,21 +3279,2485 @@
       <type>label</type>
       <id>0</id>
       <posX>584</posX>
-      <posY>874</posY>
+      <posY>634</posY>
       <width>32</width>
-      <height>36</height>
-      <font>font12</font>
+      <height>24</height>
+      <font>font10</font>
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
       <visible>string.equals(#ScoreCenter.Table.Row20.IsFavorite,true)</visible>
     </control>
     <control>
+      <description>table row 21 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>658</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>658</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row21.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>658</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row21.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>658</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row21.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>658</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row21.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>658</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row21.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>658</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row21.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>658</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row21.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>658</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row21.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>658</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row21.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 21 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>658</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row21.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>682</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>682</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row22.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>682</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row22.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>682</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row22.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>682</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row22.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>682</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row22.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>682</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row22.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>682</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row22.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>682</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row22.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>682</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row22.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 22 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>682</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row22.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>706</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>706</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row23.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>706</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row23.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>706</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row23.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>706</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row23.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>706</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row23.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>706</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row23.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>706</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row23.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>706</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row23.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>706</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row23.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 23 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>706</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row23.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>730</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>730</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row24.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>730</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row24.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>730</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row24.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>730</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row24.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>730</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row24.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>730</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row24.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>730</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row24.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>730</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row24.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>730</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row24.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 24 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>730</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row24.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>754</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>754</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row25.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>754</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row25.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>754</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row25.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>754</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row25.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>754</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row25.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>754</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row25.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>754</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row25.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>754</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row25.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>754</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row25.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 25 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>754</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row25.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>778</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>778</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row26.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>778</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row26.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>778</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row26.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>778</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row26.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>778</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row26.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>778</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row26.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>778</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row26.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>778</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row26.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>778</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row26.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 26 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>778</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row26.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>802</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>802</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row27.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>802</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row27.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>802</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row27.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>802</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row27.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>802</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row27.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>802</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row27.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>802</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row27.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>802</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row27.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>802</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row27.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 27 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>802</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row27.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>826</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>826</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row28.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>826</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row28.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>826</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row28.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>826</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row28.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>826</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row28.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>826</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row28.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>826</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row28.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>826</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row28.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>826</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row28.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 28 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>826</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row28.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>850</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>850</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row29.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>850</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row29.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>850</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row29.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>850</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row29.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>850</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row29.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>850</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row29.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>850</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row29.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>850</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row29.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>850</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row29.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 29 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>850</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row29.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>874</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>874</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row30.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>874</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row30.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>874</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row30.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>874</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row30.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>874</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row30.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>874</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row30.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>874</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row30.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>874</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row30.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>874</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row30.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 30 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>874</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row30.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>898</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>898</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row31.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>898</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row31.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>898</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row31.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>898</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row31.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>898</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row31.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>898</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row31.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>898</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row31.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>898</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row31.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>898</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row31.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 31 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>898</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row31.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>922</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>922</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row32.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>922</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row32.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>922</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row32.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>922</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row32.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>922</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row32.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>922</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row32.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>922</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row32.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>922</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row32.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>922</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row32.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 32 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>922</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row32.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>946</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>946</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row33.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>946</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row33.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>946</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row33.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>946</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row33.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>946</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row33.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>946</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row33.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>946</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row33.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>946</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row33.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>946</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row33.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 33 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>946</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row33.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>970</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>970</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row34.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>970</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row34.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>970</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row34.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>970</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row34.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>970</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row34.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>970</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row34.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>970</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row34.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>970</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row34.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>970</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row34.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 34 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>970</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row34.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>994</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>994</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row35.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>994</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row35.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>994</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row35.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>994</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row35.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>994</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row35.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>994</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row35.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>994</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row35.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>994</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row35.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>994</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row35.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 35 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>994</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row35.IsFavorite,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 selected marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>1018</posY>
+      <width>24</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>&#187;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.IsSelected,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 Rank</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>106</posX>
+      <posY>1018</posY>
+      <width>44</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>right</align>
+      <label>#ScoreCenter.Table.Row36.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 Team</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>154</posX>
+      <posY>1018</posY>
+      <width>430</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Table.Row36.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 Played</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>626</posX>
+      <posY>1018</posY>
+      <width>56</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row36.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 Won</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+      <posY>1018</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row36.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 Draw</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>734</posX>
+      <posY>1018</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row36.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 Lost</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>784</posX>
+      <posY>1018</posY>
+      <width>50</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row36.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 Goals</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>836</posX>
+      <posY>1018</posY>
+      <width>96</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row36.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 GoalDiff</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>934</posX>
+      <posY>1018</posY>
+      <width>66</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row36.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 Points</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1002</posX>
+      <posY>1018</posY>
+      <width>64</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>#ScoreCenter.Table.Row36.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
+    </control>
+    <control>
+      <description>table row 36 favorite marker</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>584</posX>
+      <posY>1018</posY>
+      <width>32</width>
+      <height>24</height>
+      <font>font10</font>
+      <textcolor>ffd24a</textcolor>
+      <align>center</align>
+      <label>&#9733;</label>
+      <visible>string.equals(#ScoreCenter.Table.Row36.IsFavorite,true)</visible>
+    </control>
+    <control>
       <description>no table note</description>
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>190</posY>
+      <posY>178</posY>
       <width>900</width>
       <height>36</height>
       <font>font12</font>
@@ -5112,7 +7576,7 @@
       <type>label</type>
       <id>5</id>
       <posX>80</posX>
-      <posY>1034</posY>
+      <posY>1044</posY>
       <width>1760</width>
       <height>32</height>
       <font>font10</font>

@@ -25,7 +25,9 @@ win and those skins keep their own files untouched.
 ## Global properties
 
 ```
-#ScoreCenter.League            Bundesliga | 2. Bundesliga | 3. Liga | DFB-Pokal | Champions League | Europa League
+#ScoreCenter.League            Bundesliga | 2. Bundesliga | 3. Liga | DFB-Pokal | Champions League | Europa League |
+                               Conference League | Eredivisie | Premier League | Frauen-Bundesliga | DFB-Pokal Frauen |
+                               Champions League Frauen | DEL | DEL2 | Champions Hockey League
 #ScoreCenter.LeagueName        league name as delivered by the API
 #ScoreCenter.Season            2026/2027
 #ScoreCenter.View              table | matches
@@ -35,7 +37,7 @@ win and those skins keep their own files untouched.
 #ScoreCenter.LastUpdate        dd.MM.yyyy HH:mm of the last successful load
 #ScoreCenter.FavoriteTeam      configured favorite team
 #ScoreCenter.FavoriteSet       true | false
-#ScoreCenter.Table.Available   true | false (false for DFB-Pokal)
+#ScoreCenter.Table.Available   true | false (false for the cup competitions DFB-Pokal and DFB-Pokal Frauen)
 #ScoreCenter.Table.Rows        number of table rows in the data
 #ScoreCenter.Match.Rows        number of match rows in the round
 ```
@@ -54,15 +56,17 @@ language):
 #ScoreCenter.Translation.Footer
 ```
 
-## Table rows: `#ScoreCenter.Table.Row1` … `Row20`
+## Table rows: `#ScoreCenter.Table.Row1` … `Row36`
 
-One block per row, `<n>` from 1 to 20 (Bundesliga 18 rows, 3. Liga 20 rows).
-Champions League and Europa League have a league phase with 36 teams:
-`#ScoreCenter.Table.Rows` reports 36, the window delivers `Row1` … `Row20`.
+One block per row, `<n>` from 1 to 36: Bundesliga 18 rows, 3. Liga and Premier
+League 20, Eredivisie 18, the UEFA league phases (Champions League, Europa
+League, Conference League) and DEL2/CHL up to 36. `#ScoreCenter.Table.Rows`
+reports the number of rows in the data; rows above it are `Enabled=false`.
+Cup competitions (DFB-Pokal, DFB-Pokal Frauen) set `Table.Available=false`.
 
 ```
 .Row<n>.Enabled     true | false
-.Row<n>.Rank        1 … 20
+.Row<n>.Rank        1 … 36
 .Row<n>.Team        full club name
 .Row<n>.ShortName   short name from the API
 .Row<n>.Played      matches played

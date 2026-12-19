@@ -71,6 +71,15 @@ namespace ScoreCenter
             leagueBox.Items.Add(new LeagueOption("dfb", "DFB-Pokal"));
             leagueBox.Items.Add(new LeagueOption("ucl", "Champions League"));
             leagueBox.Items.Add(new LeagueOption("uel2026", "Europa League"));
+            leagueBox.Items.Add(new LeagueOption("uecl2026", "Conference League"));
+            leagueBox.Items.Add(new LeagueOption("ere", "Eredivisie"));
+            leagueBox.Items.Add(new LeagueOption("pl", "Premier League"));
+            leagueBox.Items.Add(new LeagueOption("ffb1", "Frauen-Bundesliga"));
+            leagueBox.Items.Add(new LeagueOption("dfbf", "DFB-Pokal Frauen"));
+            leagueBox.Items.Add(new LeagueOption("wcl", "Champions League Frauen"));
+            leagueBox.Items.Add(new LeagueOption("del", "DEL (Eishockey)"));
+            leagueBox.Items.Add(new LeagueOption("del2", "DEL2 (Eishockey)"));
+            leagueBox.Items.Add(new LeagueOption("chl", "Champions Hockey League"));
             leagueBox.SelectedIndexChanged += delegate { FillSeasons(); };
             group.Controls.Add(leagueBox);
 

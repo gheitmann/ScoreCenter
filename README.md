@@ -3,17 +3,22 @@
 Football tables and matchdays for MediaPortal 1. Data comes from the public
 OpenLigaDB API (`https://api.openligadb.de`, JSON, no API key, no scraping).
 
-## Features (0.1)
+## Features (0.2)
 
-- Competitions: Bundesliga, 2. Bundesliga, 3. Liga, DFB-Pokal, Champions League
-  and Europa League. Champions League (`ucl`) and Europa League (`uel2026` from
-  the API shortcut list) are the league phase of 2026/27 with 36 teams and
-  8 rounds.
+- Competitions (all from OpenLigaDB, one league list, `MENU` switches):
+  - Football: Bundesliga (`bl1`), 2. Bundesliga (`bl2`), 3. Liga (`bl3`),
+    DFB-Pokal (`dfb`), Eredivisie (`ere`), Premier League (`pl`),
+    Champions League (`ucl`), Europa League (`uel2026`), Conference League
+    (`uecl2026`), Frauen-Bundesliga (`ffb1`), DFB-Pokal Frauen (`dfbf`),
+    Women's Champions League (`wcl`).
+  - Ice hockey: DEL (`del`), DEL2 (`del2`), Champions Hockey League (`chl`).
+  The UEFA league phases and the DEL competitions have up to 36 teams; the
+  table is delivered as `Row1` … `Row36`.
 - Season selection; default is the current season of the selected competition.
 - League table: rank, club, played, won, drawn, lost, goals, goal difference,
-  points (Bundesliga 1-3). The table comes from `getbltable`.
-- Matchday: all matches of the current round with kickoff time and result
-  (`getmatchdata`). For the DFB-Pokal the current cup round is shown.
+  points. The table comes from `getbltable` and is skipped for the cup
+  competitions (DFB-Pokal, DFB-Pokal Frauen), where only the current cup round
+  is shown.
 - Matchday paging: in the matchday view `LEFT` shows the previous round and
   `RIGHT` the next round of the loaded season; `OK` returns to the table. The
   season is already in memory, so paging needs no further request.
@@ -48,7 +53,8 @@ installation.
 
 Section `ScoreCenter` in `MediaPortal.xml`:
 
-- `league`: `bl1`, `bl2`, `bl3`, `dfb`, `ucl` or `uel2026`
+- `league`: `bl1`, `bl2`, `bl3`, `dfb`, `ere`, `pl`, `ucl`, `uel2026`,
+  `uecl2026`, `ffb1`, `dfbf`, `wcl`, `del`, `del2` or `chl`
 - `season`: empty for the current season, otherwise the season start year
 - `favoriteTeam`: full club name or part of it (for example `Bayern`)
 - `view`: `table` or `matches`

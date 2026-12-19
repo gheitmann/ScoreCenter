@@ -175,9 +175,15 @@ than ESPN if those sports are ever added: NHL `api-web.nhle.com/v1/standings/now
 | Handball Bundesliga | no public API found; only HTML result pages on ndr.de/hessenschau/sport1, i.e. scraping — the project rule is "no scraping" |
 | OpenLigaDB | works, no key, German names, round names, league list |
 
-## 4. What the plugin needs (estimate, not done yet)
+## 4. What the plugin needed (implemented in 0.2.0)
 
-Everything below is a code change on top of 0.1.1; the parser itself is ready.
+Status: items 1-4 below are implemented in ScoreCenter 0.2.0 (leagues ERE, pl,
+uecl2026, ffb1, dfbf, wcl, del, del2, chl; table rows up to 36; cups without a
+table). Item 6 (ice hockey via OpenLigaDB) is done for del, del2 and chl.
+Items 5 and 7 are not done, and neither are the archive seasons fbl1/fbl2 and
+the sparse OLN.
+
+The list below is what the plugin needed; the parser itself was ready.
 
 1. **Shortcut whitelist.** `ScoreCenterData.SupportedShortcuts` holds only
    `bl1`, `bl2`, `bl3`, `dfb`; `IsSupported` filters `getavailableleagues` and
