@@ -28,11 +28,12 @@ win and those skins keep their own files untouched.
 #ScoreCenter.League            Bundesliga | 2. Bundesliga | 3. Liga | DFB-Pokal | Champions League | Europa League |
                                Conference League | Eredivisie | Premier League | Frauen-Bundesliga | DFB-Pokal Frauen |
                                Champions League Frauen | DEL | DEL2 | Champions Hockey League
-#ScoreCenter.LeagueName        league name as delivered by the API
+#ScoreCenter.LeagueName        league name as delivered by the API (ESPN leagues: the static title, e.g. LaLiga)
 #ScoreCenter.Season            2026/2027
 #ScoreCenter.View              table | matches
 #ScoreCenter.ViewName          translated view name
-#ScoreCenter.MatchDay          round of the match list (14. Spieltag, Viertelfinale, ...)
+#ScoreCenter.MatchDay          round of the match list (14. Spieltag, Viertelfinale, ...;
+                               ESPN leagues: the Tuesday-Monday week, e.g. 15.12. - 21.12.)
 #ScoreCenter.Status            loading text or error text, empty when loaded
 #ScoreCenter.LastUpdate        dd.MM.yyyy HH:mm of the last successful load
 #ScoreCenter.FavoriteTeam      configured favorite team

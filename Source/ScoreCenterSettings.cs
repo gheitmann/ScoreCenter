@@ -61,7 +61,7 @@ namespace ScoreCenter
 
         public void Normalize()
         {
-            if (!ScoreCenterData.IsSupported(LeagueShortcut))
+            if (!ScoreCenterData.IsSupported(LeagueShortcut) && !EspnData.IsEspn(LeagueShortcut))
             {
                 LeagueShortcut = ScoreCenterData.ShortcutBundesliga;
             }
@@ -120,7 +120,7 @@ namespace ScoreCenter
             foreach (string line in cached.Split(new[] { '\n' }, StringSplitOptions.RemoveEmptyEntries))
             {
                 string[] parts = line.Trim().Split(new[] { '|' }, 4);
-                if (parts.Length < 3 || !ScoreCenterData.IsSupported(parts[0]))
+                if (parts.Length < 3 || (!ScoreCenterData.IsSupported(parts[0]) && !EspnData.IsEspn(parts[0])))
                 {
                     continue;
                 }

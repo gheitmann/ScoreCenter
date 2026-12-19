@@ -192,6 +192,46 @@ namespace ScoreCenterTests
             Check(ScoreCenterData.LatestSeason(cached, "dfb") == "2026", "latest dfb season from cache");
             Check(settings.LeaguesUpdatedTimeUtc() != DateTime.MinValue, "leagues timestamp set");
 
+            // ESPN provider: standings and week windows
+            Check(EspnData.IsEspn("esp.1") && EspnData.IsEspn("ENG.W.1") && !EspnData.IsEspn("bl1") && !EspnData.IsEspn("ere"),
+                "ESPN slugs are recognised, OpenLigaDB shortcuts are not");
+            Check(EspnData.SupportedShortcuts().Length == 21, "21 ESPN leagues (" + EspnData.SupportedShortcuts().Length + ")");
+            Check(EspnData.TitleFor("esp.1") == "LaLiga" && EspnData.TitleFor("ita.1") == "Serie A", "ESPN league titles");
+            Check(EspnData.WeekStart(new DateTime(2026, 12, 19)) == new DateTime(2026, 12, 15), "week starts on Tuesday (got " + EspnData.WeekStart(new DateTime(2026, 12, 19)).ToString("yyyy-MM-dd") + ")");
+            Check(EspnData.WeekLabel(new DateTime(2026, 12, 15)) == "15.12. - 21.12.", "week label");
+            Check(EspnData.WeekStarts(2026).Count == EspnData.WeekLabels(2026).Count && EspnData.WeekStarts(2026).Count >= 52, "season has 52+ week windows (" + EspnData.WeekStarts(2026).Count + ")");
+            Check(EspnData.CurrentSeasonYear() >= 2026, "current ESPN season year (" + EspnData.CurrentSeasonYear() + ")");
+            Check(EspnData.SeasonYears(4)[0] == EspnData.CurrentSeasonYear().ToString() && EspnData.SeasonYears(4).Length == 4, "four ESPN season years");
+
+            List<TeamRow> espTable = EspnData.ParseStandings(Read(folder, "esp1_standings_2026.json"));
+            Check(espTable.Count == 20, "LaLiga table has 20 rows (got " + espTable.Count + ")");
+            Check(espTable[0].TeamName == "Barcelona" && espTable[0].Rank == 1 && espTable[0].ShortName == "BAR", "LaLiga leader Barcelona rank 1, short BAR");
+            Check(espTable[0].Played == 17 && espTable[0].Won == 16 && espTable[0].Draw == 0 && espTable[0].Lost == 1, "LaLiga leader record 17/16/0/1");
+            Check(espTable[0].Goals == 68 && espTable[0].OpponentGoals == 18 && espTable[0].GoalDiff == 50 && espTable[0].Points == 48, "LaLiga leader goals 68:18, +50, 48 points");
+            Check(espTable[19].Rank == 20, "LaLiga last rank 20 (got " + espTable[19].Rank + ")");
+
+            List<TeamRow> espTable2025 = EspnData.ParseStandings(Read(folder, "esp1_standings_2025.json"));
+            Check(espTable2025.Count == 20 && espTable2025[0].TeamName == "Barcelona" && espTable2025[0].Played == 38 && espTable2025[0].Points == 94,
+                "LaLiga 2025/26 table: Barcelona 94 points after 38 matches");
+            List<TeamRow> itaTable = EspnData.ParseStandings(Read(folder, "ita1_standings_2026.json"));
+            Check(itaTable.Count == 20 && itaTable[0].TeamName == "Lazio" && itaTable[0].Points == 42 && itaTable[19].TeamName == "Udinese",
+                "Serie A table: Lazio 42 points, Udinese last");
+
+            string espnMonth = Read(folder, "esp1_scoreboard_202612.json");
+            List<MatchRow> week = EspnData.ParseScoreboard(espnMonth, new DateTime(2026, 12, 15), "15.12. - 21.12.");
+            Console.WriteLine("ESPN LaLiga week 15.12.-21.12.: " + week.Count + " matches, first " + (week.Count > 0 ? week[0].Kickoff.ToString("dd.MM. HH:mm") + " " + week[0].Home + " - " + week[0].Away : "-"));
+            Check(week.Count == 10, "LaLiga week 15.12.-21.12. has 10 matches (got " + week.Count + ")");
+            Check(week.TrueForAll(delegate(MatchRow m) { return m.Group == "15.12. - 21.12."; }), "week matches carry the window label");
+            Check(week[0].Home == "Sevilla" && week[0].HomeGoals == 2 && week[0].AwayGoals == 0 && week[0].HasResult && !week[0].Finished,
+                "running match keeps its score (Sevilla 2:0), not finished");
+            Check(!week[1].HasResult && week[1].ScoreText() == "-:-", "scheduled match has no result and shows -:- (" + week[1].Home + ")");
+            Check(week[0].Kickoff <= week[week.Count - 1].Kickoff, "week matches sorted by kickoff");
+            Check(week.TrueForAll(delegate(MatchRow m) { return m.Kickoff >= new DateTime(2026, 12, 15) && m.Kickoff < new DateTime(2026, 12, 22); }), "week matches stay inside the window");
+            List<MatchRow> weekBefore = EspnData.ParseScoreboard(espnMonth, new DateTime(2026, 12, 8), "08.12. - 14.12.");
+            Check(weekBefore.Count == 11, "LaLiga week 08.12.-14.12. has 11 matches (got " + weekBefore.Count + ")");
+            Check(weekBefore.TrueForAll(delegate(MatchRow m) { return m.Finished && m.HasResult && m.Kickoff >= new DateTime(2026, 12, 8) && m.Kickoff < new DateTime(2026, 12, 15); }),
+                "week 08.12.-14.12. matches are finished with results");
+
             // Live HTTP check through the plugin client
             if (args.Length > 1 && args[1] == "live")
             {
@@ -202,6 +242,17 @@ namespace ScoreCenterTests
                     Console.WriteLine("live fetch: " + live.Length + " chars, " + liveMatches.Count + " matches, round " +
                                       ScoreCenterData.CurrentGroup(liveMatches));
                     Check(liveMatches.Count == 306, "live fetch returns 306 matches");
+
+                    string liveStandings = EspnClient.GetStandings("esp.1", EspnData.CurrentSeasonYear().ToString(System.Globalization.CultureInfo.InvariantCulture));
+                    List<TeamRow> liveTable = EspnData.ParseStandings(liveStandings);
+                    Console.WriteLine("live ESPN standings: " + liveStandings.Length + " chars, " + liveTable.Count + " rows, first " +
+                                      (liveTable.Count > 0 ? liveTable[0].TeamName + " " + liveTable[0].Points : "-"));
+                    Check(liveTable.Count == 20, "live ESPN LaLiga standings have 20 rows (" + liveTable.Count + ")");
+                    DateTime liveWeekStart = EspnData.WeekStart(DateTime.Today);
+                    string liveMonth = EspnClient.GetMonthScoreboard("esp.1", DateTime.Today.ToString("yyyyMM", System.Globalization.CultureInfo.InvariantCulture));
+                    List<MatchRow> liveWeek = EspnData.ParseScoreboard(liveMonth, liveWeekStart, EspnData.WeekLabel(liveWeekStart));
+                    Console.WriteLine("live ESPN month: " + liveMonth.Length + " chars, week " + EspnData.WeekLabel(liveWeekStart) + ": " + liveWeek.Count + " matches");
+                    Check(liveWeek.Count > 0, "live ESPN month returns matches for the current week");
                 }
                 catch (Exception ex)
                 {

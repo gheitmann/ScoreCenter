@@ -1,27 +1,40 @@
 # ScoreCenter for MediaPortal 1.39
 
-Football tables and matchdays for MediaPortal 1. Data comes from the public
-OpenLigaDB API (`https://api.openligadb.de`, JSON, no API key, no scraping).
+League tables and matchdays for MediaPortal 1. Data comes from the public
+OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
+(`https://site.api.espn.com`), both JSON, no API key, no scraping.
 
-## Features (0.2)
+## Features (0.3)
 
-- Competitions (all from OpenLigaDB, one league list, `MENU` switches):
-  - Football: Bundesliga (`bl1`), 2. Bundesliga (`bl2`), 3. Liga (`bl3`),
-    DFB-Pokal (`dfb`), Eredivisie (`ere`), Premier League (`pl`),
+- Competitions (one league list, `MENU` switches):
+  - OpenLigaDB football: Bundesliga (`bl1`), 2. Bundesliga (`bl2`), 3. Liga
+    (`bl3`), DFB-Pokal (`dfb`), Eredivisie (`ere`), Premier League (`pl`),
     Champions League (`ucl`), Europa League (`uel2026`), Conference League
     (`uecl2026`), Frauen-Bundesliga (`ffb1`), DFB-Pokal Frauen (`dfbf`),
     Women's Champions League (`wcl`).
-  - Ice hockey: DEL (`del`), DEL2 (`del2`), Champions Hockey League (`chl`).
+  - OpenLigaDB ice hockey: DEL (`del`), DEL2 (`del2`), Champions Hockey League
+    (`chl`).
+  - ESPN football (slug is the shortcut): LaLiga (`esp.1`), Serie A (`ita.1`),
+    Ligue 1 (`fra.1`), Primeira Liga (`por.1`), Süper Lig (`tur.1`),
+    Pro League (`bel.1`), Scottish Premiership (`sco.1`), Super League
+    (`gre.1`), Superliga (`den.1`), Eliteserien (`nor.1`), Allsvenskan
+    (`swe.1`), Premier Liga (`rus.1`), Bundesliga Österreich (`aut.1`),
+    Championship (`eng.2`), LaLiga 2 (`esp.2`), Serie B (`ita.2`),
+    Ligue 2 (`fra.2`), Eerste Divisie (`ned.2`), Women's Super League
+    (`eng.w.1`), Liga F (`esp.w.1`), Première Ligue (`fra.w.1`).
   The UEFA league phases and the DEL competitions have up to 36 teams; the
   table is delivered as `Row1` … `Row36`.
-- Season selection; default is the current season of the selected competition.
+- Season selection; default is the current season of the selected competition
+  (ESPN: the four most recent season years).
 - League table: rank, club, played, won, drawn, lost, goals, goal difference,
-  points. The table comes from `getbltable` and is skipped for the cup
+  points. OpenLigaDB delivers it via `getbltable` and it is skipped for the cup
   competitions (DFB-Pokal, DFB-Pokal Frauen), where only the current cup round
-  is shown.
+  is shown. ESPN delivers it via `v2/.../standings`.
 - Matchday paging: in the matchday view `LEFT` shows the previous round and
   `RIGHT` the next round of the loaded season; `OK` returns to the table. The
-  season is already in memory, so paging needs no further request.
+  OpenLigaDB season is already in memory, so paging needs no further request.
+  ESPN has no round numbers, so its matchday view is a Tuesday to Monday week
+  (`15.12. - 21.12.`); paging moves the week (one cached month request at most).
 - Favorite club: stored in the settings, markable from the table with `OK`;
   table and match rows carry an `IsFavorite` property.
 - Generic skin: one XML file installed as fallback into every skin except
@@ -53,8 +66,11 @@ installation.
 
 Section `ScoreCenter` in `MediaPortal.xml`:
 
-- `league`: `bl1`, `bl2`, `bl3`, `dfb`, `ere`, `pl`, `ucl`, `uel2026`,
-  `uecl2026`, `ffb1`, `dfbf`, `wcl`, `del`, `del2` or `chl`
+- `league`: an OpenLigaDB shortcut (`bl1`, `bl2`, `bl3`, `dfb`, `ere`, `pl`,
+  `ucl`, `uel2026`, `uecl2026`, `ffb1`, `dfbf`, `wcl`, `del`, `del2`, `chl`)
+  or an ESPN slug (`esp.1`, `ita.1`, `fra.1`, `por.1`, `tur.1`, `bel.1`,
+  `sco.1`, `gre.1`, `den.1`, `nor.1`, `swe.1`, `rus.1`, `aut.1`, `eng.2`,
+  `esp.2`, `ita.2`, `fra.2`, `ned.2`, `eng.w.1`, `esp.w.1`, `fra.w.1`)
 - `season`: empty for the current season, otherwise the season start year
 - `favoriteTeam`: full club name or part of it (for example `Bayern`)
 - `view`: `table` or `matches`
@@ -62,9 +78,13 @@ Section `ScoreCenter` in `MediaPortal.xml`:
 
 ## Data
 
-- `getavailableleagues`: competition and season list, cached for 12 hours
-- `getmatchdata/{shortcut}/{season}`: all matches of the season
-- `getbltable/{shortcut}/{season}`: table (not requested for the DFB-Pokal)
+- OpenLigaDB: `getavailableleagues` (competition and season list, cached for
+  12 hours), `getmatchdata/{shortcut}/{season}` (all matches of the season),
+  `getbltable/{shortcut}/{season}` (table, not requested for the DFB-Pokal).
+- ESPN: `v2/sports/soccer/{slug}/standings?season={year}` (table) and
+  `site/v2/sports/soccer/{slug}/scoreboard?dates={yyyyMM}` (all fixtures of a
+  month). A week may span two months; both months are requested and cached in
+  memory for 10 minutes (at most 14 payloads).
 - Requests run on a background thread with a 15 second timeout and no system
   proxy lookup.
 
@@ -95,5 +115,5 @@ python tools/verify_mpe1.py dist/ScoreCenter-0.1.2.mpe1
 ## Tests
 
 `Tests\TestScoreCenter.cs` compiles the parser and table logic standalone and
-checks it against cached OpenLigaDB responses; `TestScoreCenter.exe <folder> live`
-additionally performs a live request through `OpenLigaDbClient`.
+checks it against cached OpenLigaDB and ESPN responses; `TestScoreCenter.exe <folder> live`
+additionally performs live requests through `OpenLigaDbClient` and `EspnClient`.

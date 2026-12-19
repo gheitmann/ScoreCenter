@@ -80,6 +80,27 @@ namespace ScoreCenter
             leagueBox.Items.Add(new LeagueOption("del", "DEL (Eishockey)"));
             leagueBox.Items.Add(new LeagueOption("del2", "DEL2 (Eishockey)"));
             leagueBox.Items.Add(new LeagueOption("chl", "Champions Hockey League"));
+            leagueBox.Items.Add(new LeagueOption("esp.1", "LaLiga (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("ita.1", "Serie A (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("fra.1", "Ligue 1 (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("por.1", "Primeira Liga (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("tur.1", "S\u00fcper Lig (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("bel.1", "Pro League (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("sco.1", "Scottish Premiership (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("gre.1", "Super League (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("den.1", "Superliga (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("nor.1", "Eliteserien (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("swe.1", "Allsvenskan (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("rus.1", "Premier Liga (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("aut.1", "Bundesliga \u00d6sterreich (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("eng.2", "Championship (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("esp.2", "LaLiga 2 (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("ita.2", "Serie B (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("fra.2", "Ligue 2 (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("ned.2", "Eerste Divisie (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("eng.w.1", "Women's Super League (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("esp.w.1", "Liga F (ESPN)"));
+            leagueBox.Items.Add(new LeagueOption("fra.w.1", "Premi\u00e8re Ligue (ESPN)"));
             leagueBox.SelectedIndexChanged += delegate { FillSeasons(); };
             group.Controls.Add(leagueBox);
 
@@ -168,11 +189,21 @@ namespace ScoreCenter
             string wanted = settings.Season;
             seasonBox.Items.Clear();
             seasonBox.Items.Add(SeasonOption.Empty);
-            List<LeagueEntry> cached = settings.GetCachedLeagues();
-            List<LeagueEntry> seasons = ScoreCenterData.SeasonsFor(cached, shortcut);
-            foreach (LeagueEntry entry in seasons)
+            if (EspnData.IsEspn(shortcut))
             {
-                seasonBox.Items.Add(new SeasonOption(entry.Season, ScoreCenterData.SeasonLabel(entry.Season)));
+                foreach (string year in EspnData.SeasonYears(4))
+                {
+                    seasonBox.Items.Add(new SeasonOption(year, ScoreCenterData.SeasonLabel(year)));
+                }
+            }
+            else
+            {
+                List<LeagueEntry> cached = settings.GetCachedLeagues();
+                List<LeagueEntry> seasons = ScoreCenterData.SeasonsFor(cached, shortcut);
+                foreach (LeagueEntry entry in seasons)
+                {
+                    seasonBox.Items.Add(new SeasonOption(entry.Season, ScoreCenterData.SeasonLabel(entry.Season)));
+                }
             }
 
             int selected = 0;

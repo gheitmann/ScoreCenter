@@ -11,5 +11,7 @@
 /reference:System.Xml.dll
 "C:\OpenCode\ScoreCenter\Source\LeagueData.cs"
 "C:\OpenCode\ScoreCenter\Source\OpenLigaDbClient.cs"
+"C:\OpenCode\ScoreCenter\Source\EspnData.cs"
+"C:\OpenCode\ScoreCenter\Source\EspnClient.cs"
 "C:\OpenCode\ScoreCenter\Source\ScoreCenterSettings.cs"
 "C:\OpenCode\ScoreCenter\Tests\TestScoreCenter.cs"

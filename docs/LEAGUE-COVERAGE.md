@@ -180,8 +180,13 @@ than ESPN if those sports are ever added: NHL `api-web.nhle.com/v1/standings/now
 Status: items 1-4 below are implemented in ScoreCenter 0.2.0 (leagues ERE, pl,
 uecl2026, ffb1, dfbf, wcl, del, del2, chl; table rows up to 36; cups without a
 table). Item 6 (ice hockey via OpenLigaDB) is done for del, del2 and chl.
-Items 5 and 7 are not done, and neither are the archive seasons fbl1/fbl2 and
-the sparse OLN.
+Item 7 (ESPN provider) is implemented in ScoreCenter 0.3.0: 21 football
+leagues from section 2 (esp.1, ita.1, fra.1, por.1, tur.1, bel.1, sco.1,
+gre.1, den.1, nor.1, swe.1, rus.1, aut.1, eng.2, esp.2, ita.2, fra.2, ned.2,
+eng.w.1, esp.w.1, fra.w.1) as a second provider in the same window. ESPN has
+no round numbers; its matchday view is a Tuesday-Monday week (`15.12. -
+21.12.`) built from the month scoreboard, cached 10 minutes. Item 5 (umlaut
+shortcuts) stays unused because the umlaut leagues (oebl, BLÖ) are empty.
 
 The list below is what the plugin needed; the parser itself was ready.
 
@@ -224,7 +229,7 @@ The list below is what the plugin needed; the parser itself was ready.
    uecl2026, ffb1, dfbf, WCL (+ fbl1/fbl2 as archive seasons), and the ice
    hockey trio del/del2/CHL. All only need items 1-4 above.
 2. Decide whether 36 teams fit the skins (item 4) before UCL/UEL/UECL.
-3. Later: ESPN provider for the remaining European leagues (item 7).
+3. Done: ESPN provider for the remaining European leagues (item 7, 0.3.0).
 4. Other sports beyond ice hockey only with per-sport columns (item 6), and
    only if a keyless source is required — handball and EuroLeague have none
    under the no-scraping rule.

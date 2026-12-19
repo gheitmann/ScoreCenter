@@ -45,6 +45,7 @@ namespace ScoreCenter
         private string matchDay = string.Empty;
         private string leagueName = string.Empty;
         private string season = string.Empty;
+        private DateTime windowAnchor = DateTime.MinValue;
         private bool hasTable;
         private string statusText = string.Empty;
         private string lastUpdate = string.Empty;
@@ -177,6 +178,10 @@ namespace ScoreCenter
                 case "del2": return "DEL2";
                 case "chl": return "Champions Hockey League";
             }
+            if (EspnData.IsEspn(shortcut))
+            {
+                return EspnData.TitleFor(shortcut);
+            }
             return shortcut;
         }
 
@@ -193,17 +198,24 @@ namespace ScoreCenter
             string wantedSeason = settings.Season;
             string cachedLeagues = settings.CachedLeagues;
             DateTime leaguesUtc = settings.LeaguesUpdatedTimeUtc();
+            DateTime anchor = windowAnchor;
+            windowAnchor = DateTime.MinValue;
             Thread worker = new Thread(delegate()
             {
-                LoadWorker(currentGeneration, shortcut, wantedSeason, cachedLeagues, leaguesUtc);
+                LoadWorker(currentGeneration, shortcut, wantedSeason, cachedLeagues, leaguesUtc, anchor);
             });
             worker.IsBackground = true;
             worker.Start();
         }
 
         private void LoadWorker(int workerGeneration, string shortcut, string wantedSeason,
-            string cachedLeagues, DateTime leaguesUtc)
+            string cachedLeagues, DateTime leaguesUtc, DateTime anchor)
         {
+            if (EspnData.IsEspn(shortcut))
+            {
+                LoadEspn(workerGeneration, shortcut, wantedSeason, anchor);
+                return;
+            }
             try
             {
                 List<LeagueEntry> leagues = ScoreCenterSettings.ParseCachedLeagues(cachedLeagues);
@@ -265,6 +277,122 @@ namespace ScoreCenter
                     }
                 }
             }
+        }
+
+        /// <summary>
+        /// ESPN (site API) path: one request gives the month's fixtures and the standings;
+        /// round numbers are not in the data, so the matchday view is a Tuesday to Monday
+        /// week and LEFT/RIGHT moves the week.
+        /// </summary>
+        private void LoadEspn(int workerGeneration, string shortcut, string wantedSeason, DateTime anchor)
+        {
+            try
+            {
+                int currentSeason = EspnData.CurrentSeasonYear();
+                int seasonYear = currentSeason;
+                int parsedYear;
+                if (!string.IsNullOrEmpty(wantedSeason) &&
+                    int.TryParse(wantedSeason, NumberStyles.Integer, CultureInfo.InvariantCulture, out parsedYear) &&
+                    parsedYear >= 2000 && parsedYear <= 2100)
+                {
+                    seasonYear = parsedYear;
+                }
+                string seasonValue = seasonYear.ToString(CultureInfo.InvariantCulture);
+
+                DateTime day = anchor != DateTime.MinValue ? anchor.Date : DateTime.Today;
+                if (seasonYear != currentSeason)
+                {
+                    // Same week one or more years back for past or future seasons.
+                    day = day.AddYears(currentSeason - seasonYear);
+                }
+                DateTime seasonStart = new DateTime(seasonYear, 7, 1);
+                DateTime seasonEnd = new DateTime(seasonYear + 1, 6, 30);
+                if (day < seasonStart)
+                {
+                    day = seasonStart;
+                }
+                if (day > seasonEnd)
+                {
+                    day = seasonEnd;
+                }
+
+                List<DateTime> starts = EspnData.WeekStarts(seasonYear);
+                DateTime weekStart = EspnData.WeekStart(day);
+                if (anchor == DateTime.MinValue)
+                {
+                    // Break weeks (winter, summer, end of a calendar-year season): show the latest week with matches.
+                    weekStart = LatestWeekWithMatches(shortcut, weekStart);
+                }
+                string groupName = EspnData.WeekLabel(weekStart);
+                List<string> groups = new List<string>();
+                foreach (DateTime start in starts)
+                {
+                    groups.Add(EspnData.WeekLabel(start));
+                }
+
+                List<MatchRow> weekMatches = LoadEspnWeek(shortcut, weekStart, groupName);
+                List<TeamRow> table = EspnData.ParseStandings(EspnClient.GetStandings(shortcut, seasonValue));
+
+                LoadResult result = new LoadResult();
+                result.LeagueName = EspnData.TitleFor(shortcut);
+                result.Season = seasonValue;
+                result.MatchDay = groupName;
+                result.Groups = groups;
+                result.AllMatches = weekMatches;
+                result.Matches = weekMatches;
+                result.Table = table;
+                result.HasTable = table.Count > 0;
+
+                lock (sync)
+                {
+                    if (workerGeneration == generation)
+                    {
+                        pending = result;
+                        dataReady = true;
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Log.Error("ScoreCenter: loading failed: " + ex.Message);
+                lock (sync)
+                {
+                    if (workerGeneration == generation)
+                    {
+                        pendingError = ex.Message;
+                        errorReady = true;
+                    }
+                }
+            }
+        }
+
+        private static DateTime LatestWeekWithMatches(string shortcut, DateTime weekStart)
+        {
+            DateTime candidate = weekStart;
+            for (int back = 0; back < 4; back++)
+            {
+                if (LoadEspnWeek(shortcut, candidate, string.Empty).Count > 0)
+                {
+                    return candidate;
+                }
+                candidate = candidate.AddDays(-7);
+            }
+            return weekStart;
+        }
+
+        private static List<MatchRow> LoadEspnWeek(string shortcut, DateTime weekStart, string groupLabel)
+        {
+            List<MatchRow> rows = new List<MatchRow>();
+            DateTime last = weekStart.AddDays(6);
+            DateTime month = new DateTime(weekStart.Year, weekStart.Month, 1);
+            DateTime lastMonth = new DateTime(last.Year, last.Month, 1);
+            while (month <= lastMonth)
+            {
+                string payload = EspnClient.GetMonthScoreboard(shortcut, month.ToString("yyyyMM", CultureInfo.InvariantCulture));
+                rows.AddRange(EspnData.ParseScoreboard(payload, weekStart, groupLabel));
+                month = month.AddMonths(1);
+            }
+            return rows;
         }
 
         private void OnTimerTick(object sender, EventArgs e)
@@ -330,6 +458,8 @@ namespace ScoreCenter
             {
                 selectedRow = Math.Max(0, table.Count - 1);
             }
+            Log.Info("ScoreCenter: loaded " + (settings != null ? settings.LeagueShortcut : "?") + " " + season +
+                     " (" + matchDay + "): " + table.Count + " table rows, " + matches.Count + " matches");
             RefreshView();
         }
 
@@ -520,6 +650,29 @@ namespace ScoreCenter
             {
                 return;
             }
+            if (EspnData.IsEspn(settings.LeagueShortcut))
+            {
+                int seasonYear;
+                if (!int.TryParse(season, NumberStyles.Integer, CultureInfo.InvariantCulture, out seasonYear))
+                {
+                    return;
+                }
+                List<DateTime> starts = EspnData.WeekStarts(seasonYear);
+                if (next >= starts.Count)
+                {
+                    return;
+                }
+                groupIndex = next;
+                matchDay = groups[next];
+                windowAnchor = starts[next];
+                matches = new List<MatchRow>();
+                allMatches = new List<MatchRow>();
+                loading = true;
+                statusText = T("Loading");
+                PushProperties();
+                StartLoad();
+                return;
+            }
             groupIndex = next;
             matchDay = groups[groupIndex];
             matches = ScoreCenterData.GroupMatches(allMatches, matchDay);
@@ -548,7 +701,9 @@ namespace ScoreCenter
 
         private void CycleLeague()
         {
-            string[] shortcuts = ScoreCenterData.SupportedShortcuts;
+            List<string> all = new List<string>(ScoreCenterData.SupportedShortcuts);
+            all.AddRange(EspnData.SupportedShortcuts());
+            string[] shortcuts = all.ToArray();
             int current = 0;
             for (int index = 0; index < shortcuts.Length; index++)
             {
@@ -683,7 +838,7 @@ namespace ScoreCenter
 
         public string Description()
         {
-            return "Football tables and matchdays from OpenLigaDB: Bundesliga 1-3 and DFB-Pokal.";
+            return "League tables and matchdays for MediaPortal 1.39: OpenLigaDB (Bundesliga 1-3, DFB-Pokal, Eredivisie, Premier League, UEFA club and women's competitions, ice hockey DEL/DEL2/CHL) and ESPN (LaLiga, Serie A, Ligue 1, further European leagues).";
         }
 
         public string Author()

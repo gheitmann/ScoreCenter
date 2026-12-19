@@ -19,7 +19,7 @@ foreach ($file in @($core, $utils, $commonUtils, $dialogs, $newtonsoft)) {
 }
 if (-not (Test-Path $Output)) { New-Item -ItemType Directory -Path $Output | Out-Null }
 
-$version = "0.2.0"
+$version = "0.3.0"
 $dll = Join-Path $Output "ScoreCenter.dll"
 & $csc /nologo /target:library /platform:anycpu /optimize+ /warn:0 "/out:$dll" `
     "/reference:$core" "/reference:$utils" "/reference:$commonUtils" "/reference:$dialogs" "/reference:$newtonsoft" `
@@ -29,6 +29,8 @@ $dll = Join-Path $Output "ScoreCenter.dll"
     "/resource:$root\Resources\PluginIconDisabled.png,ScoreCenter.PluginIconDisabled.png" `
     (Join-Path $source "LeagueData.cs") `
     (Join-Path $source "OpenLigaDbClient.cs") `
+    (Join-Path $source "EspnData.cs") `
+    (Join-Path $source "EspnClient.cs") `
     (Join-Path $source "ScoreCenterSettings.cs") `
     (Join-Path $source "ScoreCenterSetupForm.cs") `
     (Join-Path $source "ScoreCenterWindow.cs") `
