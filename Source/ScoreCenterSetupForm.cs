@@ -13,6 +13,7 @@ namespace ScoreCenter
         private readonly ComboBox seasonBox;
         private readonly TextBox favoriteBox;
         private readonly ComboBox viewBox;
+        private readonly CheckedListBox leagueList;
         private bool filling;
 
         private sealed class LeagueOption
@@ -22,6 +23,47 @@ namespace ScoreCenter
             public LeagueOption(string shortcut, string title) { Shortcut = shortcut; Title = title; }
             public override string ToString() { return Title; }
         }
+
+        // Same order as ScoreCenterSettings.AllShortcuts(): OpenLigaDB first, then ESPN.
+        private static readonly LeagueOption[] AllLeagues = new[]
+        {
+            new LeagueOption("bl1", "Bundesliga"),
+            new LeagueOption("bl2", "2. Bundesliga"),
+            new LeagueOption("bl3", "3. Liga"),
+            new LeagueOption("dfb", "DFB-Pokal"),
+            new LeagueOption("ucl", "Champions League"),
+            new LeagueOption("uel2026", "Europa League"),
+            new LeagueOption("uecl2026", "Conference League"),
+            new LeagueOption("ere", "Eredivisie"),
+            new LeagueOption("pl", "Premier League"),
+            new LeagueOption("ffb1", "Frauen-Bundesliga"),
+            new LeagueOption("dfbf", "DFB-Pokal Frauen"),
+            new LeagueOption("wcl", "Champions League Frauen"),
+            new LeagueOption("del", "DEL (Eishockey)"),
+            new LeagueOption("del2", "DEL2 (Eishockey)"),
+            new LeagueOption("chl", "Champions Hockey League"),
+            new LeagueOption("esp.1", "LaLiga (ESPN)"),
+            new LeagueOption("ita.1", "Serie A (ESPN)"),
+            new LeagueOption("fra.1", "Ligue 1 (ESPN)"),
+            new LeagueOption("por.1", "Primeira Liga (ESPN)"),
+            new LeagueOption("tur.1", "S\u00fcper Lig (ESPN)"),
+            new LeagueOption("bel.1", "Pro League (ESPN)"),
+            new LeagueOption("sco.1", "Scottish Premiership (ESPN)"),
+            new LeagueOption("gre.1", "Super League (ESPN)"),
+            new LeagueOption("den.1", "Superliga (ESPN)"),
+            new LeagueOption("nor.1", "Eliteserien (ESPN)"),
+            new LeagueOption("swe.1", "Allsvenskan (ESPN)"),
+            new LeagueOption("rus.1", "Premier Liga (ESPN)"),
+            new LeagueOption("aut.1", "Bundesliga \u00d6sterreich (ESPN)"),
+            new LeagueOption("eng.2", "Championship (ESPN)"),
+            new LeagueOption("esp.2", "LaLiga 2 (ESPN)"),
+            new LeagueOption("ita.2", "Serie B (ESPN)"),
+            new LeagueOption("fra.2", "Ligue 2 (ESPN)"),
+            new LeagueOption("ned.2", "Eerste Divisie (ESPN)"),
+            new LeagueOption("eng.w.1", "Women's Super League (ESPN)"),
+            new LeagueOption("esp.w.1", "Liga F (ESPN)"),
+            new LeagueOption("fra.w.1", "Premi\u00e8re Ligue (ESPN)")
+        };
 
         private sealed class SeasonOption
         {
@@ -50,11 +92,11 @@ namespace ScoreCenter
             StartPosition = FormStartPosition.CenterScreen;
             MaximizeBox = false;
             MinimizeBox = false;
-            ClientSize = new Size(520, 300);
+            ClientSize = new Size(560, 520);
 
             GroupBox group = new GroupBox();
             group.Text = "ScoreCenter";
-            group.SetBounds(12, 10, 496, 238);
+            group.SetBounds(12, 10, 536, 458);
             Controls.Add(group);
 
             Label leagueLabel = new Label();
@@ -64,43 +106,11 @@ namespace ScoreCenter
 
             leagueBox = new ComboBox();
             leagueBox.DropDownStyle = ComboBoxStyle.DropDownList;
-            leagueBox.SetBounds(140, 29, 330, 24);
-            leagueBox.Items.Add(new LeagueOption("bl1", "Bundesliga"));
-            leagueBox.Items.Add(new LeagueOption("bl2", "2. Bundesliga"));
-            leagueBox.Items.Add(new LeagueOption("bl3", "3. Liga"));
-            leagueBox.Items.Add(new LeagueOption("dfb", "DFB-Pokal"));
-            leagueBox.Items.Add(new LeagueOption("ucl", "Champions League"));
-            leagueBox.Items.Add(new LeagueOption("uel2026", "Europa League"));
-            leagueBox.Items.Add(new LeagueOption("uecl2026", "Conference League"));
-            leagueBox.Items.Add(new LeagueOption("ere", "Eredivisie"));
-            leagueBox.Items.Add(new LeagueOption("pl", "Premier League"));
-            leagueBox.Items.Add(new LeagueOption("ffb1", "Frauen-Bundesliga"));
-            leagueBox.Items.Add(new LeagueOption("dfbf", "DFB-Pokal Frauen"));
-            leagueBox.Items.Add(new LeagueOption("wcl", "Champions League Frauen"));
-            leagueBox.Items.Add(new LeagueOption("del", "DEL (Eishockey)"));
-            leagueBox.Items.Add(new LeagueOption("del2", "DEL2 (Eishockey)"));
-            leagueBox.Items.Add(new LeagueOption("chl", "Champions Hockey League"));
-            leagueBox.Items.Add(new LeagueOption("esp.1", "LaLiga (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("ita.1", "Serie A (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("fra.1", "Ligue 1 (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("por.1", "Primeira Liga (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("tur.1", "S\u00fcper Lig (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("bel.1", "Pro League (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("sco.1", "Scottish Premiership (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("gre.1", "Super League (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("den.1", "Superliga (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("nor.1", "Eliteserien (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("swe.1", "Allsvenskan (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("rus.1", "Premier Liga (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("aut.1", "Bundesliga \u00d6sterreich (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("eng.2", "Championship (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("esp.2", "LaLiga 2 (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("ita.2", "Serie B (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("fra.2", "Ligue 2 (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("ned.2", "Eerste Divisie (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("eng.w.1", "Women's Super League (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("esp.w.1", "Liga F (ESPN)"));
-            leagueBox.Items.Add(new LeagueOption("fra.w.1", "Premi\u00e8re Ligue (ESPN)"));
+            leagueBox.SetBounds(140, 29, 380, 24);
+            foreach (LeagueOption option in AllLeagues)
+            {
+                leagueBox.Items.Add(option);
+            }
             leagueBox.SelectedIndexChanged += delegate { FillSeasons(); };
             group.Controls.Add(leagueBox);
 
@@ -111,7 +121,7 @@ namespace ScoreCenter
 
             seasonBox = new ComboBox();
             seasonBox.DropDownStyle = ComboBoxStyle.DropDownList;
-            seasonBox.SetBounds(140, 65, 330, 24);
+            seasonBox.SetBounds(140, 65, 380, 24);
             group.Controls.Add(seasonBox);
 
             Label favoriteLabel = new Label();
@@ -120,37 +130,71 @@ namespace ScoreCenter
             group.Controls.Add(favoriteLabel);
 
             favoriteBox = new TextBox();
-            favoriteBox.SetBounds(140, 101, 330, 24);
+            favoriteBox.SetBounds(140, 101, 380, 24);
             group.Controls.Add(favoriteBox);
 
             Label hint = new Label();
             hint.Text = "A full club name or part of it (for example \"Bayern\").\r\n"
                       + "In the plugin the favorite is toggled with OK on a table row.";
             hint.ForeColor = Color.DimGray;
-            hint.SetBounds(140, 128, 330, 40);
+            hint.SetBounds(140, 128, 380, 40);
             group.Controls.Add(hint);
 
             Label viewLabel = new Label();
             viewLabel.Text = "Start view:";
-            viewLabel.SetBounds(16, 180, 120, 22);
+            viewLabel.SetBounds(16, 176, 120, 22);
             group.Controls.Add(viewLabel);
 
             viewBox = new ComboBox();
             viewBox.DropDownStyle = ComboBoxStyle.DropDownList;
-            viewBox.SetBounds(140, 177, 330, 24);
+            viewBox.SetBounds(140, 173, 380, 24);
             viewBox.Items.Add(new ViewOption("table", "Table"));
             viewBox.Items.Add(new ViewOption("matches", "Matchday"));
             group.Controls.Add(viewBox);
 
+            Label listLabel = new Label();
+            listLabel.Text = "Competitions in\r\nthe MENU list:";
+            listLabel.SetBounds(16, 214, 120, 40);
+            group.Controls.Add(listLabel);
+
+            leagueList = new CheckedListBox();
+            leagueList.CheckOnClick = true;
+            leagueList.IntegralHeight = false;
+            leagueList.SetBounds(140, 210, 380, 176);
+            foreach (LeagueOption option in AllLeagues)
+            {
+                leagueList.Items.Add(option);
+            }
+            group.Controls.Add(leagueList);
+
+            Label listHint = new Label();
+            listHint.Text = "MENU opens this list in the plugin, OK selects the highlighted competition.\r\n"
+                          + "Without a tick every competition is offered.";
+            listHint.ForeColor = Color.DimGray;
+            listHint.SetBounds(140, 390, 380, 30);
+            group.Controls.Add(listHint);
+
+            Button allButton = new Button();
+            allButton.Text = "All";
+            allButton.SetBounds(140, 424, 70, 26);
+            allButton.Click += delegate { SetAllChecked(true); };
+            group.Controls.Add(allButton);
+
+            Button noneButton = new Button();
+            noneButton.Text = "None";
+            noneButton.SetBounds(216, 424, 70, 26);
+            noneButton.Click += delegate { SetAllChecked(false); };
+            group.Controls.Add(noneButton);
+
             Button okButton = new Button();
             okButton.Text = "OK";
-            okButton.SetBounds(316, 260, 90, 28);
+            okButton.SetBounds(352, 480, 90, 28);
             okButton.Click += delegate { SaveAndClose(); };
             Controls.Add(okButton);
 
             Button cancelButton = new Button();
             cancelButton.Text = "Cancel";
-            cancelButton.SetBounds(416, 260, 90, 28);
+            cancelButton.SetBounds(452, 480, 90, 28);
             cancelButton.DialogResult = DialogResult.Cancel;
             Controls.Add(cancelButton);
 
@@ -176,7 +220,63 @@ namespace ScoreCenter
             FillSeasons();
             favoriteBox.Text = settings.FavoriteTeam;
             viewBox.SelectedIndex = string.Equals(settings.View, "matches", StringComparison.OrdinalIgnoreCase) ? 1 : 0;
+            List<string> enabled = settings.GetEnabledLeagues();
+            for (int index = 0; index < leagueList.Items.Count; index++)
+            {
+                LeagueOption option = (LeagueOption)leagueList.Items[index];
+                leagueList.SetItemChecked(index, enabled.Contains(option.Shortcut));
+            }
             filling = false;
+        }
+
+        private void SetAllChecked(bool value)
+        {
+            for (int index = 0; index < leagueList.Items.Count; index++)
+            {
+                leagueList.SetItemChecked(index, value);
+            }
+        }
+
+        private List<string> GetCheckedShortcuts()
+        {
+            List<string> checkedShortcuts = new List<string>();
+            foreach (LeagueOption option in leagueList.CheckedItems)
+            {
+                checkedShortcuts.Add(option.Shortcut);
+            }
+            List<string> ordered = new List<string>();
+            foreach (LeagueOption option in AllLeagues)
+            {
+                if (checkedShortcuts.Contains(option.Shortcut))
+                {
+                    ordered.Add(option.Shortcut);
+                }
+            }
+            return ordered;
+        }
+
+        /// <summary>
+        /// Setting value for the ticked competitions: empty when all are ticked, otherwise the
+        /// canonical comma list. The running competition is always kept in the list.
+        /// </summary>
+        internal static string EnabledLeaguesFromSelection(List<string> checkedShortcuts, string currentShortcut)
+        {
+            List<string> enabled = new List<string>();
+            foreach (LeagueOption option in AllLeagues)
+            {
+                bool ticked = checkedShortcuts != null && checkedShortcuts.Contains(option.Shortcut);
+                bool current = currentShortcut != null &&
+                               string.Equals(option.Shortcut, currentShortcut, StringComparison.OrdinalIgnoreCase);
+                if (ticked || current)
+                {
+                    enabled.Add(option.Shortcut);
+                }
+            }
+            if (enabled.Count >= AllLeagues.Length)
+            {
+                return string.Empty;
+            }
+            return ScoreCenterSettings.FormatEnabledLeagues(enabled);
         }
 
         private void FillSeasons()
@@ -224,9 +324,11 @@ namespace ScoreCenter
 
         private void SaveAndClose()
         {
+            string chosenShortcut = string.Empty;
             if (leagueBox.SelectedItem != null)
             {
-                settings.LeagueShortcut = ((LeagueOption)leagueBox.SelectedItem).Shortcut;
+                chosenShortcut = ((LeagueOption)leagueBox.SelectedItem).Shortcut;
+                settings.LeagueShortcut = chosenShortcut;
             }
             if (seasonBox.SelectedItem != null)
             {
@@ -237,6 +339,8 @@ namespace ScoreCenter
             {
                 settings.View = ((ViewOption)viewBox.SelectedItem).Value;
             }
+            List<string> enabled = GetCheckedShortcuts();
+            settings.EnabledLeagues = EnabledLeaguesFromSelection(enabled, chosenShortcut);
             settings.Save();
             DialogResult = DialogResult.OK;
             Close();

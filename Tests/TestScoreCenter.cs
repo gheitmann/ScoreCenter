@@ -192,6 +192,28 @@ namespace ScoreCenterTests
             Check(ScoreCenterData.LatestSeason(cached, "dfb") == "2026", "latest dfb season from cache");
             Check(settings.LeaguesUpdatedTimeUtc() != DateTime.MinValue, "leagues timestamp set");
 
+            // Competitions offered in the MENU selection dialog
+            ScoreCenterSettings selection = new ScoreCenterSettings();
+            Check(selection.GetEnabledLeagues().Count == 36, "empty enabledLeagues means all 36 competitions (" + selection.GetEnabledLeagues().Count + ")");
+            selection.EnabledLeagues = "esp.1, bl1,bogus,bl1";
+            List<string> pickedLeagues = selection.GetEnabledLeagues();
+            Check(pickedLeagues.Count == 2 && pickedLeagues[0] == "bl1" && pickedLeagues[1] == "esp.1",
+                "enabled leagues: duplicates and unknown tokens dropped, canonical order bl1, esp.1");
+            selection.EnabledLeagues = "bogus,unknown";
+            Check(selection.GetEnabledLeagues().Count == 36, "only unknown tokens fall back to all competitions");
+            selection.EnabledLeagues = " ESP.1 , bl1 ";
+            selection.Normalize();
+            Check(selection.EnabledLeagues == "bl1,esp.1", "normalize writes canonical comma list (got '" + selection.EnabledLeagues + "')");
+            selection.EnabledLeagues = "bl2";
+            selection.Normalize();
+            Check(selection.EnabledLeagues == "bl2", "single competition stays single");
+            selection.EnabledLeagues = "";
+            selection.Normalize();
+            Check(selection.EnabledLeagues == "", "empty stays empty (all competitions)");
+            Check(ScoreCenterSettings.FormatEnabledLeagues(pickedLeagues) == "bl1,esp.1", "format enabled leagues");
+            Check(ScoreCenterSettings.AllShortcuts().Count == 36 && ScoreCenterSettings.AllShortcuts()[0] == "bl1" &&
+                  ScoreCenterSettings.AllShortcuts()[15] == "esp.1", "all shortcuts: OpenLigaDB first, then ESPN");
+
             // ESPN provider: standings and week windows
             Check(EspnData.IsEspn("esp.1") && EspnData.IsEspn("ENG.W.1") && !EspnData.IsEspn("bl1") && !EspnData.IsEspn("ere"),
                 "ESPN slugs are recognised, OpenLigaDB shortcuts are not");

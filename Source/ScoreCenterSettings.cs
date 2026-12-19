@@ -14,6 +14,8 @@ namespace ScoreCenter
         public string Season = string.Empty;
         public string FavoriteTeam = string.Empty;
         public string View = "table";
+        /// <summary>Comma separated shortcuts offered in the MENU list; empty means all competitions.</summary>
+        public string EnabledLeagues = string.Empty;
         public string CachedLeagues = string.Empty;
         public string LeaguesUpdatedUtc = string.Empty;
 
@@ -28,6 +30,7 @@ namespace ScoreCenter
                     settings.Season = reader.GetValueAsString(Section, "season", string.Empty);
                     settings.FavoriteTeam = reader.GetValueAsString(Section, "favoriteTeam", string.Empty);
                     settings.View = reader.GetValueAsString(Section, "view", "table");
+                    settings.EnabledLeagues = reader.GetValueAsString(Section, "enabledLeagues", string.Empty);
                     settings.CachedLeagues = reader.GetValueAsString(Section, "leagues", string.Empty);
                     settings.LeaguesUpdatedUtc = reader.GetValueAsString(Section, "leaguesUpdatedUtc", string.Empty);
                 }
@@ -50,6 +53,7 @@ namespace ScoreCenter
                     writer.SetValue(Section, "season", Season);
                     writer.SetValue(Section, "favoriteTeam", FavoriteTeam);
                     writer.SetValue(Section, "view", View);
+                    writer.SetValue(Section, "enabledLeagues", EnabledLeagues);
                     writer.SetValue(Section, "leagues", CachedLeagues);
                     writer.SetValue(Section, "leaguesUpdatedUtc", LeaguesUpdatedUtc);
                 }
@@ -88,8 +92,79 @@ namespace ScoreCenter
                 }
             }
             FavoriteTeam = (FavoriteTeam ?? string.Empty).Trim();
+            EnabledLeagues = FormatEnabledLeagues(ParseEnabledLeagues(EnabledLeagues));
             CachedLeagues = CachedLeagues ?? string.Empty;
             LeaguesUpdatedUtc = LeaguesUpdatedUtc ?? string.Empty;
+        }
+
+        /// <summary>All competitions in selection menu order: OpenLigaDB first, then ESPN.</summary>
+        public static List<string> AllShortcuts()
+        {
+            List<string> all = new List<string>(ScoreCenterData.SupportedShortcuts);
+            all.AddRange(EspnData.SupportedShortcuts());
+            return all;
+        }
+
+        /// <summary>Configured competitions in canonical order; empty means every competition is offered.</summary>
+        public List<string> GetEnabledLeagues()
+        {
+            List<string> wanted = ParseEnabledLeagues(EnabledLeagues);
+            if (wanted.Count == 0)
+            {
+                return AllShortcuts();
+            }
+            return wanted;
+        }
+
+        /// <summary>Known shortcuts from the setting, duplicates and unknowns dropped, canonical order.</summary>
+        private static List<string> ParseEnabledLeagues(string value)
+        {
+            List<string> all = AllShortcuts();
+            List<string> wanted = new List<string>();
+            if (string.IsNullOrEmpty(value))
+            {
+                return wanted;
+            }
+            foreach (string token in value.Split(new[] { ',', ';', ' ' }, StringSplitOptions.RemoveEmptyEntries))
+            {
+                string shortcut = token.Trim().ToLowerInvariant();
+                if (all.Contains(shortcut) && !wanted.Contains(shortcut))
+                {
+                    wanted.Add(shortcut);
+                }
+            }
+            List<string> ordered = new List<string>();
+            foreach (string shortcut in all)
+            {
+                if (wanted.Contains(shortcut))
+                {
+                    ordered.Add(shortcut);
+                }
+            }
+            return ordered;
+        }
+
+        public static string FormatEnabledLeagues(List<string> shortcuts)
+        {
+            if (shortcuts == null || shortcuts.Count == 0)
+            {
+                return string.Empty;
+            }
+            StringBuilder builder = new StringBuilder();
+            foreach (string shortcut in shortcuts)
+            {
+                string token = (shortcut ?? string.Empty).Trim().ToLowerInvariant();
+                if (token.Length == 0)
+                {
+                    continue;
+                }
+                if (builder.Length > 0)
+                {
+                    builder.Append(',');
+                }
+                builder.Append(token);
+            }
+            return builder.ToString();
         }
 
         public DateTime LeaguesUpdatedTimeUtc()

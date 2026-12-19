@@ -6,7 +6,7 @@ OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
 
 ## Features (0.3)
 
-- Competitions (one league list, `MENU` switches):
+- Competitions (one league list, `MENU` opens the selection):
   - OpenLigaDB football: Bundesliga (`bl1`), 2. Bundesliga (`bl2`), 3. Liga
     (`bl3`), DFB-Pokal (`dfb`), Eredivisie (`ere`), Premier League (`pl`),
     Champions League (`ucl`), Europa League (`uel2026`), Conference League
@@ -24,6 +24,11 @@ OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
     (`eng.w.1`), Liga F (`esp.w.1`), Première Ligue (`fra.w.1`).
   The UEFA league phases and the DEL competitions have up to 36 teams; the
   table is delivered as `Row1` … `Row36`.
+- Competition selection: `MENU` opens a selection dialog (`GUIDialogSelect2`,
+  the skin's `DialogSelect2.xml`) with the competitions ticked in the settings.
+  Without a tick every competition is offered; the running competition is
+  always part of the list. The selection replaces the former one-by-one
+  switch.
 - Season selection; default is the current season of the selected competition
   (ESPN: the four most recent season years).
 - League table: rank, club, played, won, drawn, lost, goals, goal difference,
@@ -58,7 +63,7 @@ installation.
 - `UP` / `DOWN`, `PAGE UP` / `PAGE DOWN`: move the table selection
 - `OK`: toggle the favorite for the selected table row; in the matchday view back to the table
 - `LEFT` / `RIGHT`: table view switches to the matchday view; matchday view pages one round back / forward
-- `MENU` / `CONTEXT MENU`: next competition
+- `MENU` / `CONTEXT MENU`: list of the configured competitions (selection dialog)
 - `INFO`: settings
 - `BACK`: leave the window
 
@@ -74,6 +79,9 @@ Section `ScoreCenter` in `MediaPortal.xml`:
 - `season`: empty for the current season, otherwise the season start year
 - `favoriteTeam`: full club name or part of it (for example `Bayern`)
 - `view`: `table` or `matches`
+- `enabledLeagues`: comma separated shortcuts offered in the `MENU` list, for
+  example `bl1,bl2,ucl,esp.1`; empty or missing means all competitions. The
+  settings dialog shows this as a checklist with `All` and `None`.
 - `leagues`, `leaguesUpdatedUtc`: cached competition list for the season combo
 
 ## Data
@@ -117,3 +125,6 @@ python tools/verify_mpe1.py dist/ScoreCenter-0.1.2.mpe1
 `Tests\TestScoreCenter.cs` compiles the parser and table logic standalone and
 checks it against cached OpenLigaDB and ESPN responses; `TestScoreCenter.exe <folder> live`
 additionally performs live requests through `OpenLigaDbClient` and `EspnClient`.
+`Tests\ProbeSetupForm.cs` (`Tests\probe-setup-form.rsp`) builds the settings
+dialog without MediaPortal and checks the competition checklist and the
+`enabledLeagues` rules.

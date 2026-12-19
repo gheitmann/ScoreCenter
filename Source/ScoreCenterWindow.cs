@@ -4,6 +4,7 @@ using System.Globalization;
 using System.Net;
 using System.Threading;
 using MediaPortal.Configuration;
+using MediaPortal.Dialogs;
 using MediaPortal.GUI.Library;
 using MediaPortal.Profile;
 
@@ -145,16 +146,17 @@ namespace ScoreCenter
                 case "NoTable": return german ? "Keine Tabelle f\u00fcr diesen Wettbewerb" : "No table for this competition";
                 case "Favorite": return german ? "Favorit" : "Favorite";
                 case "NoFavorite": return german ? "-" : "-";
+                case "ChooseLeague": return german ? "Wettbewerb w\u00e4hlen" : "Choose competition";
                 case "Footer":
                     if (string.Equals(view, "matches", StringComparison.Ordinal))
                     {
                         return german
-                            ? "OK: Tabelle   MENU: Liga   INFO: Einstellungen   \u2190/\u2192: Spieltag   BACK: zur\u00fcck"
-                            : "OK: table   MENU: league   INFO: settings   \u2190/\u2192: matchday   BACK: back";
+                            ? "OK: Tabelle   MENU: Ligaauswahl   INFO: Einstellungen   \u2190/\u2192: Spieltag   BACK: zur\u00fcck"
+                            : "OK: table   MENU: league list   INFO: settings   \u2190/\u2192: matchday   BACK: back";
                     }
                     return german
-                        ? "OK: Favorit   MENU: Liga   INFO: Einstellungen   \u2190/\u2192: Spieltag   BACK: zur\u00fcck"
-                        : "OK: favorite   MENU: league   INFO: settings   \u2190/\u2192: matchday   BACK: back";
+                        ? "OK: Favorit   MENU: Ligaauswahl   INFO: Einstellungen   \u2190/\u2192: Spieltag   BACK: zur\u00fcck"
+                        : "OK: favorite   MENU: league list   INFO: settings   \u2190/\u2192: matchday   BACK: back";
             }
             return key;
         }
@@ -752,13 +754,59 @@ namespace ScoreCenter
             RefreshView();
         }
 
+        /// <summary>MENU opens a selection dialog with the configured competitions.</summary>
+        private void ShowLeagueSelection()
+        {
+            List<string> shortcuts = settings.GetEnabledLeagues();
+            if (shortcuts.Count == 0)
+            {
+                return;
+            }
+            GUIDialogSelect2 dialog = (GUIDialogSelect2)GUIWindowManager.GetWindow((int)Window.WINDOW_DIALOG_SELECT2);
+            if (dialog == null)
+            {
+                // No selection dialog available in this skin: keep the old one-by-one switch.
+                CycleLeague();
+                return;
+            }
+            dialog.Reset();
+            dialog.SetHeading(T("ChooseLeague"));
+            int currentIndex = -1;
+            for (int index = 0; index < shortcuts.Count; index++)
+            {
+                dialog.Add(LeagueTitle(shortcuts[index]));
+                if (string.Equals(shortcuts[index], settings.LeagueShortcut, StringComparison.OrdinalIgnoreCase))
+                {
+                    currentIndex = index;
+                }
+            }
+            if (currentIndex >= 0)
+            {
+                dialog.SelectedLabel = currentIndex;
+            }
+            dialog.DoModal(GetID);
+            int chosen = dialog.SelectedLabel;
+            if (chosen < 0 || chosen >= shortcuts.Count)
+            {
+                return;
+            }
+            if (string.Equals(shortcuts[chosen], settings.LeagueShortcut, StringComparison.OrdinalIgnoreCase))
+            {
+                return;
+            }
+            SwitchLeague(shortcuts[chosen]);
+        }
+
+        /// <summary>Fallback without a dialog: next competition of the configured list.</summary>
         private void CycleLeague()
         {
-            List<string> all = new List<string>(ScoreCenterData.SupportedShortcuts);
-            all.AddRange(EspnData.SupportedShortcuts());
-            string[] shortcuts = all.ToArray();
-            int current = 0;
-            for (int index = 0; index < shortcuts.Length; index++)
+            List<string> shortcuts = settings.GetEnabledLeagues();
+            if (shortcuts.Count == 0)
+            {
+                return;
+            }
+            int current = -1;
+            for (int index = 0; index < shortcuts.Count; index++)
             {
                 if (string.Equals(shortcuts[index], settings.LeagueShortcut, StringComparison.OrdinalIgnoreCase))
                 {
@@ -766,7 +814,12 @@ namespace ScoreCenter
                     break;
                 }
             }
-            settings.LeagueShortcut = shortcuts[(current + 1) % shortcuts.Length];
+            SwitchLeague(shortcuts[(current + 1) % shortcuts.Count]);
+        }
+
+        private void SwitchLeague(string shortcut)
+        {
+            settings.LeagueShortcut = shortcut;
             settings.Season = string.Empty;
             settings.Save();
             selectedRow = 0;
@@ -871,7 +924,7 @@ namespace ScoreCenter
             if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_CONTEXT_MENU ||
                 action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_SHOW_ACTIONMENU)
             {
-                CycleLeague();
+                ShowLeagueSelection();
                 return;
             }
             if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_SHOW_INFO)

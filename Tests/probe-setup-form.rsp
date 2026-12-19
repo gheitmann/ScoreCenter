@@ -1,0 +1,9 @@
+/nologo
+/target:exe
+/platform:anycpu
+/warn:0
+/out:"C:\OpenCode\ScoreCenter\Tests\ProbeSetupForm.exe"
+/reference:System.dll
+/reference:System.Windows.Forms.dll
+/reference:System.Drawing.dll
+"C:\OpenCode\ScoreCenter\Tests\ProbeSetupForm.cs"
