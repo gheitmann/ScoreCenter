@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Net;
 using System.Threading;
 using MediaPortal.Configuration;
 using MediaPortal.GUI.Library;
@@ -268,11 +269,12 @@ namespace ScoreCenter
             catch (Exception ex)
             {
                 Log.Error("ScoreCenter: loading failed: " + ex.Message);
+                string errorText = FriendlyError("OpenLigaDB", ex);
                 lock (sync)
                 {
                     if (workerGeneration == generation)
                     {
-                        pendingError = ex.Message;
+                        pendingError = errorText;
                         errorReady = true;
                     }
                 }
@@ -355,15 +357,66 @@ namespace ScoreCenter
             catch (Exception ex)
             {
                 Log.Error("ScoreCenter: loading failed: " + ex.Message);
+                string errorText = FriendlyError("ESPN", ex);
                 lock (sync)
                 {
                     if (workerGeneration == generation)
                     {
-                        pendingError = ex.Message;
+                        pendingError = errorText;
                         errorReady = true;
                     }
                 }
             }
+        }
+
+        /// <summary>Readable status line instead of the raw .NET WebException text.</summary>
+        private string FriendlyError(string source, Exception ex)
+        {
+            int status = HttpStatusOf(ex);
+            if (status != 0)
+            {
+                return source + (german ? " nicht erreichbar (HTTP " : " not reachable (HTTP ") +
+                       status.ToString(CultureInfo.InvariantCulture) + ")";
+            }
+            if (IsTimeout(ex))
+            {
+                return source + (german ? ": Zeit\u00fcberschreitung" : ": timeout");
+            }
+            return ex.Message;
+        }
+
+        private static int HttpStatusOf(Exception ex)
+        {
+            Exception current = ex;
+            while (current != null)
+            {
+                WebException web = current as WebException;
+                if (web != null)
+                {
+                    HttpWebResponse response = web.Response as HttpWebResponse;
+                    if (response != null)
+                    {
+                        return (int)response.StatusCode;
+                    }
+                }
+                current = current.InnerException;
+            }
+            return 0;
+        }
+
+        private static bool IsTimeout(Exception ex)
+        {
+            Exception current = ex;
+            while (current != null)
+            {
+                WebException web = current as WebException;
+                if (web != null && web.Status == WebExceptionStatus.Timeout)
+                {
+                    return true;
+                }
+                current = current.InnerException;
+            }
+            return false;
         }
 
         private static DateTime LatestWeekWithMatches(string shortcut, DateTime weekStart)

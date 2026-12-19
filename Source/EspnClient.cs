@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Net;
 using System.Text;
+using System.Threading;
 
 namespace ScoreCenter
 {
@@ -17,6 +18,8 @@ namespace ScoreCenter
         private const int TimeoutMilliseconds = 15000;
         private const int CacheMinutes = 10;
         private const int MaxCachedPayloads = 14;
+        private const int MaxAttempts = 3;
+        private static readonly int[] RetryDelayMilliseconds = new int[] { 2000, 4000 };
 
         private sealed class CacheItem
         {
@@ -85,6 +88,45 @@ namespace ScoreCenter
         }
 
         private static string Fetch(string relativePath)
+        {
+            for (int attempt = 1; ; attempt++)
+            {
+                try
+                {
+                    return FetchOnce(relativePath);
+                }
+                catch (WebException ex)
+                {
+                    // 503/504/408 and timeouts usually clear within seconds; retry briefly.
+                    if (attempt >= MaxAttempts || !IsTransient(ex))
+                    {
+                        throw;
+                    }
+                    if (ex.Response != null)
+                    {
+                        ex.Response.Close();
+                    }
+                }
+                Thread.Sleep(RetryDelayMilliseconds[attempt - 1]);
+            }
+        }
+
+        private static bool IsTransient(WebException ex)
+        {
+            if (ex.Status == WebExceptionStatus.Timeout)
+            {
+                return true;
+            }
+            HttpWebResponse response = ex.Response as HttpWebResponse;
+            if (response == null)
+            {
+                return false;
+            }
+            int status = (int)response.StatusCode;
+            return status == 503 || status == 504 || status == 408;
+        }
+
+        private static string FetchOnce(string relativePath)
         {
             HttpWebRequest request = (HttpWebRequest)WebRequest.Create(BaseUrl + relativePath);
             request.Method = "GET";
