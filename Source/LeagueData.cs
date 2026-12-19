@@ -79,8 +79,10 @@ namespace ScoreCenter
         public const string ShortcutBundesliga2 = "bl2";
         public const string ShortcutLiga3 = "bl3";
         public const string ShortcutDfbPokal = "dfb";
+        public const string ShortcutChampionsLeague = "ucl";
+        public const string ShortcutEuropaLeague = "uel2026";
 
-        public static readonly string[] SupportedShortcuts = { "bl1", "bl2", "bl3", "dfb" };
+        public static readonly string[] SupportedShortcuts = { "bl1", "bl2", "bl3", "dfb", "ucl", "uel2026" };
 
         public static bool IsSupported(string shortcut)
         {
@@ -350,6 +352,39 @@ namespace ScoreCenter
                 }
             }
             return !string.IsNullOrEmpty(lowestOpenName) ? lowestOpenName : highestName;
+        }
+
+        /// <summary>All round names of a season, ordered by the round number of the API.</summary>
+        public static List<string> GroupNames(List<MatchRow> matches)
+        {
+            List<string> names = new List<string>();
+            if (matches == null)
+            {
+                return names;
+            }
+            List<MatchRow> sorted = new List<MatchRow>(matches);
+            sorted.Sort(delegate(MatchRow a, MatchRow b)
+            {
+                int c = a.GroupOrder.CompareTo(b.GroupOrder);
+                if (c != 0)
+                {
+                    return c;
+                }
+                c = a.Kickoff.CompareTo(b.Kickoff);
+                if (c != 0)
+                {
+                    return c;
+                }
+                return string.Compare(a.Group, b.Group, StringComparison.Ordinal);
+            });
+            foreach (MatchRow match in sorted)
+            {
+                if (!string.IsNullOrEmpty(match.Group) && !names.Contains(match.Group))
+                {
+                    names.Add(match.Group);
+                }
+            }
+            return names;
         }
 
         public static List<MatchRow> GroupMatches(List<MatchRow> matches, string group)

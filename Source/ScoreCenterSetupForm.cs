@@ -69,6 +69,8 @@ namespace ScoreCenter
             leagueBox.Items.Add(new LeagueOption("bl2", "2. Bundesliga"));
             leagueBox.Items.Add(new LeagueOption("bl3", "3. Liga"));
             leagueBox.Items.Add(new LeagueOption("dfb", "DFB-Pokal"));
+            leagueBox.Items.Add(new LeagueOption("ucl", "Champions League"));
+            leagueBox.Items.Add(new LeagueOption("uel2026", "Europa League"));
             leagueBox.SelectedIndexChanged += delegate { FillSeasons(); };
             group.Controls.Add(leagueBox);
 

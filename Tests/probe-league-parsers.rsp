@@ -1,0 +1,12 @@
+/nologo
+/target:exe
+/platform:anycpu
+/warn:0
+/out:"C:\OpenCode\ScoreCenter\Tests\ProbeLeagueParsers.exe"
+/reference:"C:\Program Files\Team MediaPortal\MediaPortal\Newtonsoft.Json.dll"
+/reference:System.dll
+/reference:System.Core.dll
+/reference:System.Xml.dll
+"C:\OpenCode\ScoreCenter\Source\LeagueData.cs"
+"C:\OpenCode\ScoreCenter\Source\OpenLigaDbClient.cs"
+"C:\OpenCode\ScoreCenter\Tests\ProbeLeagueParsers.cs"

@@ -5,12 +5,18 @@ OpenLigaDB API (`https://api.openligadb.de`, JSON, no API key, no scraping).
 
 ## Features (0.1)
 
-- Competitions: Bundesliga, 2. Bundesliga, 3. Liga and DFB-Pokal.
+- Competitions: Bundesliga, 2. Bundesliga, 3. Liga, DFB-Pokal, Champions League
+  and Europa League. Champions League (`ucl`) and Europa League (`uel2026` from
+  the API shortcut list) are the league phase of 2026/27 with 36 teams and
+  8 rounds.
 - Season selection; default is the current season of the selected competition.
 - League table: rank, club, played, won, drawn, lost, goals, goal difference,
   points (Bundesliga 1-3). The table comes from `getbltable`.
 - Matchday: all matches of the current round with kickoff time and result
   (`getmatchdata`). For the DFB-Pokal the current cup round is shown.
+- Matchday paging: in the matchday view `LEFT` shows the previous round and
+  `RIGHT` the next round of the loaded season; `OK` returns to the table. The
+  season is already in memory, so paging needs no further request.
 - Favorite club: stored in the settings, markable from the table with `OK`;
   table and match rows carry an `IsFavorite` property.
 - Generic skin: one XML file installed as fallback into every skin except
@@ -32,8 +38,8 @@ installation.
 ## Keys
 
 - `UP` / `DOWN`, `PAGE UP` / `PAGE DOWN`: move the table selection
-- `OK`: toggle the favorite for the selected table row
-- `LEFT` / `RIGHT`: switch between table and matchday
+- `OK`: toggle the favorite for the selected table row; in the matchday view back to the table
+- `LEFT` / `RIGHT`: table view switches to the matchday view; matchday view pages one round back / forward
 - `MENU` / `CONTEXT MENU`: next competition
 - `INFO`: settings
 - `BACK`: leave the window
@@ -42,7 +48,7 @@ installation.
 
 Section `ScoreCenter` in `MediaPortal.xml`:
 
-- `league`: `bl1`, `bl2`, `bl3` or `dfb`
+- `league`: `bl1`, `bl2`, `bl3`, `dfb`, `ucl` or `uel2026`
 - `season`: empty for the current season, otherwise the season start year
 - `favoriteTeam`: full club name or part of it (for example `Bayern`)
 - `view`: `table` or `matches`
@@ -56,6 +62,15 @@ Section `ScoreCenter` in `MediaPortal.xml`:
 - Requests run on a background thread with a 15 second timeout and no system
   proxy lookup.
 
+## League coverage research
+
+Which additional competitions answer today (OpenLigaDB and the ESPN public API)
+and what the plugin needs before they can be added:
+[docs/LEAGUE-COVERAGE.md](docs/LEAGUE-COVERAGE.md). Live probes:
+`python tools/probe_leagues.py` (both providers) and
+`Tests/ProbeLeagueParsers.exe` (built via `Tests/probe-league-parsers.rsp`,
+runs the candidates through the plugin parser).
+
 ## Build
 
 `build.ps1` compiles with the .NET Framework 4 compiler against the installed
@@ -67,8 +82,8 @@ Without PowerShell (for example in an automated session):
 
 ```
 csc.exe "@C:/.../build-local.rsp"
-python tools/build_mpe1.py --config packaging/mpe1.json --output dist/ScoreCenter-0.1.1.mpe1
-python tools/verify_mpe1.py dist/ScoreCenter-0.1.1.mpe1
+python tools/build_mpe1.py --config packaging/mpe1.json --output dist/ScoreCenter-0.1.2.mpe1
+python tools/verify_mpe1.py dist/ScoreCenter-0.1.2.mpe1
 ```
 
 ## Tests

@@ -25,6 +25,8 @@ namespace ScoreCenter
             public bool LeaguesRefreshed;
             public List<TeamRow> Table = new List<TeamRow>();
             public List<MatchRow> Matches = new List<MatchRow>();
+            public List<MatchRow> AllMatches = new List<MatchRow>();
+            public List<string> Groups = new List<string>();
             public string MatchDay = string.Empty;
             public string LeagueName = string.Empty;
             public string Season = string.Empty;
@@ -37,6 +39,9 @@ namespace ScoreCenter
         private int selectedRow;
         private List<TeamRow> table = new List<TeamRow>();
         private List<MatchRow> matches = new List<MatchRow>();
+        private List<MatchRow> allMatches = new List<MatchRow>();
+        private List<string> groups = new List<string>();
+        private int groupIndex;
         private string matchDay = string.Empty;
         private string leagueName = string.Empty;
         private string season = string.Empty;
@@ -139,9 +144,15 @@ namespace ScoreCenter
                 case "Favorite": return german ? "Favorit" : "Favorite";
                 case "NoFavorite": return german ? "-" : "-";
                 case "Footer":
+                    if (string.Equals(view, "matches", StringComparison.Ordinal))
+                    {
+                        return german
+                            ? "OK: Tabelle   MENU: Liga   INFO: Einstellungen   \u2190/\u2192: Spieltag   BACK: zur\u00fcck"
+                            : "OK: table   MENU: league   INFO: settings   \u2190/\u2192: matchday   BACK: back";
+                    }
                     return german
-                        ? "OK: Favorit   MENU: Liga   INFO: Einstellungen   \u2190/\u2192: Ansicht   BACK: zur\u00fcck"
-                        : "OK: favorite   MENU: league   INFO: settings   \u2190/\u2192: view   BACK: back";
+                        ? "OK: Favorit   MENU: Liga   INFO: Einstellungen   \u2190/\u2192: Spieltag   BACK: zur\u00fcck"
+                        : "OK: favorite   MENU: league   INFO: settings   \u2190/\u2192: matchday   BACK: back";
             }
             return key;
         }
@@ -154,6 +165,8 @@ namespace ScoreCenter
                 case "bl2": return german ? "2. Bundesliga" : "2. Bundesliga";
                 case "bl3": return german ? "3. Liga" : "3. Liga";
                 case "dfb": return "DFB-Pokal";
+                case "ucl": return "Champions League";
+                case "uel2026": return "Europa League";
             }
             return shortcut;
         }
@@ -203,15 +216,17 @@ namespace ScoreCenter
                 }
 
                 string matchesJson = OpenLigaDbClient.Get("getmatchdata/" + shortcut + "/" + seasonValue);
-                List<MatchRow> allMatches = ScoreCenterData.ParseMatches(matchesJson);
-                string group = ScoreCenterData.CurrentGroup(allMatches);
+                List<MatchRow> seasonMatches = ScoreCenterData.ParseMatches(matchesJson);
+                string group = ScoreCenterData.CurrentGroup(seasonMatches);
 
                 LoadResult result = new LoadResult();
                 result.Leagues = leagues;
                 result.LeaguesRefreshed = refreshLeagues;
                 result.Season = seasonValue;
                 result.MatchDay = group;
-                result.Matches = ScoreCenterData.GroupMatches(allMatches, group);
+                result.AllMatches = seasonMatches;
+                result.Groups = ScoreCenterData.GroupNames(seasonMatches);
+                result.Matches = ScoreCenterData.GroupMatches(seasonMatches, group);
                 result.LeagueName = ScoreCenterData.LeagueNameFor(leagues, shortcut, seasonValue);
                 if (ScoreCenterData.HasTable(shortcut))
                 {
@@ -289,6 +304,13 @@ namespace ScoreCenter
             }
             table = result.Table ?? new List<TeamRow>();
             matches = result.Matches ?? new List<MatchRow>();
+            allMatches = result.AllMatches ?? new List<MatchRow>();
+            groups = result.Groups ?? new List<string>();
+            groupIndex = groups.IndexOf(result.MatchDay ?? string.Empty);
+            if (groupIndex < 0)
+            {
+                groupIndex = 0;
+            }
             matchDay = result.MatchDay ?? string.Empty;
             leagueName = result.LeagueName ?? string.Empty;
             season = result.Season ?? string.Empty;
@@ -477,6 +499,24 @@ namespace ScoreCenter
             PushProperties();
         }
 
+        /// <summary>Shows the previous (delta -1) or next (delta +1) round of the loaded season.</summary>
+        private void StepGroup(int delta)
+        {
+            if (groups.Count == 0)
+            {
+                return;
+            }
+            int next = groupIndex + delta;
+            if (next < 0 || next > groups.Count - 1 || next == groupIndex)
+            {
+                return;
+            }
+            groupIndex = next;
+            matchDay = groups[groupIndex];
+            matches = ScoreCenterData.GroupMatches(allMatches, matchDay);
+            RefreshView();
+        }
+
         private void ToggleFavoriteForSelection()
         {
             if (!string.Equals(view, "table", StringComparison.Ordinal) || table.Count == 0 ||
@@ -515,6 +555,9 @@ namespace ScoreCenter
             selectedRow = 0;
             table = new List<TeamRow>();
             matches = new List<MatchRow>();
+            allMatches = new List<MatchRow>();
+            groups = new List<string>();
+            groupIndex = 0;
             matchDay = string.Empty;
             leagueName = string.Empty;
             season = string.Empty;
@@ -572,15 +615,40 @@ namespace ScoreCenter
                 MoveSelection(5);
                 return;
             }
-            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_MOVE_LEFT ||
-                action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_MOVE_RIGHT)
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_MOVE_LEFT)
             {
-                ToggleView();
+                if (string.Equals(view, "matches", StringComparison.Ordinal))
+                {
+                    StepGroup(-1);
+                }
+                else
+                {
+                    ToggleView();
+                }
+                return;
+            }
+            if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_MOVE_RIGHT)
+            {
+                if (string.Equals(view, "matches", StringComparison.Ordinal))
+                {
+                    StepGroup(1);
+                }
+                else
+                {
+                    ToggleView();
+                }
                 return;
             }
             if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_SELECT_ITEM)
             {
-                ToggleFavoriteForSelection();
+                if (string.Equals(view, "matches", StringComparison.Ordinal))
+                {
+                    ToggleView();
+                }
+                else
+                {
+                    ToggleFavoriteForSelection();
+                }
                 return;
             }
             if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_CONTEXT_MENU ||

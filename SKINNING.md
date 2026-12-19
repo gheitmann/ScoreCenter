@@ -25,7 +25,7 @@ win and those skins keep their own files untouched.
 ## Global properties
 
 ```
-#ScoreCenter.League            Bundesliga | 2. Bundesliga | 3. Liga | DFB-Pokal
+#ScoreCenter.League            Bundesliga | 2. Bundesliga | 3. Liga | DFB-Pokal | Champions League | Europa League
 #ScoreCenter.LeagueName        league name as delivered by the API
 #ScoreCenter.Season            2026/2027
 #ScoreCenter.View              table | matches
@@ -57,6 +57,8 @@ language):
 ## Table rows: `#ScoreCenter.Table.Row1` … `Row20`
 
 One block per row, `<n>` from 1 to 20 (Bundesliga 18 rows, 3. Liga 20 rows).
+Champions League and Europa League have a league phase with 36 teams:
+`#ScoreCenter.Table.Rows` reports 36, the window delivers `Row1` … `Row20`.
 
 ```
 .Row<n>.Enabled     true | false
@@ -115,8 +117,8 @@ every round, including the 32 matches of the DFB-Pokal first round.
 ## Keys shown in the generic footer
 
 - `UP` / `DOWN`, `PAGE UP` / `PAGE DOWN`: move the table selection
-- `OK`: toggle the favorite for the selected table row
-- `LEFT` / `RIGHT`: switch between table and matchday
+- `OK`: toggle the favorite for the selected table row; in the matchday view back to the table
+- `LEFT` / `RIGHT`: table view switches to the matchday view; matchday view pages one round back / forward
 - `MENU` / `CONTEXT MENU`: next competition
 - `INFO`: settings
 - `BACK`: leave the window
