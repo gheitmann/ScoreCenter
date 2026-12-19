@@ -23,7 +23,9 @@ OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
     Ligue 2 (`fra.2`), Eerste Divisie (`ned.2`), Women's Super League
     (`eng.w.1`), Liga F (`esp.w.1`), Première Ligue (`fra.w.1`).
   The UEFA league phases and the DEL competitions have up to 36 teams; the
-  table is delivered as `Row1` … `Row36`.
+  table is delivered as `Row1` … `Row36` and as 18-row pages `PageRow1` …
+  `PageRow18` (`Table.Page` / `Table.Pages`); the page follows the selection,
+  so `DOWN` at row 18 scrolls to the next 18 rows and `UP` at row 19 back.
 - Competition selection: `MENU` opens a selection dialog (`GUIDialogSelect2`,
   the skin's `DialogSelect2.xml`) with the competitions ticked in the settings.
   Without a tick every competition is offered; the running competition is
@@ -65,7 +67,8 @@ installation.
 
 ## Keys
 
-- `UP` / `DOWN`, `PAGE UP` / `PAGE DOWN`: move the table selection
+- `UP` / `DOWN`: move the table selection (scrolls to the next page at row 18)
+- `PAGE UP` / `PAGE DOWN`: move the table selection by 18 rows (one page)
 - `OK`: toggle the favorite for the selected table row; in the matchday view back to the table
 - `LEFT` / `RIGHT`: table view switches to the matchday view; matchday view pages one round back / forward
 - `MENU` / `CONTEXT MENU`: list of the configured competitions (selection dialog)

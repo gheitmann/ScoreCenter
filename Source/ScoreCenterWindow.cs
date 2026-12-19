@@ -15,6 +15,7 @@ namespace ScoreCenter
     {
         private const int WindowId = 7979;
         private const int MaxTableRows = 36;
+        private const int TablePageSize = 18;
         private const int MaxMatchRows = 32;
 
         [SkinControl(4)] protected GUILabelControl headerLabel = null;
@@ -132,6 +133,7 @@ namespace ScoreCenter
             switch (key)
             {
                 case "Table": return german ? "Tabelle" : "Table";
+                case "Page": return german ? "Seite" : "Page";
                 case "Matches": return german ? "Spieltag" : "Matchday";
                 case "Played": return german ? "Sp." : "P";
                 case "Won": return german ? "S" : "W";
@@ -590,9 +592,15 @@ namespace ScoreCenter
             SetProperty("#ScoreCenter.FavoriteSet", string.IsNullOrEmpty(settings.FavoriteTeam) ? "false" : "true");
             SetProperty("#ScoreCenter.Table.Available", hasTable ? "true" : "false");
             SetProperty("#ScoreCenter.Table.Rows", table.Count.ToString(CultureInfo.InvariantCulture));
+            int pageCount = (table.Count + TablePageSize - 1) / TablePageSize;
+            int page = pageCount > 0 ? Math.Min(selectedRow / TablePageSize, pageCount - 1) + 1 : 0;
+            SetProperty("#ScoreCenter.Table.Page", page.ToString(CultureInfo.InvariantCulture));
+            SetProperty("#ScoreCenter.Table.Pages", pageCount.ToString(CultureInfo.InvariantCulture));
+            SetProperty("#ScoreCenter.Table.PageSize", TablePageSize.ToString(CultureInfo.InvariantCulture));
             SetProperty("#ScoreCenter.Match.Rows", matches.Count.ToString(CultureInfo.InvariantCulture));
 
             SetProperty("#ScoreCenter.Translation.Table", T("Table"));
+            SetProperty("#ScoreCenter.Translation.Page", T("Page"));
             SetProperty("#ScoreCenter.Translation.Matches", T("Matches"));
             SetProperty("#ScoreCenter.Translation.Played", T("Played"));
             SetProperty("#ScoreCenter.Translation.Won", T("Won"));
@@ -609,6 +617,7 @@ namespace ScoreCenter
             SetProperty("#ScoreCenter.Translation.Footer", T("Footer"));
 
             PushTableRows();
+            PushTablePageRows();
             PushMatchRows();
         }
 
@@ -617,39 +626,56 @@ namespace ScoreCenter
             for (int index = 0; index < MaxTableRows; index++)
             {
                 string prefix = "#ScoreCenter.Table.Row" + (index + 1).ToString(CultureInfo.InvariantCulture);
-                if (index < table.Count)
-                {
-                    TeamRow row = table[index];
-                    SetProperty(prefix + ".Enabled", "true");
-                    SetProperty(prefix + ".Rank", row.Rank.ToString(CultureInfo.InvariantCulture));
-                    SetProperty(prefix + ".Team", row.TeamName);
-                    SetProperty(prefix + ".ShortName", row.ShortName);
-                    SetProperty(prefix + ".Played", row.Played.ToString(CultureInfo.InvariantCulture));
-                    SetProperty(prefix + ".Won", row.Won.ToString(CultureInfo.InvariantCulture));
-                    SetProperty(prefix + ".Draw", row.Draw.ToString(CultureInfo.InvariantCulture));
-                    SetProperty(prefix + ".Lost", row.Lost.ToString(CultureInfo.InvariantCulture));
-                    SetProperty(prefix + ".Goals", row.GoalsText());
-                    SetProperty(prefix + ".GoalDiff", row.GoalDiffText());
-                    SetProperty(prefix + ".Points", row.Points.ToString(CultureInfo.InvariantCulture));
-                    SetProperty(prefix + ".IsFavorite", row.IsFavorite ? "true" : string.Empty);
-                    SetProperty(prefix + ".IsSelected", row.IsSelected ? "true" : string.Empty);
-                }
-                else
-                {
-                    SetProperty(prefix + ".Enabled", "false");
-                    SetProperty(prefix + ".Rank", string.Empty);
-                    SetProperty(prefix + ".Team", string.Empty);
-                    SetProperty(prefix + ".ShortName", string.Empty);
-                    SetProperty(prefix + ".Played", string.Empty);
-                    SetProperty(prefix + ".Won", string.Empty);
-                    SetProperty(prefix + ".Draw", string.Empty);
-                    SetProperty(prefix + ".Lost", string.Empty);
-                    SetProperty(prefix + ".Goals", string.Empty);
-                    SetProperty(prefix + ".GoalDiff", string.Empty);
-                    SetProperty(prefix + ".Points", string.Empty);
-                    SetProperty(prefix + ".IsFavorite", string.Empty);
-                    SetProperty(prefix + ".IsSelected", string.Empty);
-                }
+                SetTableRow(prefix, index < table.Count ? table[index] : null);
+            }
+        }
+
+        /// <summary>Rows of the page that contains the selected row, bound to fixed slots 1..18.</summary>
+        private void PushTablePageRows()
+        {
+            int pageCount = (table.Count + TablePageSize - 1) / TablePageSize;
+            int page = pageCount > 0 ? Math.Min(selectedRow / TablePageSize, pageCount - 1) : -1;
+            for (int index = 0; index < TablePageSize; index++)
+            {
+                string prefix = "#ScoreCenter.Table.PageRow" + (index + 1).ToString(CultureInfo.InvariantCulture);
+                int tableIndex = page < 0 ? -1 : page * TablePageSize + index;
+                SetTableRow(prefix, tableIndex >= 0 && tableIndex < table.Count ? table[tableIndex] : null);
+            }
+        }
+
+        private void SetTableRow(string prefix, TeamRow row)
+        {
+            if (row != null)
+            {
+                SetProperty(prefix + ".Enabled", "true");
+                SetProperty(prefix + ".Rank", row.Rank.ToString(CultureInfo.InvariantCulture));
+                SetProperty(prefix + ".Team", row.TeamName);
+                SetProperty(prefix + ".ShortName", row.ShortName);
+                SetProperty(prefix + ".Played", row.Played.ToString(CultureInfo.InvariantCulture));
+                SetProperty(prefix + ".Won", row.Won.ToString(CultureInfo.InvariantCulture));
+                SetProperty(prefix + ".Draw", row.Draw.ToString(CultureInfo.InvariantCulture));
+                SetProperty(prefix + ".Lost", row.Lost.ToString(CultureInfo.InvariantCulture));
+                SetProperty(prefix + ".Goals", row.GoalsText());
+                SetProperty(prefix + ".GoalDiff", row.GoalDiffText());
+                SetProperty(prefix + ".Points", row.Points.ToString(CultureInfo.InvariantCulture));
+                SetProperty(prefix + ".IsFavorite", row.IsFavorite ? "true" : string.Empty);
+                SetProperty(prefix + ".IsSelected", row.IsSelected ? "true" : string.Empty);
+            }
+            else
+            {
+                SetProperty(prefix + ".Enabled", "false");
+                SetProperty(prefix + ".Rank", string.Empty);
+                SetProperty(prefix + ".Team", string.Empty);
+                SetProperty(prefix + ".ShortName", string.Empty);
+                SetProperty(prefix + ".Played", string.Empty);
+                SetProperty(prefix + ".Won", string.Empty);
+                SetProperty(prefix + ".Draw", string.Empty);
+                SetProperty(prefix + ".Lost", string.Empty);
+                SetProperty(prefix + ".Goals", string.Empty);
+                SetProperty(prefix + ".GoalDiff", string.Empty);
+                SetProperty(prefix + ".Points", string.Empty);
+                SetProperty(prefix + ".IsFavorite", string.Empty);
+                SetProperty(prefix + ".IsSelected", string.Empty);
             }
         }
 
@@ -913,12 +939,12 @@ namespace ScoreCenter
             }
             if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_PAGE_UP)
             {
-                MoveSelection(-5);
+                MoveSelection(-TablePageSize);
                 return;
             }
             if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_PAGE_DOWN)
             {
-                MoveSelection(5);
+                MoveSelection(TablePageSize);
                 return;
             }
             if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_MOVE_LEFT)

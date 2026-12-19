@@ -40,6 +40,9 @@ win and those skins keep their own files untouched.
 #ScoreCenter.FavoriteSet       true | false
 #ScoreCenter.Table.Available   true | false (false for the cup competitions DFB-Pokal and DFB-Pokal Frauen)
 #ScoreCenter.Table.Rows        number of table rows in the data
+#ScoreCenter.Table.Page        current table page, 1-based (0 when there is no table)
+#ScoreCenter.Table.Pages       number of table pages
+#ScoreCenter.Table.PageSize    18 (rows per page)
 #ScoreCenter.Match.Rows        number of match rows in the round
 ```
 
@@ -54,16 +57,35 @@ language):
 #ScoreCenter.Translation.Points #ScoreCenter.Translation.Loading
 #ScoreCenter.Translation.NoData #ScoreCenter.Translation.Error
 #ScoreCenter.Translation.NoTable #ScoreCenter.Translation.Favorite
+#ScoreCenter.Translation.Page
 #ScoreCenter.Translation.Footer
 ```
 
 ## Table rows: `#ScoreCenter.Table.Row1` … `Row36`
 
-One block per row, `<n>` from 1 to 36: Bundesliga 18 rows, 3. Liga and Premier
-League 20, Eredivisie 18, the UEFA league phases (Champions League, Europa
-League, Conference League) and DEL2/CHL up to 36. `#ScoreCenter.Table.Rows`
-reports the number of rows in the data; rows above it are `Enabled=false`.
-Cup competitions (DFB-Pokal, DFB-Pokal Frauen) set `Table.Available=false`.
+Raw table data, one block per row, `<n>` from 1 to 36: Bundesliga 18 rows,
+3. Liga and Premier League 20, Eredivisie 18, the UEFA league phases
+(Champions League, Europa League, Conference League) and DEL2/CHL up to 36.
+`#ScoreCenter.Table.Rows` reports the number of rows in the data; rows above it
+are `Enabled=false`. Cup competitions (DFB-Pokal, DFB-Pokal Frauen) set
+`Table.Available=false`.
+
+## Table pages: `#ScoreCenter.Table.PageRow1` … `PageRow18`
+
+For layouts with 18 visible rows (the generic skin). The plugin maps the
+current page into these fixed slots, so a skin binds `PageRow1` … `PageRow18`
+and the table scrolls without extra skin logic:
+
+- The page follows the selection: pressing `DOWN` on row 18 selects row 19 and
+  switches to page 2 (rows 19-36), `UP` on row 19 switches back to page 1.
+  `PAGE UP` / `PAGE DOWN` move the selection by 18 rows.
+- Slots without a row on the current page are `Enabled=false`.
+- `#ScoreCenter.Table.Page` / `#ScoreCenter.Table.Pages` (and
+  `#ScoreCenter.Translation.Page`) can be shown in a label, e.g.
+  `Seite 2/2`.
+
+The sub-properties are identical to the raw rows below. Ranks stay the real
+table ranks (page 2 starts at rank 19).
 
 ```
 .Row<n>.Enabled     true | false
@@ -121,7 +143,8 @@ every round, including the 32 matches of the DFB-Pokal first round.
 
 ## Keys shown in the generic footer
 
-- `UP` / `DOWN`, `PAGE UP` / `PAGE DOWN`: move the table selection
+- `UP` / `DOWN`: move the table selection (scrolls to the next page at row 18)
+- `PAGE UP` / `PAGE DOWN`: move the table selection by 18 rows (one page)
 - `OK`: toggle the favorite for the selected table row; in the matchday view back to the table
 - `LEFT` / `RIGHT`: table view switches to the matchday view; matchday view pages one round back / forward
 - `MENU` / `CONTEXT MENU`: next competition

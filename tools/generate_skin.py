@@ -9,6 +9,7 @@ without touching the plugin.
 import pathlib
 
 MAX_TABLE_ROWS = 36
+TABLE_PAGE_SIZE = 18
 MAX_MATCH_ROWS = 32
 
 TABLE_COLUMNS = [
@@ -130,8 +131,8 @@ def build():
         controls.append(label("table column " + key, x, 148, width, 30, "font10", "80ffffff",
                               align, "#ScoreCenter.Translation.%s" % key))
 
-    for index in range(1, MAX_TABLE_ROWS + 1):
-        prefix = "#ScoreCenter.Table.Row%d" % index
+    for index in range(1, TABLE_PAGE_SIZE + 1):
+        prefix = "#ScoreCenter.Table.PageRow%d" % index
         y = TABLE_TOP + (index - 1) * TABLE_ROW_HEIGHT
         enabled = "string.equals(%s.Enabled,true)" % prefix
         controls.append(label("table row %d selected marker" % index, 80, y, 24,
@@ -144,6 +145,11 @@ def build():
         controls.append(label("table row %d favorite marker" % index, 584, y, 32,
                               TABLE_ROW_HEIGHT, "font10", "ffd24a", "center", "&#9733;",
                               visible="string.equals(%s.IsFavorite,true)" % prefix))
+
+    controls.append(label("table page", 154, TABLE_TOP + TABLE_PAGE_SIZE * TABLE_ROW_HEIGHT + 6,
+                          430, 24, "font10", "80ffffff", "left",
+                          "#ScoreCenter.Translation.Page  #ScoreCenter.Table.Page/#ScoreCenter.Table.Pages",
+                          visible="string.equals(#ScoreCenter.Table.Available,true)"))
 
     controls.append(label("no table note", 154, TABLE_TOP, 900, 36, "font12", "80ffffff",
                           "left", "#ScoreCenter.Translation.NoTable",

@@ -220,7 +220,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 1 Rank</description>
@@ -233,8 +233,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row1.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow1.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 1 Team</description>
@@ -247,8 +247,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row1.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow1.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 1 Played</description>
@@ -261,8 +261,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row1.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow1.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 1 Won</description>
@@ -275,8 +275,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row1.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow1.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 1 Draw</description>
@@ -289,8 +289,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row1.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow1.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 1 Lost</description>
@@ -303,8 +303,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row1.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow1.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 1 Goals</description>
@@ -317,8 +317,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row1.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow1.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 1 GoalDiff</description>
@@ -331,8 +331,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row1.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow1.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 1 Points</description>
@@ -345,8 +345,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row1.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow1.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 1 favorite marker</description>
@@ -360,7 +360,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row1.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow1.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 2 selected marker</description>
@@ -374,7 +374,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 2 Rank</description>
@@ -387,8 +387,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row2.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow2.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 2 Team</description>
@@ -401,8 +401,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row2.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow2.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 2 Played</description>
@@ -415,8 +415,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row2.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow2.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 2 Won</description>
@@ -429,8 +429,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row2.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow2.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 2 Draw</description>
@@ -443,8 +443,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row2.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow2.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 2 Lost</description>
@@ -457,8 +457,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row2.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow2.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 2 Goals</description>
@@ -471,8 +471,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row2.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow2.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 2 GoalDiff</description>
@@ -485,8 +485,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row2.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow2.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 2 Points</description>
@@ -499,8 +499,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row2.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow2.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 2 favorite marker</description>
@@ -514,7 +514,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row2.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow2.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 3 selected marker</description>
@@ -528,7 +528,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 3 Rank</description>
@@ -541,8 +541,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row3.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow3.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 3 Team</description>
@@ -555,8 +555,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row3.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow3.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 3 Played</description>
@@ -569,8 +569,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row3.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow3.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 3 Won</description>
@@ -583,8 +583,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row3.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow3.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 3 Draw</description>
@@ -597,8 +597,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row3.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow3.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 3 Lost</description>
@@ -611,8 +611,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row3.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow3.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 3 Goals</description>
@@ -625,8 +625,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row3.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow3.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 3 GoalDiff</description>
@@ -639,8 +639,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row3.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow3.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 3 Points</description>
@@ -653,8 +653,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row3.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow3.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 3 favorite marker</description>
@@ -668,7 +668,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row3.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow3.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 4 selected marker</description>
@@ -682,7 +682,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 4 Rank</description>
@@ -695,8 +695,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row4.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow4.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 4 Team</description>
@@ -709,8 +709,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row4.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow4.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 4 Played</description>
@@ -723,8 +723,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row4.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow4.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 4 Won</description>
@@ -737,8 +737,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row4.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow4.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 4 Draw</description>
@@ -751,8 +751,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row4.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow4.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 4 Lost</description>
@@ -765,8 +765,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row4.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow4.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 4 Goals</description>
@@ -779,8 +779,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row4.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow4.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 4 GoalDiff</description>
@@ -793,8 +793,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row4.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow4.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 4 Points</description>
@@ -807,8 +807,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row4.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow4.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 4 favorite marker</description>
@@ -822,7 +822,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row4.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow4.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 5 selected marker</description>
@@ -836,7 +836,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 5 Rank</description>
@@ -849,8 +849,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row5.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow5.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 5 Team</description>
@@ -863,8 +863,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row5.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow5.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 5 Played</description>
@@ -877,8 +877,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row5.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow5.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 5 Won</description>
@@ -891,8 +891,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row5.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow5.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 5 Draw</description>
@@ -905,8 +905,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row5.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow5.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 5 Lost</description>
@@ -919,8 +919,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row5.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow5.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 5 Goals</description>
@@ -933,8 +933,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row5.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow5.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 5 GoalDiff</description>
@@ -947,8 +947,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row5.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow5.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 5 Points</description>
@@ -961,8 +961,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row5.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow5.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 5 favorite marker</description>
@@ -976,7 +976,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row5.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow5.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 6 selected marker</description>
@@ -990,7 +990,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 6 Rank</description>
@@ -1003,8 +1003,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row6.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow6.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 6 Team</description>
@@ -1017,8 +1017,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row6.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow6.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 6 Played</description>
@@ -1031,8 +1031,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row6.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow6.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 6 Won</description>
@@ -1045,8 +1045,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row6.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow6.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 6 Draw</description>
@@ -1059,8 +1059,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row6.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow6.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 6 Lost</description>
@@ -1073,8 +1073,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row6.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow6.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 6 Goals</description>
@@ -1087,8 +1087,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row6.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow6.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 6 GoalDiff</description>
@@ -1101,8 +1101,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row6.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow6.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 6 Points</description>
@@ -1115,8 +1115,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row6.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow6.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 6 favorite marker</description>
@@ -1130,7 +1130,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row6.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow6.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 7 selected marker</description>
@@ -1144,7 +1144,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 7 Rank</description>
@@ -1157,8 +1157,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row7.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow7.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 7 Team</description>
@@ -1171,8 +1171,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row7.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow7.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 7 Played</description>
@@ -1185,8 +1185,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row7.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow7.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 7 Won</description>
@@ -1199,8 +1199,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row7.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow7.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 7 Draw</description>
@@ -1213,8 +1213,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row7.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow7.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 7 Lost</description>
@@ -1227,8 +1227,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row7.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow7.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 7 Goals</description>
@@ -1241,8 +1241,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row7.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow7.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 7 GoalDiff</description>
@@ -1255,8 +1255,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row7.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow7.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 7 Points</description>
@@ -1269,8 +1269,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row7.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow7.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 7 favorite marker</description>
@@ -1284,7 +1284,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row7.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow7.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 8 selected marker</description>
@@ -1298,7 +1298,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 8 Rank</description>
@@ -1311,8 +1311,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row8.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow8.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 8 Team</description>
@@ -1325,8 +1325,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row8.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow8.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 8 Played</description>
@@ -1339,8 +1339,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row8.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow8.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 8 Won</description>
@@ -1353,8 +1353,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row8.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow8.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 8 Draw</description>
@@ -1367,8 +1367,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row8.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow8.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 8 Lost</description>
@@ -1381,8 +1381,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row8.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow8.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 8 Goals</description>
@@ -1395,8 +1395,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row8.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow8.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 8 GoalDiff</description>
@@ -1409,8 +1409,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row8.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow8.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 8 Points</description>
@@ -1423,8 +1423,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row8.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow8.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 8 favorite marker</description>
@@ -1438,7 +1438,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row8.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow8.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 9 selected marker</description>
@@ -1452,7 +1452,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 9 Rank</description>
@@ -1465,8 +1465,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row9.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow9.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 9 Team</description>
@@ -1479,8 +1479,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row9.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow9.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 9 Played</description>
@@ -1493,8 +1493,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row9.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow9.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 9 Won</description>
@@ -1507,8 +1507,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row9.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow9.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 9 Draw</description>
@@ -1521,8 +1521,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row9.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow9.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 9 Lost</description>
@@ -1535,8 +1535,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row9.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow9.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 9 Goals</description>
@@ -1549,8 +1549,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row9.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow9.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 9 GoalDiff</description>
@@ -1563,8 +1563,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row9.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow9.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 9 Points</description>
@@ -1577,8 +1577,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row9.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow9.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 9 favorite marker</description>
@@ -1592,7 +1592,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row9.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow9.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 10 selected marker</description>
@@ -1606,7 +1606,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 10 Rank</description>
@@ -1619,8 +1619,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row10.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow10.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 10 Team</description>
@@ -1633,8 +1633,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row10.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow10.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 10 Played</description>
@@ -1647,8 +1647,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row10.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow10.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 10 Won</description>
@@ -1661,8 +1661,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row10.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow10.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 10 Draw</description>
@@ -1675,8 +1675,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row10.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow10.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 10 Lost</description>
@@ -1689,8 +1689,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row10.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow10.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 10 Goals</description>
@@ -1703,8 +1703,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row10.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow10.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 10 GoalDiff</description>
@@ -1717,8 +1717,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row10.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow10.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 10 Points</description>
@@ -1731,8 +1731,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row10.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow10.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 10 favorite marker</description>
@@ -1746,7 +1746,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row10.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow10.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 11 selected marker</description>
@@ -1760,7 +1760,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 11 Rank</description>
@@ -1773,8 +1773,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row11.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow11.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 11 Team</description>
@@ -1787,8 +1787,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row11.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow11.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 11 Played</description>
@@ -1801,8 +1801,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row11.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow11.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 11 Won</description>
@@ -1815,8 +1815,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row11.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow11.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 11 Draw</description>
@@ -1829,8 +1829,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row11.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow11.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 11 Lost</description>
@@ -1843,8 +1843,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row11.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow11.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 11 Goals</description>
@@ -1857,8 +1857,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row11.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow11.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 11 GoalDiff</description>
@@ -1871,8 +1871,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row11.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow11.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 11 Points</description>
@@ -1885,8 +1885,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row11.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow11.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 11 favorite marker</description>
@@ -1900,7 +1900,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row11.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow11.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 12 selected marker</description>
@@ -1914,7 +1914,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 12 Rank</description>
@@ -1927,8 +1927,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row12.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow12.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 12 Team</description>
@@ -1941,8 +1941,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row12.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow12.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 12 Played</description>
@@ -1955,8 +1955,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row12.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow12.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 12 Won</description>
@@ -1969,8 +1969,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row12.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow12.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 12 Draw</description>
@@ -1983,8 +1983,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row12.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow12.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 12 Lost</description>
@@ -1997,8 +1997,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row12.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow12.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 12 Goals</description>
@@ -2011,8 +2011,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row12.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow12.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 12 GoalDiff</description>
@@ -2025,8 +2025,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row12.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow12.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 12 Points</description>
@@ -2039,8 +2039,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row12.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow12.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 12 favorite marker</description>
@@ -2054,7 +2054,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row12.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow12.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 13 selected marker</description>
@@ -2068,7 +2068,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 13 Rank</description>
@@ -2081,8 +2081,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row13.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow13.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 13 Team</description>
@@ -2095,8 +2095,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row13.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow13.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 13 Played</description>
@@ -2109,8 +2109,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row13.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow13.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 13 Won</description>
@@ -2123,8 +2123,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row13.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow13.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 13 Draw</description>
@@ -2137,8 +2137,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row13.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow13.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 13 Lost</description>
@@ -2151,8 +2151,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row13.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow13.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 13 Goals</description>
@@ -2165,8 +2165,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row13.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow13.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 13 GoalDiff</description>
@@ -2179,8 +2179,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row13.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow13.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 13 Points</description>
@@ -2193,8 +2193,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row13.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow13.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 13 favorite marker</description>
@@ -2208,7 +2208,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row13.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow13.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 14 selected marker</description>
@@ -2222,7 +2222,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 14 Rank</description>
@@ -2235,8 +2235,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row14.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow14.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 14 Team</description>
@@ -2249,8 +2249,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row14.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow14.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 14 Played</description>
@@ -2263,8 +2263,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row14.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow14.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 14 Won</description>
@@ -2277,8 +2277,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row14.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow14.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 14 Draw</description>
@@ -2291,8 +2291,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row14.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow14.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 14 Lost</description>
@@ -2305,8 +2305,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row14.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow14.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 14 Goals</description>
@@ -2319,8 +2319,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row14.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow14.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 14 GoalDiff</description>
@@ -2333,8 +2333,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row14.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow14.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 14 Points</description>
@@ -2347,8 +2347,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row14.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow14.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 14 favorite marker</description>
@@ -2362,7 +2362,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row14.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow14.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 15 selected marker</description>
@@ -2376,7 +2376,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 15 Rank</description>
@@ -2389,8 +2389,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row15.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow15.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 15 Team</description>
@@ -2403,8 +2403,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row15.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow15.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 15 Played</description>
@@ -2417,8 +2417,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row15.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow15.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 15 Won</description>
@@ -2431,8 +2431,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row15.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow15.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 15 Draw</description>
@@ -2445,8 +2445,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row15.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow15.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 15 Lost</description>
@@ -2459,8 +2459,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row15.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow15.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 15 Goals</description>
@@ -2473,8 +2473,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row15.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow15.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 15 GoalDiff</description>
@@ -2487,8 +2487,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row15.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow15.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 15 Points</description>
@@ -2501,8 +2501,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row15.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow15.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 15 favorite marker</description>
@@ -2516,7 +2516,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row15.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow15.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 16 selected marker</description>
@@ -2530,7 +2530,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 16 Rank</description>
@@ -2543,8 +2543,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row16.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow16.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 16 Team</description>
@@ -2557,8 +2557,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row16.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow16.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 16 Played</description>
@@ -2571,8 +2571,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row16.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow16.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 16 Won</description>
@@ -2585,8 +2585,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row16.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow16.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 16 Draw</description>
@@ -2599,8 +2599,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row16.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow16.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 16 Lost</description>
@@ -2613,8 +2613,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row16.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow16.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 16 Goals</description>
@@ -2627,8 +2627,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row16.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow16.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 16 GoalDiff</description>
@@ -2641,8 +2641,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row16.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow16.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 16 Points</description>
@@ -2655,8 +2655,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row16.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow16.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 16 favorite marker</description>
@@ -2670,7 +2670,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row16.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow16.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 17 selected marker</description>
@@ -2684,7 +2684,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 17 Rank</description>
@@ -2697,8 +2697,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row17.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow17.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 17 Team</description>
@@ -2711,8 +2711,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row17.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow17.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 17 Played</description>
@@ -2725,8 +2725,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row17.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow17.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 17 Won</description>
@@ -2739,8 +2739,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row17.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow17.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 17 Draw</description>
@@ -2753,8 +2753,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row17.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow17.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 17 Lost</description>
@@ -2767,8 +2767,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row17.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow17.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 17 Goals</description>
@@ -2781,8 +2781,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row17.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow17.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 17 GoalDiff</description>
@@ -2795,8 +2795,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row17.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow17.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 17 Points</description>
@@ -2809,8 +2809,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row17.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow17.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 17 favorite marker</description>
@@ -2824,7 +2824,7 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row17.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow17.IsFavorite,true)</visible>
     </control>
     <control>
       <description>table row 18 selected marker</description>
@@ -2838,7 +2838,7 @@
       <textcolor>ffd24a</textcolor>
       <align>left</align>
       <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.IsSelected,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.IsSelected,true)</visible>
     </control>
     <control>
       <description>table row 18 Rank</description>
@@ -2851,8 +2851,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>right</align>
-      <label>#ScoreCenter.Table.Row18.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow18.Rank</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 18 Team</description>
@@ -2865,8 +2865,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row18.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow18.Team</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 18 Played</description>
@@ -2879,8 +2879,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row18.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow18.Played</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 18 Won</description>
@@ -2893,8 +2893,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row18.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow18.Won</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 18 Draw</description>
@@ -2907,8 +2907,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row18.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow18.Draw</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 18 Lost</description>
@@ -2921,8 +2921,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row18.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow18.Lost</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 18 Goals</description>
@@ -2935,8 +2935,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row18.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow18.Goals</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 18 GoalDiff</description>
@@ -2949,8 +2949,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row18.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow18.GoalDiff</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 18 Points</description>
@@ -2963,8 +2963,8 @@
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
-      <label>#ScoreCenter.Table.Row18.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.Enabled,true)</visible>
+      <label>#ScoreCenter.Table.PageRow18.Points</label>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.Enabled,true)</visible>
     </control>
     <control>
       <description>table row 18 favorite marker</description>
@@ -2978,2779 +2978,21 @@
       <textcolor>ffd24a</textcolor>
       <align>center</align>
       <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row18.IsFavorite,true)</visible>
+      <visible>string.equals(#ScoreCenter.Table.PageRow18.IsFavorite,true)</visible>
     </control>
     <control>
-      <description>table row 19 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>610</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>610</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row19.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 Team</description>
+      <description>table page</description>
       <type>label</type>
       <id>0</id>
       <posX>154</posX>
-      <posY>610</posY>
+      <posY>616</posY>
       <width>430</width>
       <height>24</height>
       <font>font10</font>
-      <textcolor>ffffffff</textcolor>
+      <textcolor>80ffffff</textcolor>
       <align>left</align>
-      <label>#ScoreCenter.Table.Row19.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>610</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row19.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>610</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row19.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>610</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row19.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>610</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row19.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>610</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row19.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>610</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row19.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>610</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row19.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 19 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>610</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row19.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>634</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>634</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row20.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>634</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row20.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>634</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row20.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>634</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row20.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>634</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row20.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>634</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row20.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>634</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row20.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>634</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row20.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>634</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row20.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 20 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>634</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row20.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>658</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>658</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row21.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>658</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row21.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>658</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row21.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>658</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row21.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>658</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row21.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>658</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row21.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>658</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row21.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>658</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row21.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>658</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row21.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 21 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>658</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row21.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>682</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>682</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row22.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>682</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row22.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>682</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row22.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>682</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row22.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>682</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row22.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>682</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row22.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>682</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row22.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>682</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row22.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>682</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row22.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 22 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>682</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row22.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>706</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>706</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row23.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>706</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row23.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>706</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row23.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>706</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row23.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>706</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row23.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>706</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row23.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>706</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row23.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>706</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row23.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>706</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row23.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 23 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>706</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row23.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>730</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>730</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row24.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>730</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row24.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>730</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row24.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>730</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row24.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>730</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row24.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>730</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row24.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>730</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row24.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>730</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row24.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>730</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row24.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 24 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>730</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row24.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>754</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>754</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row25.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>754</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row25.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>754</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row25.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>754</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row25.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>754</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row25.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>754</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row25.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>754</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row25.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>754</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row25.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>754</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row25.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 25 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>754</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row25.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>778</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>778</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row26.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>778</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row26.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>778</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row26.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>778</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row26.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>778</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row26.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>778</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row26.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>778</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row26.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>778</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row26.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>778</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row26.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 26 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>778</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row26.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>802</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>802</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row27.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>802</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row27.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>802</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row27.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>802</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row27.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>802</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row27.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>802</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row27.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>802</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row27.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>802</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row27.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>802</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row27.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 27 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>802</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row27.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>826</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>826</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row28.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>826</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row28.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>826</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row28.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>826</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row28.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>826</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row28.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>826</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row28.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>826</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row28.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>826</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row28.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>826</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row28.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 28 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>826</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row28.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>850</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>850</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row29.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>850</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row29.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>850</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row29.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>850</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row29.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>850</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row29.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>850</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row29.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>850</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row29.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>850</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row29.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>850</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row29.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 29 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>850</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row29.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>874</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>874</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row30.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>874</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row30.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>874</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row30.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>874</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row30.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>874</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row30.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>874</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row30.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>874</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row30.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>874</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row30.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>874</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row30.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 30 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>874</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row30.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>898</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>898</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row31.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>898</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row31.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>898</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row31.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>898</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row31.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>898</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row31.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>898</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row31.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>898</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row31.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>898</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row31.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>898</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row31.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 31 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>898</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row31.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>922</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>922</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row32.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>922</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row32.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>922</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row32.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>922</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row32.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>922</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row32.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>922</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row32.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>922</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row32.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>922</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row32.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>922</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row32.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 32 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>922</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row32.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>946</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>946</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row33.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>946</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row33.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>946</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row33.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>946</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row33.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>946</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row33.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>946</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row33.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>946</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row33.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>946</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row33.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>946</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row33.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 33 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>946</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row33.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>970</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>970</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row34.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>970</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row34.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>970</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row34.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>970</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row34.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>970</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row34.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>970</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row34.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>970</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row34.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>970</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row34.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>970</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row34.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 34 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>970</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row34.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>994</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>994</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row35.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>994</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row35.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>994</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row35.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>994</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row35.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>994</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row35.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>994</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row35.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>994</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row35.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>994</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row35.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>994</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row35.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 35 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>994</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row35.IsFavorite,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 selected marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>80</posX>
-      <posY>1018</posY>
-      <width>24</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>left</align>
-      <label>&#187;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.IsSelected,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 Rank</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>106</posX>
-      <posY>1018</posY>
-      <width>44</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>right</align>
-      <label>#ScoreCenter.Table.Row36.Rank</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 Team</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>154</posX>
-      <posY>1018</posY>
-      <width>430</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>left</align>
-      <label>#ScoreCenter.Table.Row36.Team</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 Played</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>626</posX>
-      <posY>1018</posY>
-      <width>56</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row36.Played</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 Won</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>684</posX>
-      <posY>1018</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row36.Won</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 Draw</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>734</posX>
-      <posY>1018</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row36.Draw</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 Lost</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>784</posX>
-      <posY>1018</posY>
-      <width>50</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row36.Lost</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 Goals</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>836</posX>
-      <posY>1018</posY>
-      <width>96</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row36.Goals</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 GoalDiff</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>934</posX>
-      <posY>1018</posY>
-      <width>66</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row36.GoalDiff</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 Points</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>1002</posX>
-      <posY>1018</posY>
-      <width>64</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffffffff</textcolor>
-      <align>center</align>
-      <label>#ScoreCenter.Table.Row36.Points</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.Enabled,true)</visible>
-    </control>
-    <control>
-      <description>table row 36 favorite marker</description>
-      <type>label</type>
-      <id>0</id>
-      <posX>584</posX>
-      <posY>1018</posY>
-      <width>32</width>
-      <height>24</height>
-      <font>font10</font>
-      <textcolor>ffd24a</textcolor>
-      <align>center</align>
-      <label>&#9733;</label>
-      <visible>string.equals(#ScoreCenter.Table.Row36.IsFavorite,true)</visible>
+      <label>#ScoreCenter.Translation.Page  #ScoreCenter.Table.Page/#ScoreCenter.Table.Pages</label>
+      <visible>string.equals(#ScoreCenter.Table.Available,true)</visible>
     </control>
     <control>
       <description>no table note</description>
