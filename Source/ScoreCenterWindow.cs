@@ -621,7 +621,7 @@ namespace ScoreCenter
             {
                 DetectGoals(previousMatches);
             }
-            statusText = goalActive ? goalText : string.Empty;
+            statusText = string.Empty;
             if (selectedRow >= table.Count)
             {
                 selectedRow = Math.Max(0, table.Count - 1);

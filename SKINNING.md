@@ -34,7 +34,7 @@ win and those skins keep their own files untouched.
 #ScoreCenter.ViewName          translated view name
 #ScoreCenter.MatchDay          round of the match list (14. Spieltag, Viertelfinale, ...;
                                ESPN leagues: the Tuesday-Monday week, e.g. 15.12. - 21.12.)
-#ScoreCenter.Status            loading text, error text, the goal alert while it is active, empty when loaded
+#ScoreCenter.Status            loading text, error text, empty when loaded (never the goal text)
 #ScoreCenter.LastUpdate        dd.MM.yyyy HH:mm of the last successful load
 #ScoreCenter.Goal.Active       true for 30 seconds after a goal was detected during a live refresh
 #ScoreCenter.Goal.Text         goal alert, e.g. "Tor! 34' Rubén Vargas - (Sevilla 2:0 Racing Santander)"
@@ -150,8 +150,9 @@ every round, including the 32 matches of the DFB-Pokal first round.
 ```
 
 The generic skin shows `#ScoreCenter.Goal.Text` in a banner above the table
-while `#ScoreCenter.Goal.Active` is `true`. The same text is written to
-`#ScoreCenter.Status`, so skins without the banner still show it.
+while `#ScoreCenter.Goal.Active` is `true`. The goal text is only delivered
+through `#ScoreCenter.Goal.Active` / `#ScoreCenter.Goal.Text`, not through
+`#ScoreCenter.Status`.
 
 `#ScoreCenter.HasLive` / `#ScoreCenter.LiveCount` follow the shown round: they
 are based on the match list of the last load, so they only change while the

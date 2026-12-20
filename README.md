@@ -55,9 +55,9 @@ OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
   `#ScoreCenter.HasLive` is `true` while at least one match of the shown round
   is running, `#ScoreCenter.LiveCount` carries the number of running matches.
 - Goal alert: when a live refresh returns a new goal for a match that was
-  already in the list, the plugin shows the scorer, minute and score in the
-  status line and in the `#ScoreCenter.Goal.*` properties for 30 seconds and
-  plays the configured sound file (`goal.wav` in the skin's `sounds` folder or
+  already in the list, the plugin sets the `#ScoreCenter.Goal.*` properties
+  (scorer, minute and score) for 30 seconds and plays the configured sound
+  file (`goal.wav` in the skin's `sounds` folder or
   in `<MediaPortal>\\Sounds`, or a full path). Both alerts can be disabled in
   the settings.
 - Generic skin: one XML file installed as fallback into every skin except
@@ -104,7 +104,7 @@ Section `ScoreCenter` in `MediaPortal.xml`:
 - `leagues`, `leaguesUpdatedUtc`: cached competition list for the season combo
 - `liveRefresh`: `true`/`false`, reload while the window is open (default `true`)
 - `liveSeconds`: seconds between two live refreshes, 30-600 (default `60`)
-- `goalAlert`: `true`/`false`, banner/status message for a new goal (default `true`)
+- `goalAlert`: `true`/`false`, goal banner for a new goal (default `true`)
 - `goalSound`: `true`/`false`, play the sound file for a new goal (default `true`)
 - `goalSoundFile`: `.wav` file name in the skin's `sounds` folder or
   `<MediaPortal>\\Sounds` (`goal.wav`), or a full path
