@@ -18,6 +18,15 @@ namespace ScoreCenter
         public string EnabledLeagues = string.Empty;
         public string CachedLeagues = string.Empty;
         public string LeaguesUpdatedUtc = string.Empty;
+        /// <summary>Reload matches and table while the window is open.</summary>
+        public bool LiveRefresh = true;
+        /// <summary>Seconds between two live refreshes.</summary>
+        public int LiveSeconds = 60;
+        /// <summary>Banner and status line when a goal is scored during a live refresh.</summary>
+        public bool GoalAlert = true;
+        public bool GoalSound = true;
+        /// <summary>File name in the skin's sounds folder or MediaPortal\\Sounds, or a full path.</summary>
+        public string GoalSoundFile = "goal.wav";
 
         public static ScoreCenterSettings Load()
         {
@@ -33,6 +42,11 @@ namespace ScoreCenter
                     settings.EnabledLeagues = reader.GetValueAsString(Section, "enabledLeagues", string.Empty);
                     settings.CachedLeagues = reader.GetValueAsString(Section, "leagues", string.Empty);
                     settings.LeaguesUpdatedUtc = reader.GetValueAsString(Section, "leaguesUpdatedUtc", string.Empty);
+                    settings.LiveRefresh = reader.GetValueAsBool(Section, "liveRefresh", true);
+                    settings.LiveSeconds = reader.GetValueAsInt(Section, "liveSeconds", 60);
+                    settings.GoalAlert = reader.GetValueAsBool(Section, "goalAlert", true);
+                    settings.GoalSound = reader.GetValueAsBool(Section, "goalSound", true);
+                    settings.GoalSoundFile = reader.GetValueAsString(Section, "goalSoundFile", "goal.wav");
                 }
             }
             catch
@@ -56,6 +70,11 @@ namespace ScoreCenter
                     writer.SetValue(Section, "enabledLeagues", EnabledLeagues);
                     writer.SetValue(Section, "leagues", CachedLeagues);
                     writer.SetValue(Section, "leaguesUpdatedUtc", LeaguesUpdatedUtc);
+                    writer.SetValue(Section, "liveRefresh", LiveRefresh);
+                    writer.SetValue(Section, "liveSeconds", LiveSeconds);
+                    writer.SetValue(Section, "goalAlert", GoalAlert);
+                    writer.SetValue(Section, "goalSound", GoalSound);
+                    writer.SetValue(Section, "goalSoundFile", GoalSoundFile);
                 }
             }
             catch
@@ -95,6 +114,15 @@ namespace ScoreCenter
             EnabledLeagues = FormatEnabledLeagues(ParseEnabledLeagues(EnabledLeagues));
             CachedLeagues = CachedLeagues ?? string.Empty;
             LeaguesUpdatedUtc = LeaguesUpdatedUtc ?? string.Empty;
+            if (LiveSeconds < 30 || LiveSeconds > 600)
+            {
+                LiveSeconds = 60;
+            }
+            GoalSoundFile = (GoalSoundFile ?? string.Empty).Trim();
+            if (GoalSoundFile.Length == 0)
+            {
+                GoalSoundFile = "goal.wav";
+            }
         }
 
         /// <summary>All competitions in selection menu order: OpenLigaDB first, then ESPN.</summary>

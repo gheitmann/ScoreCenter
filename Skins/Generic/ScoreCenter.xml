@@ -105,6 +105,20 @@
       <label>#ScoreCenter.LastUpdate</label>
     </control>
     <control>
+      <description>goal alert</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>120</posY>
+      <width>1120</width>
+      <height>26</height>
+      <font>font11</font>
+      <textcolor>ffd24a</textcolor>
+      <align>left</align>
+      <label>#ScoreCenter.Goal.Text</label>
+      <visible>string.equals(#ScoreCenter.Goal.Active,true)</visible>
+    </control>
+    <control>
       <description>table header</description>
       <type>label</type>
       <id>0</id>

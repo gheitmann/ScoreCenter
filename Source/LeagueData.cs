@@ -46,6 +46,18 @@ namespace ScoreCenter
         }
     }
 
+    public sealed class GoalRow
+    {
+        public int Minute;
+        public string MinuteText = string.Empty;
+        public string Scorer = string.Empty;
+        public bool IsHomeTeam;
+        public int HomeScore;
+        public int AwayScore;
+        public bool IsPenalty;
+        public bool IsOwnGoal;
+    }
+
     public sealed class MatchRow
     {
         public string Home = string.Empty;
@@ -58,6 +70,9 @@ namespace ScoreCenter
         public string Group = string.Empty;
         public int GroupOrder;
         public bool IsFavorite;
+        public bool InProgress;
+        public string LiveClock = string.Empty;
+        public List<GoalRow> Goals = new List<GoalRow>();
 
         public string ScoreText()
         {
@@ -335,12 +350,19 @@ namespace ScoreCenter
                 row.Home = team1 != null ? ReadString(team1, "teamName") : string.Empty;
                 row.Away = team2 != null ? ReadString(team2, "teamName") : string.Empty;
                 row.Finished = ReadBool(token, "matchIsFinished");
+                int team1Id = team1 != null ? ReadInt(team1, "teamId") : 0;
+                int team2Id = team2 != null ? ReadInt(team2, "teamId") : 0;
 
                 DateTime kickoff;
                 string rawDate = ReadString(token, "matchDateTime");
                 if (DateTime.TryParse(rawDate, CultureInfo.InvariantCulture, DateTimeStyles.None, out kickoff))
                 {
                     row.Kickoff = kickoff;
+                }
+                if (!row.Finished && row.Kickoff != DateTime.MinValue)
+                {
+                    DateTime now = DateTime.Now;
+                    row.InProgress = now >= row.Kickoff && now < row.Kickoff.AddHours(2.5);
                 }
 
                 JToken group = token["group"];
@@ -379,6 +401,30 @@ namespace ScoreCenter
                         row.HomeGoals = ReadInt(chosen, "pointsTeam1");
                         row.AwayGoals = ReadInt(chosen, "pointsTeam2");
                         row.HasResult = true;
+                    }
+                }
+
+                JArray goals = token["goals"] as JArray;
+                if (goals != null)
+                {
+                    foreach (JToken goal in goals)
+                    {
+                        GoalRow goalRow = new GoalRow();
+                        goalRow.Minute = ReadInt(goal, "matchMinute");
+                        goalRow.MinuteText = goalRow.Minute > 0
+                            ? goalRow.Minute.ToString(CultureInfo.InvariantCulture) + "."
+                            : string.Empty;
+                        goalRow.Scorer = ReadString(goal, "goalGetterName");
+                        if (string.IsNullOrEmpty(goalRow.Scorer))
+                        {
+                            goalRow.Scorer = ReadString(goal, "name");
+                        }
+                        goalRow.IsHomeTeam = ReadInt(goal, "scoringTeamId") == team1Id;
+                        goalRow.HomeScore = ReadInt(goal, "scoreTeam1");
+                        goalRow.AwayScore = ReadInt(goal, "scoreTeam2");
+                        goalRow.IsPenalty = ReadBool(goal, "isPenalty");
+                        goalRow.IsOwnGoal = ReadBool(goal, "isOwnGoal");
+                        row.Goals.Add(goalRow);
                     }
                 }
                 rows.Add(row);

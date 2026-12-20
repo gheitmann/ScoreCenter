@@ -14,6 +14,11 @@ namespace ScoreCenter
         private readonly TextBox favoriteBox;
         private readonly ComboBox viewBox;
         private readonly CheckedListBox leagueList;
+        private readonly CheckBox liveBox;
+        private readonly NumericUpDown secondsBox;
+        private readonly CheckBox goalBox;
+        private readonly CheckBox soundCheck;
+        private readonly TextBox soundBox;
         private bool filling;
 
         private sealed class LeagueOption
@@ -92,11 +97,11 @@ namespace ScoreCenter
             StartPosition = FormStartPosition.CenterScreen;
             MaximizeBox = false;
             MinimizeBox = false;
-            ClientSize = new Size(560, 520);
+            ClientSize = new Size(560, 628);
 
             GroupBox group = new GroupBox();
             group.Text = "ScoreCenter";
-            group.SetBounds(12, 10, 536, 458);
+            group.SetBounds(12, 10, 536, 566);
             Controls.Add(group);
 
             Label leagueLabel = new Label();
@@ -186,15 +191,56 @@ namespace ScoreCenter
             noneButton.Click += delegate { SetAllChecked(false); };
             group.Controls.Add(noneButton);
 
+            liveBox = new CheckBox();
+            liveBox.Text = "Live refresh";
+            liveBox.SetBounds(16, 462, 240, 22);
+            group.Controls.Add(liveBox);
+
+            Label secondsLabel = new Label();
+            secondsLabel.Text = "every (seconds):";
+            secondsLabel.SetBounds(262, 464, 120, 22);
+            group.Controls.Add(secondsLabel);
+
+            secondsBox = new NumericUpDown();
+            secondsBox.Minimum = 30;
+            secondsBox.Maximum = 600;
+            secondsBox.SetBounds(392, 462, 70, 24);
+            group.Controls.Add(secondsBox);
+
+            goalBox = new CheckBox();
+            goalBox.Text = "Goal alert (banner)";
+            goalBox.SetBounds(16, 492, 250, 22);
+            group.Controls.Add(goalBox);
+
+            soundCheck = new CheckBox();
+            soundCheck.Text = "Play sound";
+            soundCheck.SetBounds(290, 492, 180, 22);
+            group.Controls.Add(soundCheck);
+
+            Label soundLabel = new Label();
+            soundLabel.Text = "Sound file:";
+            soundLabel.SetBounds(16, 522, 120, 22);
+            group.Controls.Add(soundLabel);
+
+            soundBox = new TextBox();
+            soundBox.SetBounds(140, 519, 190, 24);
+            group.Controls.Add(soundBox);
+
+            Label soundHint = new Label();
+            soundHint.Text = ".wav in the skin's sounds folder or MediaPortal\\Sounds";
+            soundHint.ForeColor = Color.DimGray;
+            soundHint.SetBounds(336, 518, 190, 34);
+            group.Controls.Add(soundHint);
+
             Button okButton = new Button();
             okButton.Text = "OK";
-            okButton.SetBounds(352, 480, 90, 28);
+            okButton.SetBounds(352, 588, 90, 28);
             okButton.Click += delegate { SaveAndClose(); };
             Controls.Add(okButton);
 
             Button cancelButton = new Button();
             cancelButton.Text = "Cancel";
-            cancelButton.SetBounds(452, 480, 90, 28);
+            cancelButton.SetBounds(452, 588, 90, 28);
             cancelButton.DialogResult = DialogResult.Cancel;
             Controls.Add(cancelButton);
 
@@ -220,6 +266,11 @@ namespace ScoreCenter
             FillSeasons();
             favoriteBox.Text = settings.FavoriteTeam;
             viewBox.SelectedIndex = string.Equals(settings.View, "matches", StringComparison.OrdinalIgnoreCase) ? 1 : 0;
+            liveBox.Checked = settings.LiveRefresh;
+            secondsBox.Value = settings.LiveSeconds;
+            goalBox.Checked = settings.GoalAlert;
+            soundCheck.Checked = settings.GoalSound;
+            soundBox.Text = settings.GoalSoundFile;
             List<string> enabled = settings.GetEnabledLeagues();
             for (int index = 0; index < leagueList.Items.Count; index++)
             {
@@ -341,6 +392,11 @@ namespace ScoreCenter
             }
             List<string> enabled = GetCheckedShortcuts();
             settings.EnabledLeagues = EnabledLeaguesFromSelection(enabled, chosenShortcut);
+            settings.LiveRefresh = liveBox.Checked;
+            settings.LiveSeconds = (int)secondsBox.Value;
+            settings.GoalAlert = goalBox.Checked;
+            settings.GoalSound = soundCheck.Checked;
+            settings.GoalSoundFile = soundBox.Text.Trim();
             settings.Save();
             DialogResult = DialogResult.OK;
             Close();

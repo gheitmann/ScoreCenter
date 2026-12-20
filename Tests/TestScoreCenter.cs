@@ -276,6 +276,76 @@ namespace ScoreCenterTests
             Check(weekBefore.TrueForAll(delegate(MatchRow m) { return m.Finished && m.HasResult && m.Kickoff >= new DateTime(2026, 12, 8) && m.Kickoff < new DateTime(2026, 12, 15); }),
                 "week 08.12.-14.12. matches are finished with results");
 
+            // Goals: OpenLigaDB goal list and ESPN scoring plays
+            MatchRow olgGoals = null;
+            foreach (MatchRow m in matches)
+            {
+                if (m.Finished && m.Goals.Count > 0)
+                {
+                    olgGoals = m;
+                    break;
+                }
+            }
+            Check(olgGoals != null, "OpenLigaDB: a finished match carries goals");
+            if (olgGoals != null)
+            {
+                GoalRow lastGoal = olgGoals.Goals[olgGoals.Goals.Count - 1];
+                Console.WriteLine("OpenLigaDB goal sample: " + olgGoals.Home + " " + olgGoals.ScoreText() + " " + olgGoals.Away +
+                                  " -> " + lastGoal.MinuteText + " " + lastGoal.Scorer + " " + lastGoal.HomeScore + ":" + lastGoal.AwayScore);
+                Check(lastGoal.Scorer.Length > 0 && lastGoal.Minute > 0 && lastGoal.MinuteText.EndsWith("."),
+                    "OpenLigaDB goal has scorer, minute and minute text");
+                Check(lastGoal.HomeScore == olgGoals.HomeGoals && lastGoal.AwayScore == olgGoals.AwayGoals,
+                    "OpenLigaDB last goal score matches the final score (" + lastGoal.HomeScore + ":" + lastGoal.AwayScore +
+                    " vs " + olgGoals.ScoreText() + ")");
+                bool sideConsistent = true;
+                int previousTotal = 0;
+                foreach (GoalRow goal in olgGoals.Goals)
+                {
+                    int total = goal.HomeScore + goal.AwayScore;
+                    if (total <= previousTotal) sideConsistent = false;
+                    previousTotal = total;
+                }
+                Check(sideConsistent, "OpenLigaDB goal scores increase with every goal");
+            }
+            int espnGoalMatches = 0;
+            int espnOwnGoalMatches = 0;
+            MatchRow espnSample = null;
+            foreach (MatchRow m in week)
+            {
+                if (m.Goals.Count > 0)
+                {
+                    espnGoalMatches++;
+                    if (espnSample == null) espnSample = m;
+                    GoalRow last = m.Goals[m.Goals.Count - 1];
+                    if (m.Finished && (last.HomeScore != m.HomeGoals || last.AwayScore != m.AwayGoals))
+                    {
+                        espnOwnGoalMatches++;
+                    }
+                    if (last.Scorer.Length == 0 || last.MinuteText.Length == 0)
+                    {
+                        espnOwnGoalMatches++;
+                    }
+                }
+            }
+            Check(espnGoalMatches > 0, "ESPN: week matches carry scoring plays (" + espnGoalMatches + ")");
+            Check(espnOwnGoalMatches == 0, "ESPN: last scoring play matches the final score and has scorer/minute (" + espnOwnGoalMatches + " mismatches)");
+            if (espnSample != null)
+            {
+                GoalRow last = espnSample.Goals[espnSample.Goals.Count - 1];
+                Console.WriteLine("ESPN goal sample: " + espnSample.Home + " " + espnSample.ScoreText() + " " + espnSample.Away +
+                                  " -> " + last.MinuteText + " " + last.Scorer + " " + last.HomeScore + ":" + last.AwayScore);
+            }
+            MatchRow espnRunning = null;
+            foreach (MatchRow m in week)
+            {
+                if (m.InProgress)
+                {
+                    espnRunning = m;
+                    break;
+                }
+            }
+            Check(espnRunning == null || espnRunning.LiveClock.Length > 0, "ESPN: running match carries the live clock");
+
             // Live HTTP check through the plugin client
             if (args.Length > 1 && args[1] == "live")
             {

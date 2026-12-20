@@ -34,8 +34,11 @@ win and those skins keep their own files untouched.
 #ScoreCenter.ViewName          translated view name
 #ScoreCenter.MatchDay          round of the match list (14. Spieltag, Viertelfinale, ...;
                                ESPN leagues: the Tuesday-Monday week, e.g. 15.12. - 21.12.)
-#ScoreCenter.Status            loading text or error text, empty when loaded
+#ScoreCenter.Status            loading text, error text, the goal alert while it is active, empty when loaded
 #ScoreCenter.LastUpdate        dd.MM.yyyy HH:mm of the last successful load
+#ScoreCenter.Goal.Active       true for 30 seconds after a goal was detected during a live refresh
+#ScoreCenter.Goal.Text         goal alert, e.g. "Tor! 34' Rubén Vargas - (Sevilla 2:0 Racing Santander)"
+#ScoreCenter.Live              true when live refresh is enabled in the settings, otherwise empty
 #ScoreCenter.FavoriteTeam      configured favorite team
 #ScoreCenter.FavoriteSet       true | false
 #ScoreCenter.Table.Available   true | false (false for the cup competitions DFB-Pokal and DFB-Pokal Frauen)
@@ -57,6 +60,7 @@ language):
 #ScoreCenter.Translation.Points #ScoreCenter.Translation.Loading
 #ScoreCenter.Translation.NoData #ScoreCenter.Translation.Error
 #ScoreCenter.Translation.NoTable #ScoreCenter.Translation.Favorite
+#ScoreCenter.Translation.Goal
 #ScoreCenter.Translation.Page
 #ScoreCenter.Translation.Footer
 ```
@@ -137,9 +141,15 @@ every round, including the 32 matches of the DFB-Pokal first round.
 .Match<n>.KickoffDate  "20.12.2026"
 .Match<n>.KickoffDay   abbreviated weekday
 .Match<n>.IsFinished   true when the match has ended, otherwise empty
+.Match<n>.IsLive       true while the match is running (ESPN: state "in"; OpenLigaDB: kickoff passed, not finished)
+.Match<n>.LiveClock    running clock from the provider, e.g. "67'" or "45'+2'" (empty when not running)
 .Match<n>.IsFavorite   true when either team matches the favorite
 .Match<n>.Group        round name
 ```
+
+The generic skin shows `#ScoreCenter.Goal.Text` in a banner above the table
+while `#ScoreCenter.Goal.Active` is `true`. The same text is written to
+`#ScoreCenter.Status`, so skins without the banner still show it.
 
 ## Keys shown in the generic footer
 

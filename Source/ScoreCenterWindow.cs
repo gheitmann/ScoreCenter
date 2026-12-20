@@ -2,11 +2,13 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Net;
+using System.Text;
 using System.Threading;
 using MediaPortal.Configuration;
 using MediaPortal.Dialogs;
 using MediaPortal.GUI.Library;
 using MediaPortal.Profile;
+using MediaPortal.Util;
 
 namespace ScoreCenter
 {
@@ -34,6 +36,7 @@ namespace ScoreCenter
             public string LeagueName = string.Empty;
             public string Season = string.Empty;
             public bool HasTable;
+            public DateTime Anchor = DateTime.MinValue;
         }
 
         private ScoreCenterSettings settings;
@@ -52,6 +55,12 @@ namespace ScoreCenter
         private bool hasTable;
         private string statusText = string.Empty;
         private string lastUpdate = string.Empty;
+        private DateTime lastLoadUtc = DateTime.MinValue;
+        private DateTime currentWeekStart = DateTime.MinValue;
+        private bool liveLoad;
+        private bool goalActive;
+        private string goalText = string.Empty;
+        private DateTime goalUntilUtc = DateTime.MinValue;
 
         private System.Windows.Forms.Timer timer;
         private int generation;
@@ -85,6 +94,10 @@ namespace ScoreCenter
             view = settings.View;
             german = DetectGerman();
             selectedRow = 0;
+            currentWeekStart = DateTime.MinValue;
+            goalActive = false;
+            goalText = string.Empty;
+            goalUntilUtc = DateTime.MinValue;
             timer = new System.Windows.Forms.Timer();
             timer.Interval = 500;
             timer.Tick += OnTimerTick;
@@ -147,6 +160,7 @@ namespace ScoreCenter
                 case "Error": return german ? "Fehler" : "Error";
                 case "NoTable": return german ? "Keine Tabelle f\u00fcr diesen Wettbewerb" : "No table for this competition";
                 case "Favorite": return german ? "Favorit" : "Favorite";
+                case "Goal": return german ? "Tor!" : "Goal!";
                 case "NoFavorite": return german ? "-" : "-";
                 case "ChooseLeague": return german ? "Wettbewerb w\u00e4hlen" : "Choose competition";
                 case "Footer":
@@ -226,11 +240,21 @@ namespace ScoreCenter
 
         private void StartLoad()
         {
+            StartLoad(false);
+        }
+
+        private void StartLoad(bool live)
+        {
             // A new request supersedes a worker that is still running: the older
             // result is dropped by the generation check in LoadWorker.
+            liveLoad = live;
+            lastLoadUtc = DateTime.UtcNow;
             loading = true;
-            statusText = T("Loading");
-            PushHeaderProperties();
+            if (!live)
+            {
+                statusText = T("Loading");
+                PushHeaderProperties();
+            }
 
             int currentGeneration = ++generation;
             string shortcut = settings.LeagueShortcut;
@@ -239,6 +263,10 @@ namespace ScoreCenter
             DateTime leaguesUtc = settings.LeaguesUpdatedTimeUtc();
             DateTime anchor = windowAnchor;
             windowAnchor = DateTime.MinValue;
+            if (anchor == DateTime.MinValue && EspnData.IsEspn(shortcut))
+            {
+                anchor = currentWeekStart;
+            }
             Thread worker = new Thread(delegate()
             {
                 LoadWorker(currentGeneration, shortcut, wantedSeason, cachedLeagues, leaguesUtc, anchor);
@@ -370,10 +398,11 @@ namespace ScoreCenter
                     groups.Add(EspnData.WeekLabel(start));
                 }
 
-                List<MatchRow> weekMatches = LoadEspnWeek(shortcut, weekStart, groupName);
+                List<MatchRow> weekMatches = LoadEspnWeek(shortcut, weekStart, groupName, liveLoad);
                 List<TeamRow> table = EspnData.ParseStandings(EspnClient.GetStandings(shortcut, seasonValue));
 
                 LoadResult result = new LoadResult();
+                result.Anchor = weekStart;
                 result.LeagueName = EspnData.TitleFor(shortcut);
                 result.Season = seasonValue;
                 result.MatchDay = groupName;
@@ -471,7 +500,7 @@ namespace ScoreCenter
             return weekStart;
         }
 
-        private static List<MatchRow> LoadEspnWeek(string shortcut, DateTime weekStart, string groupLabel)
+        private static List<MatchRow> LoadEspnWeek(string shortcut, DateTime weekStart, string groupLabel, bool live = false)
         {
             List<MatchRow> rows = new List<MatchRow>();
             DateTime last = weekStart.AddDays(6);
@@ -479,7 +508,10 @@ namespace ScoreCenter
             DateTime lastMonth = new DateTime(last.Year, last.Month, 1);
             while (month <= lastMonth)
             {
-                string payload = EspnClient.GetMonthScoreboard(shortcut, month.ToString("yyyyMM", CultureInfo.InvariantCulture));
+                string yearMonth = month.ToString("yyyyMM", CultureInfo.InvariantCulture);
+                string payload = live
+                    ? EspnClient.GetMonthScoreboardLive(shortcut, yearMonth)
+                    : EspnClient.GetMonthScoreboard(shortcut, yearMonth);
                 rows.AddRange(EspnData.ParseScoreboard(payload, weekStart, groupLabel));
                 month = month.AddMonths(1);
             }
@@ -521,10 +553,28 @@ namespace ScoreCenter
             {
                 ApplyResult(result);
             }
+
+            DateTime tickUtc = DateTime.UtcNow;
+            if (goalActive && tickUtc >= goalUntilUtc)
+            {
+                goalActive = false;
+                goalText = string.Empty;
+                if (!loading)
+                {
+                    statusText = string.Empty;
+                }
+                PushHeaderProperties();
+            }
+            if (settings != null && settings.LiveRefresh && !loading &&
+                (tickUtc - lastLoadUtc).TotalSeconds >= settings.LiveSeconds)
+            {
+                StartLoad(true);
+            }
         }
 
         private void ApplyResult(LoadResult result)
         {
+            List<MatchRow> previousMatches = matches;
             if (result.LeaguesRefreshed && result.Leagues != null)
             {
                 settings.SetCachedLeagues(result.Leagues);
@@ -543,8 +593,16 @@ namespace ScoreCenter
             leagueName = result.LeagueName ?? string.Empty;
             season = result.Season ?? string.Empty;
             hasTable = result.HasTable;
+            if (result.Anchor != DateTime.MinValue)
+            {
+                currentWeekStart = result.Anchor;
+            }
             lastUpdate = DateTime.Now.ToString("dd.MM.yyyy HH:mm", CultureInfo.CurrentCulture);
-            statusText = string.Empty;
+            if (liveLoad && settings.GoalAlert)
+            {
+                DetectGoals(previousMatches);
+            }
+            statusText = goalActive ? goalText : string.Empty;
             if (selectedRow >= table.Count)
             {
                 selectedRow = Math.Max(0, table.Count - 1);
@@ -552,6 +610,95 @@ namespace ScoreCenter
             Log.Info("ScoreCenter: loaded " + (settings != null ? settings.LeagueShortcut : "?") + " " + season +
                      " (" + matchDay + "): " + table.Count + " table rows, " + matches.Count + " matches");
             RefreshView();
+        }
+
+        private static string MatchKey(MatchRow match)
+        {
+            return match.Home + "|" + match.Away + "|" + match.Kickoff.ToString("yyyyMMddHHmm", CultureInfo.InvariantCulture);
+        }
+
+        /// <summary>Compares the new match list with the previous one and raises the alert for new goals.</summary>
+        private void DetectGoals(List<MatchRow> previous)
+        {
+            if (previous == null || previous.Count == 0 || matches == null || matches.Count == 0)
+            {
+                return;
+            }
+            Dictionary<string, MatchRow> before = new Dictionary<string, MatchRow>(StringComparer.Ordinal);
+            foreach (MatchRow row in previous)
+            {
+                before[MatchKey(row)] = row;
+            }
+            MatchRow goalMatch = null;
+            GoalRow newest = null;
+            int newGoals = 0;
+            foreach (MatchRow row in matches)
+            {
+                MatchRow old;
+                if (!before.TryGetValue(MatchKey(row), out old))
+                {
+                    continue;
+                }
+                if (!row.HasResult || !old.HasResult || row.Goals == null || old.Goals == null)
+                {
+                    continue;
+                }
+                if (row.Goals.Count <= old.Goals.Count)
+                {
+                    continue;
+                }
+                newGoals += row.Goals.Count - old.Goals.Count;
+                goalMatch = row;
+                newest = row.Goals[row.Goals.Count - 1];
+            }
+            if (newest == null || goalMatch == null)
+            {
+                return;
+            }
+            goalText = FormatGoal(goalMatch, newest);
+            goalActive = true;
+            goalUntilUtc = DateTime.UtcNow.AddSeconds(30);
+            Log.Info("ScoreCenter: " + newGoals + " new goal(s): " + goalText);
+            if (settings.GoalSound)
+            {
+                PlayGoalSound();
+            }
+        }
+
+        private string FormatGoal(MatchRow match, GoalRow goal)
+        {
+            StringBuilder builder = new StringBuilder();
+            builder.Append(T("Goal")).Append(" ");
+            if (!string.IsNullOrEmpty(goal.MinuteText))
+            {
+                builder.Append(goal.MinuteText).Append(" ");
+            }
+            if (!string.IsNullOrEmpty(goal.Scorer))
+            {
+                builder.Append(goal.Scorer).Append(" - ");
+            }
+            builder.Append("(").Append(match.Home).Append(" ")
+                   .Append(goal.HomeScore.ToString(CultureInfo.InvariantCulture)).Append(":")
+                   .Append(goal.AwayScore.ToString(CultureInfo.InvariantCulture)).Append(" ")
+                   .Append(match.Away).Append(")");
+            return builder.ToString();
+        }
+
+        private void PlayGoalSound()
+        {
+            try
+            {
+                string file = settings.GoalSoundFile;
+                if (string.IsNullOrEmpty(file))
+                {
+                    return;
+                }
+                Utils.PlaySound(file, false, true, true);
+            }
+            catch (Exception ex)
+            {
+                Log.Error("ScoreCenter: goal sound failed: " + ex.Message);
+            }
         }
 
         private void RefreshView()
@@ -582,6 +729,10 @@ namespace ScoreCenter
             SetProperty("#ScoreCenter.ViewName", view == "matches" ? T("Matches") : T("Table"));
             SetProperty("#ScoreCenter.Status", statusText);
             SetProperty("#ScoreCenter.LastUpdate", lastUpdate);
+            SetProperty("#ScoreCenter.Goal.Active", goalActive ? "true" : string.Empty);
+            SetProperty("#ScoreCenter.Goal.Text", goalActive ? goalText : string.Empty);
+            SetProperty("#ScoreCenter.Translation.Goal", T("Goal"));
+            SetProperty("#ScoreCenter.Live", settings != null && settings.LiveRefresh ? "true" : string.Empty);
         }
 
         private void PushProperties()
@@ -705,6 +856,8 @@ namespace ScoreCenter
                         ? string.Empty
                         : match.Kickoff.ToString("ddd", culture));
                     SetProperty(prefix + ".IsFinished", match.Finished ? "true" : string.Empty);
+                    SetProperty(prefix + ".IsLive", match.InProgress ? "true" : string.Empty);
+                    SetProperty(prefix + ".LiveClock", match.InProgress ? match.LiveClock : string.Empty);
                     SetProperty(prefix + ".IsFavorite", match.IsFavorite ? "true" : string.Empty);
                     SetProperty(prefix + ".Group", match.Group);
                 }
@@ -719,6 +872,8 @@ namespace ScoreCenter
                     SetProperty(prefix + ".KickoffDate", string.Empty);
                     SetProperty(prefix + ".KickoffDay", string.Empty);
                     SetProperty(prefix + ".IsFinished", string.Empty);
+                    SetProperty(prefix + ".IsLive", string.Empty);
+                    SetProperty(prefix + ".LiveClock", string.Empty);
                     SetProperty(prefix + ".IsFavorite", string.Empty);
                     SetProperty(prefix + ".Group", string.Empty);
                 }
@@ -894,6 +1049,9 @@ namespace ScoreCenter
             leagueName = string.Empty;
             season = string.Empty;
             hasTable = false;
+            currentWeekStart = DateTime.MinValue;
+            goalActive = false;
+            goalText = string.Empty;
             lastUpdate = string.Empty;
             PushProperties();
             StartLoad();

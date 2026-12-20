@@ -49,6 +49,15 @@ OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
   (`15.12. - 21.12.`); paging moves the week (one cached month request at most).
 - Favorite club: stored in the settings, markable from the table with `OK`;
   table and match rows carry an `IsFavorite` property.
+- Live refresh: while the window is open the plugin reloads matches and table
+  every `liveSeconds` seconds (default 60, range 30-600; `liveRefresh=false`
+  turns it off). The ESPN cache is bypassed for these requests.
+- Goal alert: when a live refresh returns a new goal for a match that was
+  already in the list, the plugin shows the scorer, minute and score in the
+  status line and in the `#ScoreCenter.Goal.*` properties for 30 seconds and
+  plays the configured sound file (`goal.wav` in the skin's `sounds` folder or
+  in `<MediaPortal>\\Sounds`, or a full path). Both alerts can be disabled in
+  the settings.
 - Generic skin: one XML file installed as fallback into every skin except
   `PureVisionHD 1080`, `PureVisionHD 1080 XMAS 2025` and `LCARS`; all rows
   and columns are skin properties, see `SKINNING.md`.
@@ -91,6 +100,12 @@ Section `ScoreCenter` in `MediaPortal.xml`:
   example `bl1,bl2,ucl,esp.1`; empty or missing means all competitions. The
   settings dialog shows this as a checklist with `All` and `None`.
 - `leagues`, `leaguesUpdatedUtc`: cached competition list for the season combo
+- `liveRefresh`: `true`/`false`, reload while the window is open (default `true`)
+- `liveSeconds`: seconds between two live refreshes, 30-600 (default `60`)
+- `goalAlert`: `true`/`false`, banner/status message for a new goal (default `true`)
+- `goalSound`: `true`/`false`, play the sound file for a new goal (default `true`)
+- `goalSoundFile`: `.wav` file name in the skin's `sounds` folder or
+  `<MediaPortal>\\Sounds` (`goal.wav`), or a full path
 
 ## Data
 

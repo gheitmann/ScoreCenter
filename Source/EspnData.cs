@@ -285,20 +285,25 @@ namespace ScoreCenter
                 row.Kickoff = local;
                 string homeScore = string.Empty;
                 string awayScore = string.Empty;
+                string homeTeamId = string.Empty;
+                string awayTeamId = string.Empty;
                 foreach (JToken competitor in competitors)
                 {
                     string homeAway = TextOf(competitor["homeAway"]);
                     string name = TextOf(competitor["team"]["displayName"]);
                     string score = TextOf(competitor["score"]);
+                    string teamId = TextOf(competitor["team"]["id"]);
                     if (string.Equals(homeAway, "home", StringComparison.OrdinalIgnoreCase))
                     {
                         row.Home = name;
                         homeScore = score;
+                        homeTeamId = teamId;
                     }
                     else if (string.Equals(homeAway, "away", StringComparison.OrdinalIgnoreCase))
                     {
                         row.Away = name;
                         awayScore = score;
+                        awayTeamId = teamId;
                     }
                 }
                 JToken statusType = competition["status"] == null ? null : competition["status"]["type"];
@@ -316,6 +321,10 @@ namespace ScoreCenter
                     row.AwayGoals = awayGoals;
                     row.HasResult = true;
                 }
+                row.InProgress = string.Equals(state, "in", StringComparison.OrdinalIgnoreCase);
+                JToken status = competition["status"];
+                row.LiveClock = status != null ? TextOf(status["displayClock"]) : string.Empty;
+                ParseScoringPlays(competition["details"] as JArray, row, homeTeamId, awayTeamId);
                 rows.Add(row);
             }
             rows.Sort(delegate(MatchRow a, MatchRow b)
@@ -328,6 +337,84 @@ namespace ScoreCenter
                 return string.CompareOrdinal(a.Home, b.Home);
             });
             return rows;
+        }
+
+        private sealed class ScoringEntry
+        {
+            public GoalRow Goal;
+            public double Seconds;
+            public int Points;
+        }
+
+        private static void ParseScoringPlays(JArray details, MatchRow row, string homeTeamId, string awayTeamId)
+        {
+            if (details == null)
+            {
+                return;
+            }
+            List<ScoringEntry> entries = new List<ScoringEntry>();
+            foreach (JToken detail in details)
+            {
+                bool scoring;
+                bool.TryParse(TextOf(detail["scoringPlay"]), out scoring);
+                bool shootout;
+                bool.TryParse(TextOf(detail["shootout"]), out shootout);
+                if (!scoring || shootout)
+                {
+                    continue;
+                }
+                ScoringEntry entry = new ScoringEntry();
+                GoalRow goal = new GoalRow();
+                entry.Goal = goal;
+                JToken clock = detail["clock"];
+                goal.MinuteText = clock != null ? TextOf(clock["displayValue"]) : string.Empty;
+                double seconds;
+                if (clock != null && TryNumber(clock["value"], out seconds) && seconds > 0)
+                {
+                    goal.Minute = (int)Math.Round(seconds / 60.0);
+                    entry.Seconds = seconds;
+                }
+                string teamId = TextOf(detail["team"]["id"]);
+                goal.IsHomeTeam = !string.IsNullOrEmpty(homeTeamId) &&
+                                  string.Equals(teamId, homeTeamId, StringComparison.Ordinal);
+                bool penalty;
+                bool.TryParse(TextOf(detail["penaltyKick"]), out penalty);
+                bool ownGoal;
+                bool.TryParse(TextOf(detail["ownGoal"]), out ownGoal);
+                goal.IsPenalty = penalty;
+                goal.IsOwnGoal = ownGoal;
+                JArray athletes = detail["athletesInvolved"] as JArray;
+                if (athletes != null && athletes.Count > 0)
+                {
+                    goal.Scorer = TextOf(athletes[0]["displayName"]);
+                    if (string.IsNullOrEmpty(goal.Scorer))
+                    {
+                        goal.Scorer = TextOf(athletes[0]["shortName"]);
+                    }
+                }
+                double scoreValue = 1;
+                TryNumber(detail["scoreValue"], out scoreValue);
+                entry.Points = scoreValue > 0 ? (int)Math.Round(scoreValue) : 1;
+                entries.Add(entry);
+            }
+            // The detail list is in event order, not always in clock order; accumulate the score by time.
+            entries.Sort(delegate(ScoringEntry a, ScoringEntry b) { return a.Seconds.CompareTo(b.Seconds); });
+            int homeGoals = 0;
+            int awayGoals = 0;
+            foreach (ScoringEntry entry in entries)
+            {
+                if (entry.Goal.IsHomeTeam)
+                {
+                    homeGoals += entry.Points;
+                }
+                else
+                {
+                    awayGoals += entry.Points;
+                }
+                entry.Goal.HomeScore = homeGoals;
+                entry.Goal.AwayScore = awayGoals;
+                row.Goals.Add(entry.Goal);
+            }
         }
 
         private static string TextOf(JToken token)

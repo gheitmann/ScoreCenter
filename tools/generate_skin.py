@@ -114,6 +114,9 @@ def build():
                           visible="string.equals(#ScoreCenter.FavoriteSet,true)"))
     controls.append(label("last update", 1240, 108, 600, 24, "font10", "80ffffff", "right",
                           "#ScoreCenter.LastUpdate"))
+    controls.append(label("goal alert", 80, 120, 1120, 26, "font11", "ffd24a", "left",
+                          "#ScoreCenter.Goal.Text",
+                          visible="string.equals(#ScoreCenter.Goal.Active,true)"))
 
     # Table header
     controls.append(label("table header", 154, 148, 430, 30, "font10", "80ffffff", "left",

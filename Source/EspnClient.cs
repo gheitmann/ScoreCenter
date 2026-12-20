@@ -32,12 +32,18 @@ namespace ScoreCenter
 
         public static string GetStandings(string slug, string season)
         {
-            return GetCached("v2/sports/soccer/" + slug + "/standings?season=" + season);
+            return GetCached("v2/sports/soccer/" + slug + "/standings?season=" + season, false);
         }
 
         public static string GetMonthScoreboard(string slug, string yearMonth)
         {
-            return GetCached("site/v2/sports/soccer/" + slug + "/scoreboard?dates=" + yearMonth);
+            return GetCached("site/v2/sports/soccer/" + slug + "/scoreboard?dates=" + yearMonth, false);
+        }
+
+        /// <summary>Same request but always from the network; used by the live refresh.</summary>
+        public static string GetMonthScoreboardLive(string slug, string yearMonth)
+        {
+            return GetCached("site/v2/sports/soccer/" + slug + "/scoreboard?dates=" + yearMonth, true);
         }
 
         public static void ClearCache()
@@ -48,13 +54,13 @@ namespace ScoreCenter
             }
         }
 
-        private static string GetCached(string path)
+        private static string GetCached(string path, bool bypassCache)
         {
             DateTime now = DateTime.UtcNow;
             lock (Sync)
             {
                 CacheItem existing;
-                if (Cache.TryGetValue(path, out existing) &&
+                if (!bypassCache && Cache.TryGetValue(path, out existing) &&
                     (now - existing.StoredUtc).TotalMinutes < CacheMinutes)
                 {
                     return existing.Payload;
