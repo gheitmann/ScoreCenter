@@ -19,7 +19,7 @@ foreach ($file in @($core, $utils, $commonUtils, $dialogs, $newtonsoft)) {
 }
 if (-not (Test-Path $Output)) { New-Item -ItemType Directory -Path $Output | Out-Null }
 
-$version = "0.3.7"
+$version = "0.3.8"
 $dll = Join-Path $Output "ScoreCenter.dll"
 & $csc /nologo /target:library /platform:anycpu /optimize+ /warn:0 "/out:$dll" `
     "/reference:$core" "/reference:$utils" "/reference:$commonUtils" "/reference:$dialogs" "/reference:$newtonsoft" `

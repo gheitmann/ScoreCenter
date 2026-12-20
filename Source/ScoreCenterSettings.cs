@@ -28,6 +28,21 @@ namespace ScoreCenter
         /// <summary>File name in the skin's sounds folder or MediaPortal\\Sounds, or a full path.</summary>
         public string GoalSoundFile = "goal.wav";
 
+        /// <summary>MPSettings.GetValueAsBool accepts only "yes"; also honour true/1 from older builds and hand edits.</summary>
+        private static bool ReadBool(Settings reader, string entry, bool defaultValue)
+        {
+            string value = reader.GetValueAsString(Section, entry, string.Empty);
+            if (string.IsNullOrEmpty(value))
+            {
+                return defaultValue;
+            }
+            value = value.Trim();
+            return value.Equals("yes", StringComparison.OrdinalIgnoreCase) ||
+                   value.Equals("true", StringComparison.OrdinalIgnoreCase) ||
+                   value.Equals("1", StringComparison.OrdinalIgnoreCase) ||
+                   value.Equals("on", StringComparison.OrdinalIgnoreCase);
+        }
+
         public static ScoreCenterSettings Load()
         {
             ScoreCenterSettings settings = new ScoreCenterSettings();
@@ -42,10 +57,10 @@ namespace ScoreCenter
                     settings.EnabledLeagues = reader.GetValueAsString(Section, "enabledLeagues", string.Empty);
                     settings.CachedLeagues = reader.GetValueAsString(Section, "leagues", string.Empty);
                     settings.LeaguesUpdatedUtc = reader.GetValueAsString(Section, "leaguesUpdatedUtc", string.Empty);
-                    settings.LiveRefresh = reader.GetValueAsBool(Section, "liveRefresh", true);
+                    settings.LiveRefresh = ReadBool(reader, "liveRefresh", true);
                     settings.LiveSeconds = reader.GetValueAsInt(Section, "liveSeconds", 60);
-                    settings.GoalAlert = reader.GetValueAsBool(Section, "goalAlert", true);
-                    settings.GoalSound = reader.GetValueAsBool(Section, "goalSound", true);
+                    settings.GoalAlert = ReadBool(reader, "goalAlert", true);
+                    settings.GoalSound = ReadBool(reader, "goalSound", true);
                     settings.GoalSoundFile = reader.GetValueAsString(Section, "goalSoundFile", "goal.wav");
                 }
             }
@@ -70,10 +85,10 @@ namespace ScoreCenter
                     writer.SetValue(Section, "enabledLeagues", EnabledLeagues);
                     writer.SetValue(Section, "leagues", CachedLeagues);
                     writer.SetValue(Section, "leaguesUpdatedUtc", LeaguesUpdatedUtc);
-                    writer.SetValue(Section, "liveRefresh", LiveRefresh);
+                    writer.SetValue(Section, "liveRefresh", LiveRefresh ? "yes" : "no");
                     writer.SetValue(Section, "liveSeconds", LiveSeconds);
-                    writer.SetValue(Section, "goalAlert", GoalAlert);
-                    writer.SetValue(Section, "goalSound", GoalSound);
+                    writer.SetValue(Section, "goalAlert", GoalAlert ? "yes" : "no");
+                    writer.SetValue(Section, "goalSound", GoalSound ? "yes" : "no");
                     writer.SetValue(Section, "goalSoundFile", GoalSoundFile);
                 }
             }
