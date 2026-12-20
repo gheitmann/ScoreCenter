@@ -93,6 +93,10 @@ namespace ScoreCenter
             settings = ScoreCenterSettings.Load();
             view = settings.View;
             german = DetectGerman();
+            Log.Info("ScoreCenter: settings league=" + settings.LeagueShortcut + ", view=" + view +
+                     ", liveRefresh=" + settings.LiveRefresh + ", liveSeconds=" + settings.LiveSeconds +
+                     ", goalAlert=" + settings.GoalAlert + ", goalSound=" + settings.GoalSound +
+                     ", goalSoundFile=" + settings.GoalSoundFile);
             selectedRow = 0;
             currentWeekStart = DateTime.MinValue;
             goalActive = false;
@@ -565,6 +569,13 @@ namespace ScoreCenter
                 }
                 PushHeaderProperties();
             }
+            if (settings != null && settings.LiveRefresh && loading &&
+                (tickUtc - lastLoadUtc).TotalSeconds >= settings.LiveSeconds + 30)
+            {
+                // A worker that never returns must not stop the live refresh for good.
+                Log.Info("ScoreCenter: live refresh timed out, starting a new request");
+                loading = false;
+            }
             if (settings != null && settings.LiveRefresh && !loading &&
                 (tickUtc - lastLoadUtc).TotalSeconds >= settings.LiveSeconds)
             {
@@ -581,6 +592,14 @@ namespace ScoreCenter
                 settings.Save();
             }
             table = result.Table ?? new List<TeamRow>();
+            if (liveLoad && !EspnData.IsEspn(settings.LeagueShortcut) &&
+                !string.IsNullOrEmpty(matchDay) && result.Groups != null &&
+                result.Groups.IndexOf(matchDay) >= 0 && result.AllMatches != null)
+            {
+                // Keep the round shown in the window; CurrentGroup would jump once its last match ends.
+                result.MatchDay = matchDay;
+                result.Matches = ScoreCenterData.GroupMatches(result.AllMatches, matchDay);
+            }
             matches = result.Matches ?? new List<MatchRow>();
             allMatches = result.AllMatches ?? new List<MatchRow>();
             groups = result.Groups ?? new List<string>();
@@ -639,17 +658,31 @@ namespace ScoreCenter
                 {
                     continue;
                 }
-                if (!row.HasResult || !old.HasResult || row.Goals == null || old.Goals == null)
+                int oldGoalCount = old.Goals != null ? old.Goals.Count : 0;
+                int newGoalCount = row.Goals != null ? row.Goals.Count : 0;
+                if (newGoalCount > oldGoalCount)
                 {
+                    newGoals += newGoalCount - oldGoalCount;
+                    goalMatch = row;
+                    newest = row.Goals[newGoalCount - 1];
                     continue;
                 }
-                if (row.Goals.Count <= old.Goals.Count)
+                // Some sources update the score before the scoring-play list; still raise the alert.
+                int oldHome = old.HasResult ? old.HomeGoals : 0;
+                int oldAway = old.HasResult ? old.AwayGoals : 0;
+                int newHome = row.HasResult ? row.HomeGoals : 0;
+                int newAway = row.HasResult ? row.AwayGoals : 0;
+                int scoreDelta = (newHome + newAway) - (oldHome + oldAway);
+                if (scoreDelta > 0)
                 {
-                    continue;
+                    newGoals += scoreDelta;
+                    goalMatch = row;
+                    GoalRow goal = new GoalRow();
+                    goal.HomeScore = newHome;
+                    goal.AwayScore = newAway;
+                    goal.IsHomeTeam = newHome > oldHome;
+                    newest = goal;
                 }
-                newGoals += row.Goals.Count - old.Goals.Count;
-                goalMatch = row;
-                newest = row.Goals[row.Goals.Count - 1];
             }
             if (newest == null || goalMatch == null)
             {
