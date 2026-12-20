@@ -90,6 +90,24 @@ namespace ScoreCenter
     /// </summary>
     public static class ScoreCenterData
     {
+        /// <summary>Number of matches in the given list that are running right now.</summary>
+        public static int CountLive(IEnumerable<MatchRow> rows)
+        {
+            int count = 0;
+            if (rows == null)
+            {
+                return 0;
+            }
+            foreach (MatchRow row in rows)
+            {
+                if (row != null && row.InProgress)
+                {
+                    count++;
+                }
+            }
+            return count;
+        }
+
         public const string ShortcutBundesliga = "bl1";
         public const string ShortcutBundesliga2 = "bl2";
         public const string ShortcutLiga3 = "bl3";

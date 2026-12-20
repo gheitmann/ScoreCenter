@@ -52,6 +52,8 @@ OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
 - Live refresh: while the window is open the plugin reloads matches and table
   every `liveSeconds` seconds (default 60, range 30-600; `liveRefresh=false`
   turns it off). The ESPN cache is bypassed for these requests.
+  `#ScoreCenter.HasLive` is `true` while at least one match of the shown round
+  is running, `#ScoreCenter.LiveCount` carries the number of running matches.
 - Goal alert: when a live refresh returns a new goal for a match that was
   already in the list, the plugin shows the scorer, minute and score in the
   status line and in the `#ScoreCenter.Goal.*` properties for 30 seconds and

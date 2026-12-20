@@ -749,6 +749,9 @@ namespace ScoreCenter
             SetProperty("#ScoreCenter.Table.Pages", pageCount.ToString(CultureInfo.InvariantCulture));
             SetProperty("#ScoreCenter.Table.PageSize", TablePageSize.ToString(CultureInfo.InvariantCulture));
             SetProperty("#ScoreCenter.Match.Rows", matches.Count.ToString(CultureInfo.InvariantCulture));
+            int liveCount = ScoreCenterData.CountLive(matches);
+            SetProperty("#ScoreCenter.LiveCount", liveCount.ToString(CultureInfo.InvariantCulture));
+            SetProperty("#ScoreCenter.HasLive", liveCount > 0 ? "true" : string.Empty);
 
             SetProperty("#ScoreCenter.Translation.Table", T("Table"));
             SetProperty("#ScoreCenter.Translation.Page", T("Page"));

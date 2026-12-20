@@ -39,6 +39,8 @@ win and those skins keep their own files untouched.
 #ScoreCenter.Goal.Active       true for 30 seconds after a goal was detected during a live refresh
 #ScoreCenter.Goal.Text         goal alert, e.g. "Tor! 34' Rubén Vargas - (Sevilla 2:0 Racing Santander)"
 #ScoreCenter.Live              true when live refresh is enabled in the settings, otherwise empty
+#ScoreCenter.LiveCount         number of matches of the shown round that are running right now
+#ScoreCenter.HasLive           true while at least one match of the shown round is running, otherwise empty
 #ScoreCenter.FavoriteTeam      configured favorite team
 #ScoreCenter.FavoriteSet       true | false
 #ScoreCenter.Table.Available   true | false (false for the cup competitions DFB-Pokal and DFB-Pokal Frauen)
@@ -150,6 +152,30 @@ every round, including the 32 matches of the DFB-Pokal first round.
 The generic skin shows `#ScoreCenter.Goal.Text` in a banner above the table
 while `#ScoreCenter.Goal.Active` is `true`. The same text is written to
 `#ScoreCenter.Status`, so skins without the banner still show it.
+
+`#ScoreCenter.HasLive` / `#ScoreCenter.LiveCount` follow the shown round: they
+are based on the match list of the last load, so they only change while the
+data is reloaded (live refresh on, round or competition switched). They are
+independent of the table/matchday view. Example image that is only visible
+while a match is running:
+
+```xml
+<control>
+  <description>live indicator</description>
+  <type>image</type>
+  <id>0</id>
+  <posX>900</posX>
+  <posY>40</posY>
+  <width>60</width>
+  <height>24</height>
+  <texture>live.png</texture>
+  <visible>string.equals(#ScoreCenter.HasLive,true)</visible>
+</control>
+```
+
+A number of running matches can be shown with a label, e.g.
+`<label>#ScoreCenter.LiveCount</label>` inside
+`<visible>string.equals(#ScoreCenter.HasLive,true)</visible>`.
 
 ## Keys shown in the generic footer
 

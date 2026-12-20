@@ -346,6 +346,15 @@ namespace ScoreCenterTests
             }
             Check(espnRunning == null || espnRunning.LiveClock.Length > 0, "ESPN: running match carries the live clock");
 
+            Check(ScoreCenterData.CountLive(null) == 0, "CountLive(null) is 0");
+            List<MatchRow> liveProbe = new List<MatchRow>();
+            liveProbe.Add(new MatchRow());
+            liveProbe.Add(new MatchRow { InProgress = true });
+            liveProbe.Add(new MatchRow { InProgress = true });
+            liveProbe.Add(null);
+            Check(ScoreCenterData.CountLive(liveProbe) == 2, "CountLive counts running matches (" + ScoreCenterData.CountLive(liveProbe) + ")");
+            Check(ScoreCenterData.CountLive(matches) >= 0, "CountLive on the OpenLigaDB season list");
+
             // Live HTTP check through the plugin client
             if (args.Length > 1 && args[1] == "live")
             {
