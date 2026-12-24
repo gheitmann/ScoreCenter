@@ -15,7 +15,9 @@ namespace ScoreCenter
     [PluginIcons("ScoreCenter.PluginIcon.png", "ScoreCenter.PluginIconDisabled.png")]
     public class ScoreCenterWindow : GUIWindow, ISetupForm
     {
-        private const int WindowId = 7979;
+        // Original MyScoreCenter window id, so existing MyScoreCenter skins and
+        // layouts keep working. 7979 belongs to WorldNews.
+        private const int WindowId = 42000;
         private const int MaxTableRows = 36;
         private const int TablePageSize = 18;
         private const int MaxMatchRows = 32;

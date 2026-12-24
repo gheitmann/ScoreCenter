@@ -4,14 +4,14 @@
   "version": [
     0,
     3,
-    10,
+    11,
     0
   ],
   "author": "gheitmann",
   "homepage": "https://github.com/gheitmann/ScoreCenter",
   "forum_page": "https://forum.team-mediaportal.com/",
   "description": "League tables and matchdays for MediaPortal 1.39: OpenLigaDB (Bundesliga 1-3, DFB-Pokal, Eredivisie, Premier League, UEFA club and women's competitions, ice hockey DEL/DEL2/CHL) and ESPN (LaLiga, Serie A, Ligue 1 and further European football leagues).",
-  "release_date": "2026-12-22T00:00:00",
+  "release_date": "2026-12-24T00:00:00",
   "files": [
     {
       "local": "dist/ScoreCenter.dll",
@@ -21,8 +21,8 @@
       "local": "Skins/Generic/ScoreCenter.xml",
       "dest": "%Skin%\\[DEFAULT]\\ScoreCenter.xml",
       "type": "GenericSkinFile",
-      "param": "PureVisionHD 1080,PureVisionHD 1080 XMAS 2025,LCARS",
-      "update": "NeverOverwrite"
+      "param": "PureVisionHD 1080,PureVisionHD 1080 XMAS 2025,PureVisionHD 1080 XMAS 2026,LCARS",
+      "update": "AlwaysOverwrite"
     }
   ]
 }

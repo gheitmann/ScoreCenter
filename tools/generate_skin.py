@@ -175,7 +175,7 @@ def build():
 
     window = "\n".join([
         "<window>",
-        "  <id>7979</id>",
+        "  <id>42000</id>",
         "  <defaultcontrol>50</defaultcontrol>",
         "  <allowoverlay>no</allowoverlay>",
         "  <controls>",

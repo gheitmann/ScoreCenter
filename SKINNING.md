@@ -6,7 +6,7 @@ through skin properties, so a skin decides the layout.
 
 ## Window ID
 
-`7979`
+`42000` (the original MyScoreCenter window id; 7979 is WorldNews)
 
 ## Controls
 
@@ -18,9 +18,9 @@ through skin properties, so a skin decides the layout.
 
 All other content is placed with plain labels (id `0`) bound to properties.
 The generic file `Skins\Generic\ScoreCenter.xml` is installed into every
-installed skin as fallback (`NeverOverwrite`) except `PureVisionHD 1080`,
-`PureVisionHD 1080 XMAS 2025` and `LCARS`, so skin-specific files always
-win and those skins keep their own files untouched.
+installed skin as fallback (`AlwaysOverwrite`) except `PureVisionHD 1080`,
+`PureVisionHD 1080 XMAS 2025`, `PureVisionHD 1080 XMAS 2026` and `LCARS`, so
+skin-specific files always win and those skins keep their own files untouched.
 
 ## Global properties
 
