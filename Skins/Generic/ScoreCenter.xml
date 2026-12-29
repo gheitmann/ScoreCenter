@@ -3039,9 +3039,9 @@
       <description>match row 1 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>222</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3053,13 +3053,13 @@
       <description>match row 1 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>222</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row1.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row1.Enabled,true)</visible>
     </control>
@@ -3067,9 +3067,9 @@
       <description>match row 1 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>222</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3081,9 +3081,9 @@
       <description>match row 1 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>222</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3095,9 +3095,9 @@
       <description>match row 2 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>246</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3109,13 +3109,13 @@
       <description>match row 2 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>246</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row2.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row2.Enabled,true)</visible>
     </control>
@@ -3123,9 +3123,9 @@
       <description>match row 2 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>246</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3137,9 +3137,9 @@
       <description>match row 2 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>246</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3151,9 +3151,9 @@
       <description>match row 3 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>270</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3165,13 +3165,13 @@
       <description>match row 3 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>270</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row3.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row3.Enabled,true)</visible>
     </control>
@@ -3179,9 +3179,9 @@
       <description>match row 3 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>270</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3193,9 +3193,9 @@
       <description>match row 3 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>270</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3207,9 +3207,9 @@
       <description>match row 4 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>294</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3221,13 +3221,13 @@
       <description>match row 4 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>294</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row4.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row4.Enabled,true)</visible>
     </control>
@@ -3235,9 +3235,9 @@
       <description>match row 4 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>294</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3249,9 +3249,9 @@
       <description>match row 4 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>294</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3263,9 +3263,9 @@
       <description>match row 5 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>318</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3277,13 +3277,13 @@
       <description>match row 5 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>318</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row5.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row5.Enabled,true)</visible>
     </control>
@@ -3291,9 +3291,9 @@
       <description>match row 5 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>318</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3305,9 +3305,9 @@
       <description>match row 5 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>318</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3319,9 +3319,9 @@
       <description>match row 6 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>342</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3333,13 +3333,13 @@
       <description>match row 6 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>342</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row6.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row6.Enabled,true)</visible>
     </control>
@@ -3347,9 +3347,9 @@
       <description>match row 6 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>342</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3361,9 +3361,9 @@
       <description>match row 6 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>342</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3375,9 +3375,9 @@
       <description>match row 7 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>366</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3389,13 +3389,13 @@
       <description>match row 7 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>366</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row7.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row7.Enabled,true)</visible>
     </control>
@@ -3403,9 +3403,9 @@
       <description>match row 7 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>366</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3417,9 +3417,9 @@
       <description>match row 7 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>366</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3431,9 +3431,9 @@
       <description>match row 8 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>390</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3445,13 +3445,13 @@
       <description>match row 8 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>390</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row8.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row8.Enabled,true)</visible>
     </control>
@@ -3459,9 +3459,9 @@
       <description>match row 8 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>390</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3473,9 +3473,9 @@
       <description>match row 8 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>390</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3487,9 +3487,9 @@
       <description>match row 9 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>414</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3501,13 +3501,13 @@
       <description>match row 9 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>414</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row9.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row9.Enabled,true)</visible>
     </control>
@@ -3515,9 +3515,9 @@
       <description>match row 9 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>414</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3529,9 +3529,9 @@
       <description>match row 9 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>414</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3543,9 +3543,9 @@
       <description>match row 10 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>438</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3557,13 +3557,13 @@
       <description>match row 10 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>438</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row10.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row10.Enabled,true)</visible>
     </control>
@@ -3571,9 +3571,9 @@
       <description>match row 10 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>438</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3585,9 +3585,9 @@
       <description>match row 10 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>438</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3599,9 +3599,9 @@
       <description>match row 11 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>462</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3613,13 +3613,13 @@
       <description>match row 11 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>462</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row11.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row11.Enabled,true)</visible>
     </control>
@@ -3627,9 +3627,9 @@
       <description>match row 11 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>462</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3641,9 +3641,9 @@
       <description>match row 11 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>462</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3655,9 +3655,9 @@
       <description>match row 12 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>486</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3669,13 +3669,13 @@
       <description>match row 12 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>486</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row12.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row12.Enabled,true)</visible>
     </control>
@@ -3683,9 +3683,9 @@
       <description>match row 12 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>486</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3697,9 +3697,9 @@
       <description>match row 12 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>486</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3711,9 +3711,9 @@
       <description>match row 13 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>510</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3725,13 +3725,13 @@
       <description>match row 13 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>510</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row13.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row13.Enabled,true)</visible>
     </control>
@@ -3739,9 +3739,9 @@
       <description>match row 13 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>510</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3753,9 +3753,9 @@
       <description>match row 13 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>510</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3767,9 +3767,9 @@
       <description>match row 14 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>534</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3781,13 +3781,13 @@
       <description>match row 14 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>534</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row14.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row14.Enabled,true)</visible>
     </control>
@@ -3795,9 +3795,9 @@
       <description>match row 14 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>534</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3809,9 +3809,9 @@
       <description>match row 14 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>534</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3823,9 +3823,9 @@
       <description>match row 15 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>558</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3837,13 +3837,13 @@
       <description>match row 15 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>558</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row15.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row15.Enabled,true)</visible>
     </control>
@@ -3851,9 +3851,9 @@
       <description>match row 15 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>558</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3865,9 +3865,9 @@
       <description>match row 15 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>558</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3879,9 +3879,9 @@
       <description>match row 16 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>582</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3893,13 +3893,13 @@
       <description>match row 16 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>582</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row16.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row16.Enabled,true)</visible>
     </control>
@@ -3907,9 +3907,9 @@
       <description>match row 16 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>582</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3921,9 +3921,9 @@
       <description>match row 16 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>582</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3935,9 +3935,9 @@
       <description>match row 17 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>606</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3949,13 +3949,13 @@
       <description>match row 17 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>606</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row17.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row17.Enabled,true)</visible>
     </control>
@@ -3963,9 +3963,9 @@
       <description>match row 17 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>606</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3977,9 +3977,9 @@
       <description>match row 17 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>606</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -3991,9 +3991,9 @@
       <description>match row 18 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>630</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4005,13 +4005,13 @@
       <description>match row 18 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>630</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row18.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row18.Enabled,true)</visible>
     </control>
@@ -4019,9 +4019,9 @@
       <description>match row 18 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>630</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4033,9 +4033,9 @@
       <description>match row 18 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>630</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4047,9 +4047,9 @@
       <description>match row 19 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>654</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4061,13 +4061,13 @@
       <description>match row 19 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>654</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row19.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row19.Enabled,true)</visible>
     </control>
@@ -4075,9 +4075,9 @@
       <description>match row 19 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>654</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4089,9 +4089,9 @@
       <description>match row 19 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>654</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4103,9 +4103,9 @@
       <description>match row 20 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>678</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4117,13 +4117,13 @@
       <description>match row 20 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>678</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row20.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row20.Enabled,true)</visible>
     </control>
@@ -4131,9 +4131,9 @@
       <description>match row 20 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>678</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4145,9 +4145,9 @@
       <description>match row 20 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>678</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4159,9 +4159,9 @@
       <description>match row 21 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>702</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4173,13 +4173,13 @@
       <description>match row 21 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>702</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row21.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row21.Enabled,true)</visible>
     </control>
@@ -4187,9 +4187,9 @@
       <description>match row 21 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>702</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4201,9 +4201,9 @@
       <description>match row 21 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>702</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4215,9 +4215,9 @@
       <description>match row 22 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>726</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4229,13 +4229,13 @@
       <description>match row 22 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>726</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row22.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row22.Enabled,true)</visible>
     </control>
@@ -4243,9 +4243,9 @@
       <description>match row 22 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>726</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4257,9 +4257,9 @@
       <description>match row 22 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>726</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4271,9 +4271,9 @@
       <description>match row 23 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>750</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4285,13 +4285,13 @@
       <description>match row 23 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>750</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row23.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row23.Enabled,true)</visible>
     </control>
@@ -4299,9 +4299,9 @@
       <description>match row 23 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>750</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4313,9 +4313,9 @@
       <description>match row 23 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>750</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4327,9 +4327,9 @@
       <description>match row 24 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>774</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4341,13 +4341,13 @@
       <description>match row 24 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>774</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row24.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row24.Enabled,true)</visible>
     </control>
@@ -4355,9 +4355,9 @@
       <description>match row 24 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>774</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4369,9 +4369,9 @@
       <description>match row 24 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>774</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4383,9 +4383,9 @@
       <description>match row 25 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>798</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4397,13 +4397,13 @@
       <description>match row 25 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>798</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row25.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row25.Enabled,true)</visible>
     </control>
@@ -4411,9 +4411,9 @@
       <description>match row 25 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>798</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4425,9 +4425,9 @@
       <description>match row 25 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>798</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4439,9 +4439,9 @@
       <description>match row 26 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>822</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4453,13 +4453,13 @@
       <description>match row 26 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>822</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row26.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row26.Enabled,true)</visible>
     </control>
@@ -4467,9 +4467,9 @@
       <description>match row 26 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>822</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4481,9 +4481,9 @@
       <description>match row 26 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>822</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4495,9 +4495,9 @@
       <description>match row 27 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>846</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4509,13 +4509,13 @@
       <description>match row 27 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>846</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row27.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row27.Enabled,true)</visible>
     </control>
@@ -4523,9 +4523,9 @@
       <description>match row 27 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>846</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4537,9 +4537,9 @@
       <description>match row 27 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>846</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4551,9 +4551,9 @@
       <description>match row 28 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>870</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4565,13 +4565,13 @@
       <description>match row 28 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>870</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row28.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row28.Enabled,true)</visible>
     </control>
@@ -4579,9 +4579,9 @@
       <description>match row 28 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>870</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4593,9 +4593,9 @@
       <description>match row 28 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>870</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4607,9 +4607,9 @@
       <description>match row 29 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>894</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4621,13 +4621,13 @@
       <description>match row 29 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>894</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row29.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row29.Enabled,true)</visible>
     </control>
@@ -4635,9 +4635,9 @@
       <description>match row 29 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>894</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4649,9 +4649,9 @@
       <description>match row 29 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>894</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4663,9 +4663,9 @@
       <description>match row 30 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>918</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4677,13 +4677,13 @@
       <description>match row 30 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>918</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row30.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row30.Enabled,true)</visible>
     </control>
@@ -4691,9 +4691,9 @@
       <description>match row 30 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>918</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4705,9 +4705,9 @@
       <description>match row 30 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>918</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4719,9 +4719,9 @@
       <description>match row 31 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>942</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4733,13 +4733,13 @@
       <description>match row 31 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>942</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row31.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row31.Enabled,true)</visible>
     </control>
@@ -4747,9 +4747,9 @@
       <description>match row 31 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>942</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4761,9 +4761,9 @@
       <description>match row 31 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>942</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4775,9 +4775,9 @@
       <description>match row 32 Kickoff</description>
       <type>label</type>
       <id>0</id>
-      <posX>1180</posX>
+      <posX>1160</posX>
       <posY>966</posY>
-      <width>120</width>
+      <width>140</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4789,13 +4789,13 @@
       <description>match row 32 Home</description>
       <type>label</type>
       <id>0</id>
-      <posX>1304</posX>
+      <posX>1300</posX>
       <posY>966</posY>
-      <width>250</width>
+      <width>310</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
-      <align>right</align>
+      <align>left</align>
       <label>#ScoreCenter.Match.Row32.Home</label>
       <visible>string.equals(#ScoreCenter.Match.Row32.Enabled,true)</visible>
     </control>
@@ -4803,9 +4803,9 @@
       <description>match row 32 Score</description>
       <type>label</type>
       <id>0</id>
-      <posX>1556</posX>
+      <posX>1610</posX>
       <posY>966</posY>
-      <width>76</width>
+      <width>55</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
@@ -4817,9 +4817,9 @@
       <description>match row 32 Away</description>
       <type>label</type>
       <id>0</id>
-      <posX>1636</posX>
+      <posX>1665</posX>
       <posY>966</posY>
-      <width>210</width>
+      <width>235</width>
       <height>24</height>
       <font>font10</font>
       <textcolor>ffffffff</textcolor>
