@@ -30,20 +30,26 @@ namespace ScoreCenter
         private static readonly Dictionary<string, CacheItem> Cache = new Dictionary<string, CacheItem>();
         private static readonly object Sync = new object();
 
-        public static string GetStandings(string slug, string season)
+        public static string GetStandings(string slug, string season, CancellationToken cancel = default(CancellationToken))
         {
-            return GetCached("v2/sports/soccer/" + slug + "/standings?season=" + season, false);
-        }
-
-        public static string GetMonthScoreboard(string slug, string yearMonth)
-        {
-            return GetCached("site/v2/sports/soccer/" + slug + "/scoreboard?dates=" + yearMonth, false);
+            return GetCached("v2/sports/soccer/" + slug + "/standings?season=" + season, false, cancel);
         }
 
         /// <summary>Same request but always from the network; used by the live refresh.</summary>
-        public static string GetMonthScoreboardLive(string slug, string yearMonth)
+        public static string GetStandingsLive(string slug, string season, CancellationToken cancel = default(CancellationToken))
         {
-            return GetCached("site/v2/sports/soccer/" + slug + "/scoreboard?dates=" + yearMonth, true);
+            return GetCached("v2/sports/soccer/" + slug + "/standings?season=" + season, true, cancel);
+        }
+
+        public static string GetMonthScoreboard(string slug, string yearMonth, CancellationToken cancel = default(CancellationToken))
+        {
+            return GetCached("site/v2/sports/soccer/" + slug + "/scoreboard?dates=" + yearMonth, false, cancel);
+        }
+
+        /// <summary>Same request but always from the network; used by the live refresh.</summary>
+        public static string GetMonthScoreboardLive(string slug, string yearMonth, CancellationToken cancel = default(CancellationToken))
+        {
+            return GetCached("site/v2/sports/soccer/" + slug + "/scoreboard?dates=" + yearMonth, true, cancel);
         }
 
         public static void ClearCache()
@@ -54,8 +60,9 @@ namespace ScoreCenter
             }
         }
 
-        private static string GetCached(string path, bool bypassCache)
+        private static string GetCached(string path, bool bypassCache, CancellationToken cancel)
         {
+            cancel.ThrowIfCancellationRequested();
             DateTime now = DateTime.UtcNow;
             lock (Sync)
             {
@@ -67,10 +74,14 @@ namespace ScoreCenter
                 }
             }
 
-            string payload = Fetch(path);
+            string payload = Fetch(path, cancel);
 
             lock (Sync)
             {
+                if (cancel.IsCancellationRequested)
+                {
+                    return payload;
+                }
                 Cache[path] = new CacheItem { Payload = payload, StoredUtc = now };
                 if (Cache.Count > MaxCachedPayloads)
                 {
@@ -93,16 +104,21 @@ namespace ScoreCenter
             return payload;
         }
 
-        private static string Fetch(string relativePath)
+        private static string Fetch(string relativePath, CancellationToken cancel)
         {
             for (int attempt = 1; ; attempt++)
             {
+                cancel.ThrowIfCancellationRequested();
                 try
                 {
-                    return FetchOnce(relativePath);
+                    return FetchOnce(relativePath, cancel);
                 }
                 catch (WebException ex)
                 {
+                    if (cancel.IsCancellationRequested)
+                    {
+                        throw new OperationCanceledException(cancel);
+                    }
                     // 503/504/408 and timeouts usually clear within seconds; retry briefly.
                     if (attempt >= MaxAttempts || !IsTransient(ex))
                     {
@@ -113,7 +129,14 @@ namespace ScoreCenter
                         ex.Response.Close();
                     }
                 }
-                Thread.Sleep(RetryDelayMilliseconds[attempt - 1]);
+                int delay = RetryDelayMilliseconds[attempt - 1];
+                while (delay > 0)
+                {
+                    cancel.ThrowIfCancellationRequested();
+                    int step = Math.Min(100, delay);
+                    Thread.Sleep(step);
+                    delay -= step;
+                }
             }
         }
 
@@ -132,7 +155,7 @@ namespace ScoreCenter
             return status == 503 || status == 504 || status == 408;
         }
 
-        private static string FetchOnce(string relativePath)
+        private static string FetchOnce(string relativePath, CancellationToken cancel)
         {
             HttpWebRequest request = (HttpWebRequest)WebRequest.Create(BaseUrl + relativePath);
             request.Method = "GET";
@@ -145,6 +168,7 @@ namespace ScoreCenter
             request.Proxy = null;
             request.KeepAlive = false;
 
+            using (cancel.Register(delegate { try { request.Abort(); } catch { } }))
             using (HttpWebResponse response = (HttpWebResponse)request.GetResponse())
             using (Stream stream = response.GetResponseStream())
             using (StreamReader reader = new StreamReader(stream, Encoding.UTF8))

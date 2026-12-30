@@ -21,6 +21,9 @@ The generic file `Skins\Generic\ScoreCenter.xml` is installed into every
 installed skin as fallback (`AlwaysOverwrite`) except `PureVisionHD 1080`,
 `PureVisionHD 1080 XMAS 2025`, `PureVisionHD 1080 XMAS 2026` and `LCARS`, so
 skin-specific files always win and those skins keep their own files untouched.
+`0.3.12` additionally ships `Skins\Titan\ScoreCenter.xml` as a Titan-specific
+layout fixing the header column positions (the generic fallback is skipped for
+`Titan`); the other skins are untouched.
 
 ## Global properties
 

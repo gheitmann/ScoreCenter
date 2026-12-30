@@ -14,16 +14,21 @@ namespace ScoreCenter
         private const int MaxAttempts = 3;
         private static readonly int[] RetryDelayMilliseconds = new int[] { 2000, 4000 };
 
-        public static string Get(string relativePath)
+        public static string Get(string relativePath, CancellationToken cancel = default(CancellationToken))
         {
             for (int attempt = 1; ; attempt++)
             {
+                cancel.ThrowIfCancellationRequested();
                 try
                 {
-                    return GetOnce(relativePath);
+                    return GetOnce(relativePath, cancel);
                 }
                 catch (WebException ex)
                 {
+                    if (cancel.IsCancellationRequested)
+                    {
+                        throw new OperationCanceledException(cancel);
+                    }
                     // 503/504/408 and timeouts usually clear within seconds; retry briefly.
                     if (attempt >= MaxAttempts || !IsTransient(ex))
                     {
@@ -34,7 +39,14 @@ namespace ScoreCenter
                         ex.Response.Close();
                     }
                 }
-                Thread.Sleep(RetryDelayMilliseconds[attempt - 1]);
+                int delay = RetryDelayMilliseconds[attempt - 1];
+                while (delay > 0)
+                {
+                    cancel.ThrowIfCancellationRequested();
+                    int step = Math.Min(100, delay);
+                    Thread.Sleep(step);
+                    delay -= step;
+                }
             }
         }
 
@@ -53,7 +65,7 @@ namespace ScoreCenter
             return status == 503 || status == 504 || status == 408;
         }
 
-        private static string GetOnce(string relativePath)
+        private static string GetOnce(string relativePath, CancellationToken cancel)
         {
             HttpWebRequest request = (HttpWebRequest)WebRequest.Create(BaseUrl + relativePath);
             request.Method = "GET";
@@ -66,6 +78,7 @@ namespace ScoreCenter
             request.Proxy = null;
             request.KeepAlive = false;
 
+            using (cancel.Register(delegate { try { request.Abort(); } catch { } }))
             using (HttpWebResponse response = (HttpWebResponse)request.GetResponse())
             using (Stream stream = response.GetResponseStream())
             using (StreamReader reader = new StreamReader(stream, Encoding.UTF8))

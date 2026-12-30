@@ -63,6 +63,8 @@ OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
 - Generic skin: one XML file installed as fallback into every skin except
   `PureVisionHD 1080`, `PureVisionHD 1080 XMAS 2025` and `LCARS`; all rows
   and columns are skin properties, see `SKINNING.md`.
+- Titan: `0.3.12` ships a Titan-specific `ScoreCenter.xml` (generic fallback
+  skipped for `Titan`) fixing the header column positions.
 
 ## Install
 

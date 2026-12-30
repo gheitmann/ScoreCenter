@@ -67,6 +67,7 @@ namespace ScoreCenter
         private System.Windows.Forms.Timer timer;
         private int generation;
         private bool loading;
+        private CancellationTokenSource loadCts;
         private readonly object sync = new object();
         private LoadResult pending;
         private string pendingError = string.Empty;
@@ -122,9 +123,21 @@ namespace ScoreCenter
             }
             lock (sync)
             {
+                CancelCurrentLoad();
                 generation++;
             }
             base.OnPageDestroy(newWindowId);
+        }
+
+        /// <summary>Cancels the in-flight load worker so requests cannot outlive the page or a refresh.</summary>
+        private void CancelCurrentLoad()
+        {
+            CancellationTokenSource previous = loadCts;
+            loadCts = null;
+            if (previous != null)
+            {
+                previous.Cancel();
+            }
         }
 
         private static bool DetectGerman()
@@ -251,8 +264,8 @@ namespace ScoreCenter
 
         private void StartLoad(bool live)
         {
-            // A new request supersedes a worker that is still running: the older
-            // result is dropped by the generation check in LoadWorker.
+            // A new request cancels and supersedes any worker that is still running.
+            CancelCurrentLoad();
             liveLoad = live;
             lastLoadUtc = DateTime.UtcNow;
             loading = true;
@@ -263,6 +276,8 @@ namespace ScoreCenter
             }
 
             int currentGeneration = ++generation;
+            loadCts = new CancellationTokenSource();
+            CancellationToken cancel = loadCts.Token;
             string shortcut = settings.LeagueShortcut;
             string wantedSeason = settings.Season;
             string cachedLeagues = settings.CachedLeagues;
@@ -275,27 +290,28 @@ namespace ScoreCenter
             }
             Thread worker = new Thread(delegate()
             {
-                LoadWorker(currentGeneration, shortcut, wantedSeason, cachedLeagues, leaguesUtc, anchor);
+                LoadWorker(currentGeneration, live, shortcut, wantedSeason, cachedLeagues, leaguesUtc, anchor, cancel);
             });
             worker.IsBackground = true;
             worker.Start();
         }
 
-        private void LoadWorker(int workerGeneration, string shortcut, string wantedSeason,
-            string cachedLeagues, DateTime leaguesUtc, DateTime anchor)
+        private void LoadWorker(int workerGeneration, bool live, string shortcut, string wantedSeason,
+            string cachedLeagues, DateTime leaguesUtc, DateTime anchor, CancellationToken cancel)
         {
             if (EspnData.IsEspn(shortcut))
             {
-                LoadEspn(workerGeneration, shortcut, wantedSeason, anchor);
+                LoadEspn(workerGeneration, live, shortcut, wantedSeason, anchor, cancel);
                 return;
             }
             try
             {
+                cancel.ThrowIfCancellationRequested();
                 List<LeagueEntry> leagues = ScoreCenterSettings.ParseCachedLeagues(cachedLeagues);
                 bool refreshLeagues = leagues.Count == 0 || (DateTime.UtcNow - leaguesUtc).TotalHours > 12.0;
                 if (refreshLeagues)
                 {
-                    string leaguesJson = OpenLigaDbClient.Get("getavailableleagues");
+                    string leaguesJson = OpenLigaDbClient.Get("getavailableleagues", cancel);
                     leagues = ScoreCenterData.ParseLeagues(leaguesJson);
                 }
 
@@ -309,7 +325,7 @@ namespace ScoreCenter
                     throw new InvalidOperationException("No season available for " + shortcut);
                 }
 
-                string matchesJson = OpenLigaDbClient.Get("getmatchdata/" + shortcut + "/" + seasonValue);
+                string matchesJson = OpenLigaDbClient.Get("getmatchdata/" + shortcut + "/" + seasonValue, cancel);
                 List<MatchRow> seasonMatches = ScoreCenterData.ParseMatches(matchesJson);
                 string group = ScoreCenterData.CurrentGroup(seasonMatches);
 
@@ -324,11 +340,12 @@ namespace ScoreCenter
                 result.LeagueName = ScoreCenterData.LeagueNameFor(leagues, shortcut, seasonValue);
                 if (ScoreCenterData.HasTable(shortcut))
                 {
-                    string tableJson = OpenLigaDbClient.Get("getbltable/" + shortcut + "/" + seasonValue);
+                    string tableJson = OpenLigaDbClient.Get("getbltable/" + shortcut + "/" + seasonValue, cancel);
                     result.Table = ScoreCenterData.ParseTable(tableJson);
                     result.HasTable = result.Table.Count > 0;
                 }
 
+                cancel.ThrowIfCancellationRequested();
                 lock (sync)
                 {
                     if (workerGeneration == generation)
@@ -338,8 +355,16 @@ namespace ScoreCenter
                     }
                 }
             }
+            catch (OperationCanceledException)
+            {
+                // Superseded by a newer load or by OnPageDestroy.
+            }
             catch (Exception ex)
             {
+                if (cancel.IsCancellationRequested)
+                {
+                    return;
+                }
                 Log.Error("ScoreCenter: loading failed: " + ex.Message);
                 string errorText = FriendlyError("OpenLigaDB", ex);
                 lock (sync)
@@ -358,10 +383,12 @@ namespace ScoreCenter
         /// round numbers are not in the data, so the matchday view is a Tuesday to Monday
         /// week and LEFT/RIGHT moves the week.
         /// </summary>
-        private void LoadEspn(int workerGeneration, string shortcut, string wantedSeason, DateTime anchor)
+        private void LoadEspn(int workerGeneration, bool live, string shortcut, string wantedSeason,
+            DateTime anchor, CancellationToken cancel)
         {
             try
             {
+                cancel.ThrowIfCancellationRequested();
                 int currentSeason = EspnData.CurrentSeasonYear();
                 int seasonYear = currentSeason;
                 int parsedYear;
@@ -395,7 +422,7 @@ namespace ScoreCenter
                 if (anchor == DateTime.MinValue)
                 {
                     // Break weeks (winter, summer, end of a calendar-year season): show the latest week with matches.
-                    weekStart = LatestWeekWithMatches(shortcut, weekStart);
+                    weekStart = LatestWeekWithMatches(shortcut, weekStart, cancel);
                 }
                 string groupName = EspnData.WeekLabel(weekStart);
                 List<string> groups = new List<string>();
@@ -404,8 +431,10 @@ namespace ScoreCenter
                     groups.Add(EspnData.WeekLabel(start));
                 }
 
-                List<MatchRow> weekMatches = LoadEspnWeek(shortcut, weekStart, groupName, liveLoad);
-                List<TeamRow> table = EspnData.ParseStandings(EspnClient.GetStandings(shortcut, seasonValue));
+                List<MatchRow> weekMatches = LoadEspnWeek(shortcut, weekStart, groupName, live, cancel);
+                List<TeamRow> table = EspnData.ParseStandings(live
+                    ? EspnClient.GetStandingsLive(shortcut, seasonValue, cancel)
+                    : EspnClient.GetStandings(shortcut, seasonValue, cancel));
 
                 LoadResult result = new LoadResult();
                 result.Anchor = weekStart;
@@ -418,6 +447,7 @@ namespace ScoreCenter
                 result.Table = table;
                 result.HasTable = table.Count > 0;
 
+                cancel.ThrowIfCancellationRequested();
                 lock (sync)
                 {
                     if (workerGeneration == generation)
@@ -427,8 +457,16 @@ namespace ScoreCenter
                     }
                 }
             }
+            catch (OperationCanceledException)
+            {
+                // Superseded by a newer load or by OnPageDestroy.
+            }
             catch (Exception ex)
             {
+                if (cancel.IsCancellationRequested)
+                {
+                    return;
+                }
                 Log.Error("ScoreCenter: loading failed: " + ex.Message);
                 string errorText = FriendlyError("ESPN", ex);
                 lock (sync)
@@ -492,12 +530,13 @@ namespace ScoreCenter
             return false;
         }
 
-        private static DateTime LatestWeekWithMatches(string shortcut, DateTime weekStart)
+        private static DateTime LatestWeekWithMatches(string shortcut, DateTime weekStart, CancellationToken cancel)
         {
             DateTime candidate = weekStart;
             for (int back = 0; back < 4; back++)
             {
-                if (LoadEspnWeek(shortcut, candidate, string.Empty).Count > 0)
+                cancel.ThrowIfCancellationRequested();
+                if (LoadEspnWeek(shortcut, candidate, string.Empty, false, cancel).Count > 0)
                 {
                     return candidate;
                 }
@@ -506,7 +545,8 @@ namespace ScoreCenter
             return weekStart;
         }
 
-        private static List<MatchRow> LoadEspnWeek(string shortcut, DateTime weekStart, string groupLabel, bool live = false)
+        private static List<MatchRow> LoadEspnWeek(string shortcut, DateTime weekStart, string groupLabel,
+            bool live = false, CancellationToken cancel = default(CancellationToken))
         {
             List<MatchRow> rows = new List<MatchRow>();
             DateTime last = weekStart.AddDays(6);
@@ -514,10 +554,11 @@ namespace ScoreCenter
             DateTime lastMonth = new DateTime(last.Year, last.Month, 1);
             while (month <= lastMonth)
             {
+                cancel.ThrowIfCancellationRequested();
                 string yearMonth = month.ToString("yyyyMM", CultureInfo.InvariantCulture);
                 string payload = live
-                    ? EspnClient.GetMonthScoreboardLive(shortcut, yearMonth)
-                    : EspnClient.GetMonthScoreboard(shortcut, yearMonth);
+                    ? EspnClient.GetMonthScoreboardLive(shortcut, yearMonth, cancel)
+                    : EspnClient.GetMonthScoreboard(shortcut, yearMonth, cancel);
                 rows.AddRange(EspnData.ParseScoreboard(payload, weekStart, groupLabel));
                 month = month.AddMonths(1);
             }
@@ -574,8 +615,9 @@ namespace ScoreCenter
             if (settings != null && settings.LiveRefresh && loading &&
                 (tickUtc - lastLoadUtc).TotalSeconds >= settings.LiveSeconds + 30)
             {
-                // A worker that never returns must not stop the live refresh for good.
+                // Cancel the stalled worker before starting a new one so requests do not overlap.
                 Log.Info("ScoreCenter: live refresh timed out, starting a new request");
+                CancelCurrentLoad();
                 loading = false;
             }
             if (settings != null && settings.LiveRefresh && !loading &&

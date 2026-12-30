@@ -26,10 +26,10 @@ TABLE_COLUMNS = [
 ]
 
 MATCH_COLUMNS = [
-    ("Kickoff", 1180, 120, "left"),
-    ("Home", 1304, 250, "right"),
-    ("Score", 1556, 76, "center"),
-    ("Away", 1636, 210, "left"),
+    ("Kickoff", 1160, 140, "left"),
+    ("Home", 1300, 310, "left"),
+    ("Score", 1610, 55, "center"),
+    ("Away", 1665, 235, "left"),
 ]
 
 TABLE_TOP = 178

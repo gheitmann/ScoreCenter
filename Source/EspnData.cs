@@ -162,38 +162,38 @@ namespace ScoreCenter
 
         private static void ParseStandingsGroup(JToken standings, List<TeamRow> rows)
         {
-            JArray entries = standings == null ? null : standings["entries"] as JArray;
+            JArray entries = Child(standings, "entries") as JArray;
             if (entries == null)
             {
                 return;
             }
             foreach (JToken entry in entries)
             {
-                JToken team = entry["team"];
+                JToken team = Child(entry, "team");
                 if (team == null)
                 {
                     continue;
                 }
                 TeamRow row = new TeamRow();
-                row.TeamName = TextOf(team["displayName"]);
+                row.TeamName = ChildText(team, "displayName");
                 if (string.IsNullOrEmpty(row.TeamName))
                 {
-                    row.TeamName = TextOf(team["name"]);
+                    row.TeamName = ChildText(team, "name");
                 }
-                row.ShortName = TextOf(team["abbreviation"]);
+                row.ShortName = ChildText(team, "abbreviation");
                 if (string.IsNullOrEmpty(row.ShortName))
                 {
-                    row.ShortName = TextOf(team["shortDisplayName"]);
+                    row.ShortName = ChildText(team, "shortDisplayName");
                 }
                 row.Rank = rows.Count + 1;
-                JArray stats = entry["stats"] as JArray;
+                JArray stats = Child(entry, "stats") as JArray;
                 if (stats != null)
                 {
                     foreach (JToken stat in stats)
                     {
-                        string name = TextOf(stat["name"]);
+                        string name = ChildText(stat, "name");
                         double value;
-                        if (!TryNumber(stat["value"], out value))
+                        if (!TryNumber(Child(stat, "value"), out value))
                         {
                             continue;
                         }
@@ -221,17 +221,17 @@ namespace ScoreCenter
         {
             List<TeamRow> rows = new List<TeamRow>();
             JToken root = JToken.Parse(json);
-            JArray children = root["children"] as JArray;
+            JArray children = Child(root, "children") as JArray;
             if (children != null && children.Count > 0)
             {
                 foreach (JToken child in children)
                 {
-                    ParseStandingsGroup(child["standings"], rows);
+                    ParseStandingsGroup(Child(child, "standings"), rows);
                 }
             }
             else
             {
-                ParseStandingsGroup(root["standings"], rows);
+                ParseStandingsGroup(Child(root, "standings"), rows);
             }
             // Ranks restart per group; make them increasing across groups (split leagues).
             int previous = 0;
@@ -252,7 +252,7 @@ namespace ScoreCenter
             List<MatchRow> rows = new List<MatchRow>();
             DateTime first = weekStart.Date;
             DateTime last = first.AddDays(6);
-            JArray events = JToken.Parse(json)["events"] as JArray;
+            JArray events = Child(JToken.Parse(json), "events") as JArray;
             if (events == null)
             {
                 return rows;
@@ -260,7 +260,7 @@ namespace ScoreCenter
             foreach (JToken ev in events)
             {
                 DateTime kickoff;
-                if (!TryUtc(TextOf(ev["date"]), out kickoff))
+                if (!TryUtc(ChildText(ev, "date"), out kickoff))
                 {
                     continue;
                 }
@@ -269,13 +269,13 @@ namespace ScoreCenter
                 {
                     continue;
                 }
-                JArray competitions = ev["competitions"] as JArray;
+                JArray competitions = Child(ev, "competitions") as JArray;
                 if (competitions == null || competitions.Count == 0)
                 {
                     continue;
                 }
                 JToken competition = competitions[0];
-                JArray competitors = competition["competitors"] as JArray;
+                JArray competitors = Child(competition, "competitors") as JArray;
                 if (competitors == null)
                 {
                     continue;
@@ -289,10 +289,11 @@ namespace ScoreCenter
                 string awayTeamId = string.Empty;
                 foreach (JToken competitor in competitors)
                 {
-                    string homeAway = TextOf(competitor["homeAway"]);
-                    string name = TextOf(competitor["team"]["displayName"]);
-                    string score = TextOf(competitor["score"]);
-                    string teamId = TextOf(competitor["team"]["id"]);
+                    string homeAway = ChildText(competitor, "homeAway");
+                    JToken team = Child(competitor, "team");
+                    string name = ChildText(team, "displayName");
+                    string score = ChildText(competitor, "score");
+                    string teamId = ChildText(team, "id");
                     if (string.Equals(homeAway, "home", StringComparison.OrdinalIgnoreCase))
                     {
                         row.Home = name;
@@ -306,10 +307,11 @@ namespace ScoreCenter
                         awayTeamId = teamId;
                     }
                 }
-                JToken statusType = competition["status"] == null ? null : competition["status"]["type"];
-                string state = TextOf(statusType["state"]);
+                JToken status = Child(competition, "status");
+                JToken statusType = Child(status, "type");
+                string state = ChildText(statusType, "state");
                 bool completed;
-                bool.TryParse(TextOf(statusType["completed"]), out completed);
+                bool.TryParse(ChildText(statusType, "completed"), out completed);
                 row.Finished = completed;
                 int homeGoals = 0;
                 int awayGoals = 0;
@@ -322,9 +324,8 @@ namespace ScoreCenter
                     row.HasResult = true;
                 }
                 row.InProgress = string.Equals(state, "in", StringComparison.OrdinalIgnoreCase);
-                JToken status = competition["status"];
-                row.LiveClock = status != null ? TextOf(status["displayClock"]) : string.Empty;
-                ParseScoringPlays(competition["details"] as JArray, row, homeTeamId, awayTeamId);
+                row.LiveClock = ChildText(status, "displayClock");
+                ParseScoringPlays(Child(competition, "details") as JArray, row, homeTeamId, awayTeamId);
                 rows.Add(row);
             }
             rows.Sort(delegate(MatchRow a, MatchRow b)
@@ -356,9 +357,9 @@ namespace ScoreCenter
             foreach (JToken detail in details)
             {
                 bool scoring;
-                bool.TryParse(TextOf(detail["scoringPlay"]), out scoring);
+                bool.TryParse(ChildText(detail, "scoringPlay"), out scoring);
                 bool shootout;
-                bool.TryParse(TextOf(detail["shootout"]), out shootout);
+                bool.TryParse(ChildText(detail, "shootout"), out shootout);
                 if (!scoring || shootout)
                 {
                     continue;
@@ -366,34 +367,34 @@ namespace ScoreCenter
                 ScoringEntry entry = new ScoringEntry();
                 GoalRow goal = new GoalRow();
                 entry.Goal = goal;
-                JToken clock = detail["clock"];
-                goal.MinuteText = clock != null ? TextOf(clock["displayValue"]) : string.Empty;
+                JToken clock = Child(detail, "clock");
+                goal.MinuteText = ChildText(clock, "displayValue");
                 double seconds;
-                if (clock != null && TryNumber(clock["value"], out seconds) && seconds > 0)
+                if (clock != null && TryNumber(Child(clock, "value"), out seconds) && seconds > 0)
                 {
                     goal.Minute = (int)Math.Round(seconds / 60.0);
                     entry.Seconds = seconds;
                 }
-                string teamId = TextOf(detail["team"]["id"]);
+                string teamId = ChildText(Child(detail, "team"), "id");
                 goal.IsHomeTeam = !string.IsNullOrEmpty(homeTeamId) &&
                                   string.Equals(teamId, homeTeamId, StringComparison.Ordinal);
                 bool penalty;
-                bool.TryParse(TextOf(detail["penaltyKick"]), out penalty);
+                bool.TryParse(ChildText(detail, "penaltyKick"), out penalty);
                 bool ownGoal;
-                bool.TryParse(TextOf(detail["ownGoal"]), out ownGoal);
+                bool.TryParse(ChildText(detail, "ownGoal"), out ownGoal);
                 goal.IsPenalty = penalty;
                 goal.IsOwnGoal = ownGoal;
-                JArray athletes = detail["athletesInvolved"] as JArray;
+                JArray athletes = Child(detail, "athletesInvolved") as JArray;
                 if (athletes != null && athletes.Count > 0)
                 {
-                    goal.Scorer = TextOf(athletes[0]["displayName"]);
+                    goal.Scorer = ChildText(athletes[0], "displayName");
                     if (string.IsNullOrEmpty(goal.Scorer))
                     {
-                        goal.Scorer = TextOf(athletes[0]["shortName"]);
+                        goal.Scorer = ChildText(athletes[0], "shortName");
                     }
                 }
                 double scoreValue = 1;
-                TryNumber(detail["scoreValue"], out scoreValue);
+                TryNumber(Child(detail, "scoreValue"), out scoreValue);
                 entry.Points = scoreValue > 0 ? (int)Math.Round(scoreValue) : 1;
                 entries.Add(entry);
             }
@@ -417,11 +418,30 @@ namespace ScoreCenter
             }
         }
 
+        private static JToken Child(JToken token, string property)
+        {
+            if (token == null || token.Type != JTokenType.Object)
+            {
+                return null;
+            }
+            return token[property];
+        }
+
+        private static string ChildText(JToken token, string property)
+        {
+            return TextOf(Child(token, property));
+        }
+
         private static string TextOf(JToken token)
         {
             if (token == null || token.Type == JTokenType.Null || token.Type == JTokenType.Undefined)
             {
                 return string.Empty;
+            }
+            if (token.Type == JTokenType.Date)
+            {
+                return Convert.ToDateTime(((JValue)token).Value, CultureInfo.InvariantCulture)
+                    .ToString("o", CultureInfo.InvariantCulture);
             }
             if (token.Type == JTokenType.String)
             {
