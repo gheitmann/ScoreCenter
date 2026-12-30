@@ -342,7 +342,7 @@ namespace ScoreCenter
             seasonBox.Items.Add(SeasonOption.Empty);
             if (EspnData.IsEspn(shortcut))
             {
-                foreach (string year in EspnData.SeasonYears(4))
+                foreach (string year in EspnData.SeasonYears(4, shortcut))
                 {
                     seasonBox.Items.Add(new SeasonOption(year, ScoreCenterData.SeasonLabel(year)));
                 }

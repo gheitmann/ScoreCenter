@@ -61,8 +61,9 @@ OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
   in `<MediaPortal>\\Sounds`, or a full path). Both alerts can be disabled in
   the settings.
 - Generic skin: one XML file installed as fallback into every skin except
-  `PureVisionHD 1080`, `PureVisionHD 1080 XMAS 2025` and `LCARS`; all rows
-  and columns are skin properties, see `SKINNING.md`.
+  `PureVisionHD 1080`, `PureVisionHD 1080 XMAS 2025`,
+  `PureVisionHD 1080 XMAS 2026` and `LCARS`; all rows and columns are skin
+  properties, see `SKINNING.md`.
 - Titan: `0.3.12` ships a Titan-specific `ScoreCenter.xml` (generic fallback
   skipped for `Titan`) fixing the header column positions.
 
@@ -143,8 +144,8 @@ Without PowerShell (for example in an automated session):
 
 ```
 csc.exe "@C:/.../build-local.rsp"
-python tools/build_mpe1.py --config packaging/mpe1.json --output dist/ScoreCenter-0.1.2.mpe1
-python tools/verify_mpe1.py dist/ScoreCenter-0.1.2.mpe1
+python tools/build_mpe1.py --config packaging/mpe1.json --output dist/ScoreCenter-0.3.12.mpe1
+python tools/verify_mpe1.py dist/ScoreCenter-0.3.12.mpe1
 ```
 
 ## Tests

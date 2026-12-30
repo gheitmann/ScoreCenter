@@ -1,4 +1,5 @@
 using System;
+using System.Globalization;
 using System.IO;
 using System.Net;
 using System.Text;
@@ -13,12 +14,14 @@ namespace ScoreCenter
         private const int TimeoutMilliseconds = 15000;
         private const int MaxAttempts = 3;
         private static readonly int[] RetryDelayMilliseconds = new int[] { 2000, 4000 };
+        private const int MaxRetryDelayMilliseconds = 10000;
 
         public static string Get(string relativePath, CancellationToken cancel = default(CancellationToken))
         {
             for (int attempt = 1; ; attempt++)
             {
                 cancel.ThrowIfCancellationRequested();
+                int delay = 0;
                 try
                 {
                     return GetOnce(relativePath, cancel);
@@ -29,17 +32,25 @@ namespace ScoreCenter
                     {
                         throw new OperationCanceledException(cancel);
                     }
-                    // 503/504/408 and timeouts usually clear within seconds; retry briefly.
+                    // 429 (rate limit), 503/504/408 and timeouts clear within seconds; retry with bounded backoff.
                     if (attempt >= MaxAttempts || !IsTransient(ex))
                     {
                         throw;
+                    }
+                    delay = RetryDelayMilliseconds[attempt - 1];
+                    if (StatusCodeOf(ex) == 429)
+                    {
+                        int retryAfter = RetryAfterMilliseconds(ex);
+                        if (retryAfter > delay)
+                        {
+                            delay = retryAfter;
+                        }
                     }
                     if (ex.Response != null)
                     {
                         ex.Response.Close();
                     }
                 }
-                int delay = RetryDelayMilliseconds[attempt - 1];
                 while (delay > 0)
                 {
                     cancel.ThrowIfCancellationRequested();
@@ -47,6 +58,7 @@ namespace ScoreCenter
                     Thread.Sleep(step);
                     delay -= step;
                 }
+                cancel.ThrowIfCancellationRequested();
             }
         }
 
@@ -56,13 +68,38 @@ namespace ScoreCenter
             {
                 return true;
             }
+            int status = StatusCodeOf(ex);
+            return status == 429 || status == 503 || status == 504 || status == 408;
+        }
+
+        private static int StatusCodeOf(WebException ex)
+        {
+            HttpWebResponse response = ex.Response as HttpWebResponse;
+            return response == null ? 0 : (int)response.StatusCode;
+        }
+
+        /// <summary>Respects Retry-After on 429 responses, capped so a live refresh cannot stall indefinitely.</summary>
+        private static int RetryAfterMilliseconds(WebException ex)
+        {
             HttpWebResponse response = ex.Response as HttpWebResponse;
             if (response == null)
             {
-                return false;
+                return 0;
             }
-            int status = (int)response.StatusCode;
-            return status == 503 || status == 504 || status == 408;
+            string value = response.Headers["Retry-After"];
+            int seconds;
+            if (int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out seconds) && seconds > 0)
+            {
+                return Math.Min(seconds * 1000, MaxRetryDelayMilliseconds);
+            }
+            DateTime retryDate;
+            if (DateTime.TryParse(value, CultureInfo.InvariantCulture,
+                DateTimeStyles.AdjustToUniversal | DateTimeStyles.AssumeUniversal, out retryDate))
+            {
+                int milliseconds = (int)(retryDate - DateTime.UtcNow).TotalMilliseconds;
+                return Math.Max(0, Math.Min(milliseconds, MaxRetryDelayMilliseconds));
+            }
+            return 0;
         }
 
         private static string GetOnce(string relativePath, CancellationToken cancel)

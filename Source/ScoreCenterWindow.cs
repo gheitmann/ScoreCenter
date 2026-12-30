@@ -41,6 +41,13 @@ namespace ScoreCenter
             public DateTime Anchor = DateTime.MinValue;
         }
 
+        private sealed class GoalAlertStamp
+        {
+            public DateTime AlertUtc;
+            public int HomeGoals;
+            public int AwayGoals;
+        }
+
         private ScoreCenterSettings settings;
         private bool german;
         private string view = "table";
@@ -56,6 +63,7 @@ namespace ScoreCenter
         private DateTime windowAnchor = DateTime.MinValue;
         private bool hasTable;
         private string statusText = string.Empty;
+        private bool statusIsError;
         private string lastUpdate = string.Empty;
         private DateTime lastLoadUtc = DateTime.MinValue;
         private DateTime currentWeekStart = DateTime.MinValue;
@@ -63,6 +71,8 @@ namespace ScoreCenter
         private bool goalActive;
         private string goalText = string.Empty;
         private DateTime goalUntilUtc = DateTime.MinValue;
+        private readonly Dictionary<string, GoalAlertStamp> lastGoalAlerts =
+            new Dictionary<string, GoalAlertStamp>(StringComparer.Ordinal);
 
         private System.Windows.Forms.Timer timer;
         private int generation;
@@ -105,6 +115,8 @@ namespace ScoreCenter
             goalActive = false;
             goalText = string.Empty;
             goalUntilUtc = DateTime.MinValue;
+            statusIsError = false;
+            lastGoalAlerts.Clear();
             timer = new System.Windows.Forms.Timer();
             timer.Interval = 500;
             timer.Tick += OnTimerTick;
@@ -272,6 +284,7 @@ namespace ScoreCenter
             if (!live)
             {
                 statusText = T("Loading");
+                statusIsError = false;
                 PushHeaderProperties();
             }
 
@@ -389,7 +402,7 @@ namespace ScoreCenter
             try
             {
                 cancel.ThrowIfCancellationRequested();
-                int currentSeason = EspnData.CurrentSeasonYear();
+                int currentSeason = EspnData.CurrentSeasonYear(shortcut);
                 int seasonYear = currentSeason;
                 int parsedYear;
                 if (!string.IsNullOrEmpty(wantedSeason) &&
@@ -406,8 +419,9 @@ namespace ScoreCenter
                     // Same week one or more years back for past or future seasons.
                     day = day.AddYears(currentSeason - seasonYear);
                 }
-                DateTime seasonStart = new DateTime(seasonYear, 7, 1);
-                DateTime seasonEnd = new DateTime(seasonYear + 1, 6, 30);
+                bool calendarYear = EspnData.IsCalendarYearLeague(shortcut);
+                DateTime seasonStart = calendarYear ? new DateTime(seasonYear, 1, 1) : new DateTime(seasonYear, 7, 1);
+                DateTime seasonEnd = calendarYear ? new DateTime(seasonYear, 12, 31) : new DateTime(seasonYear + 1, 6, 30);
                 if (day < seasonStart)
                 {
                     day = seasonStart;
@@ -417,7 +431,7 @@ namespace ScoreCenter
                     day = seasonEnd;
                 }
 
-                List<DateTime> starts = EspnData.WeekStarts(seasonYear);
+                List<DateTime> starts = EspnData.WeekStarts(seasonYear, shortcut);
                 DateTime weekStart = EspnData.WeekStart(day);
                 if (anchor == DateTime.MinValue)
                 {
@@ -594,6 +608,7 @@ namespace ScoreCenter
             if (haveError)
             {
                 statusText = T("Error") + ": " + error;
+                statusIsError = true;
                 PushHeaderProperties();
             }
             if (haveResult)
@@ -606,7 +621,7 @@ namespace ScoreCenter
             {
                 goalActive = false;
                 goalText = string.Empty;
-                if (!loading)
+                if (!loading && !statusIsError)
                 {
                     statusText = string.Empty;
                 }
@@ -666,6 +681,7 @@ namespace ScoreCenter
                 DetectGoals(previousMatches);
             }
             statusText = string.Empty;
+            statusIsError = false;
             if (selectedRow >= table.Count)
             {
                 selectedRow = Math.Max(0, table.Count - 1);
@@ -692,32 +708,53 @@ namespace ScoreCenter
             {
                 before[MatchKey(row)] = row;
             }
+            DateTime nowUtc = DateTime.UtcNow;
+            foreach (string key in new List<string>(lastGoalAlerts.Keys))
+            {
+                if ((nowUtc - lastGoalAlerts[key].AlertUtc).TotalSeconds >= 30)
+                {
+                    lastGoalAlerts.Remove(key);
+                }
+            }
             MatchRow goalMatch = null;
             GoalRow newest = null;
             int newGoals = 0;
             foreach (MatchRow row in matches)
             {
                 MatchRow old;
-                if (!before.TryGetValue(MatchKey(row), out old))
+                string key = MatchKey(row);
+                if (!before.TryGetValue(key, out old))
                 {
                     continue;
                 }
                 int oldGoalCount = old.Goals != null ? old.Goals.Count : 0;
                 int newGoalCount = row.Goals != null ? row.Goals.Count : 0;
-                if (newGoalCount > oldGoalCount)
-                {
-                    newGoals += newGoalCount - oldGoalCount;
-                    goalMatch = row;
-                    newest = row.Goals[newGoalCount - 1];
-                    continue;
-                }
-                // Some sources update the score before the scoring-play list; still raise the alert.
                 int oldHome = old.HasResult ? old.HomeGoals : 0;
                 int oldAway = old.HasResult ? old.AwayGoals : 0;
                 int newHome = row.HasResult ? row.HomeGoals : 0;
                 int newAway = row.HasResult ? row.AwayGoals : 0;
+                bool fromDetails = newGoalCount > oldGoalCount;
                 int scoreDelta = (newHome + newAway) - (oldHome + oldAway);
-                if (scoreDelta > 0)
+                if (!fromDetails && scoreDelta <= 0)
+                {
+                    continue;
+                }
+                // The score can arrive before the scoring-play list (or vice versa);
+                // suppress a second alert for the same match score inside the 30 s banner window.
+                GoalAlertStamp stamp;
+                if (lastGoalAlerts.TryGetValue(key, out stamp) &&
+                    (nowUtc - stamp.AlertUtc).TotalSeconds < 30 &&
+                    stamp.HomeGoals == newHome && stamp.AwayGoals == newAway)
+                {
+                    continue;
+                }
+                if (fromDetails)
+                {
+                    newGoals += newGoalCount - oldGoalCount;
+                    goalMatch = row;
+                    newest = row.Goals[newGoalCount - 1];
+                }
+                else
                 {
                     newGoals += scoreDelta;
                     goalMatch = row;
@@ -727,6 +764,12 @@ namespace ScoreCenter
                     goal.IsHomeTeam = newHome > oldHome;
                     newest = goal;
                 }
+                lastGoalAlerts[key] = new GoalAlertStamp
+                {
+                    AlertUtc = nowUtc,
+                    HomeGoals = newHome,
+                    AwayGoals = newAway
+                };
             }
             if (newest == null || goalMatch == null)
             {
@@ -734,7 +777,7 @@ namespace ScoreCenter
             }
             goalText = FormatGoal(goalMatch, newest);
             goalActive = true;
-            goalUntilUtc = DateTime.UtcNow.AddSeconds(30);
+            goalUntilUtc = nowUtc.AddSeconds(30);
             Log.Info("ScoreCenter: " + newGoals + " new goal(s): " + goalText);
             if (settings.GoalSound)
             {
@@ -1009,7 +1052,7 @@ namespace ScoreCenter
                 {
                     return;
                 }
-                List<DateTime> starts = EspnData.WeekStarts(seasonYear);
+                List<DateTime> starts = EspnData.WeekStarts(seasonYear, settings.LeagueShortcut);
                 if (next >= starts.Count)
                 {
                     return;
@@ -1021,6 +1064,7 @@ namespace ScoreCenter
                 allMatches = new List<MatchRow>();
                 loading = true;
                 statusText = T("Loading");
+                statusIsError = false;
                 PushProperties();
                 StartLoad();
                 return;

@@ -108,16 +108,38 @@ namespace ScoreCenter
             return shortcut ?? string.Empty;
         }
 
-        /// <summary>ESPN labels a European season by its starting year; it changes in July.</summary>
+        /// <summary>Leagues whose ESPN season follows the calendar year (January to December).</summary>
+        public static bool IsCalendarYearLeague(string shortcut)
+        {
+            return string.Equals(shortcut, "nor.1", StringComparison.OrdinalIgnoreCase) ||
+                   string.Equals(shortcut, "swe.1", StringComparison.OrdinalIgnoreCase) ||
+                   string.Equals(shortcut, "rus.1", StringComparison.OrdinalIgnoreCase);
+        }
+
+        /// <summary>ESPN labels European seasons by their July starting year, calendar-year leagues by the year itself.</summary>
         public static int CurrentSeasonYear()
         {
+            return CurrentSeasonYear(null);
+        }
+
+        public static int CurrentSeasonYear(string shortcut)
+        {
             DateTime now = DateTime.Now;
+            if (IsCalendarYearLeague(shortcut))
+            {
+                return now.Year;
+            }
             return now.Month >= 7 ? now.Year : now.Year - 1;
         }
 
         public static string[] SeasonYears(int count)
         {
-            int current = CurrentSeasonYear();
+            return SeasonYears(count, null);
+        }
+
+        public static string[] SeasonYears(int count, string shortcut)
+        {
+            int current = CurrentSeasonYear(shortcut);
             string[] years = new string[count];
             for (int index = 0; index < count; index++)
             {
@@ -139,21 +161,23 @@ namespace ScoreCenter
                    start.AddDays(6).ToString("dd.MM.", CultureInfo.InvariantCulture);
         }
 
-        public static List<DateTime> WeekStarts(int seasonYear)
+        public static List<DateTime> WeekStarts(int seasonYear, string shortcut = null)
         {
             List<DateTime> starts = new List<DateTime>();
-            DateTime end = new DateTime(seasonYear + 1, 6, 30);
-            for (DateTime start = WeekStart(new DateTime(seasonYear, 7, 1)); start <= end; start = start.AddDays(7))
+            bool calendarYear = IsCalendarYearLeague(shortcut);
+            DateTime end = calendarYear ? new DateTime(seasonYear, 12, 31) : new DateTime(seasonYear + 1, 6, 30);
+            DateTime firstDay = calendarYear ? new DateTime(seasonYear, 1, 1) : new DateTime(seasonYear, 7, 1);
+            for (DateTime start = WeekStart(firstDay); start <= end; start = start.AddDays(7))
             {
                 starts.Add(start);
             }
             return starts;
         }
 
-        public static List<string> WeekLabels(int seasonYear)
+        public static List<string> WeekLabels(int seasonYear, string shortcut = null)
         {
             List<string> labels = new List<string>();
-            foreach (DateTime start in WeekStarts(seasonYear))
+            foreach (DateTime start in WeekStarts(seasonYear, shortcut))
             {
                 labels.Add(WeekLabel(start));
             }

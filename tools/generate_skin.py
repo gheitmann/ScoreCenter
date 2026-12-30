@@ -103,7 +103,7 @@ def build():
     controls.append(button("hidden focus anchor", 50, 0, 0, 1, 1, "black.png", "-"))
     controls.append(label("header", 80, 34, 620, 52, "font14", "ffffffff", "left",
                           "ScoreCenter", control_id=4))
-    controls.append(label("league and season", 700, 44, 620, 40, "font12", "ffffffff",
+    controls.append(label("league and season", 700, 44, 520, 40, "font12", "ffffffff",
                           "left", "#ScoreCenter.League  \u00b7  #ScoreCenter.Season"))
     controls.append(label("view and round", 80, 92, 900, 34, "font11", "b0ffffff",
                           "left", "#ScoreCenter.ViewName  #ScoreCenter.MatchDay", control_id=6))
