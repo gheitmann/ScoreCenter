@@ -1,5 +1,13 @@
 # ScoreCenter for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/news-info/myscorecenter
+- Original author(s): juli13
+- Licence: GNU GPL v3 (per the original project listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 League tables and matchdays for MediaPortal 1. Data comes from the public
 OpenLigaDB API (`https://api.openligadb.de`) and the public ESPN site API
 (`https://site.api.espn.com`), both JSON, no API key, no scraping.
